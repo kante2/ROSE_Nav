@@ -13,7 +13,7 @@ ROSE-Nav와 네 가지 비교 정책을 두 실내 시뮬레이션 환경에서 
 | 다운로드 | 행 단위 | 주요 열 |
 | --- | --- | --- |
 | [questions.csv](https://kante2.github.io/ROSE_Nav/rose-nav-data/data/questions.csv) | 환경과 과제별 질의 58개 | question_id, tag, scene, task, query, trials, common_trials |
-| [trials.csv](https://kante2.github.io/ROSE_Nav/rose-nav-data/data/trials.csv) | 채점된 시행 1,084회 | id, question_id, policy, seed, common, 과제별 결과 |
+| [trials.csv](https://kante2.github.io/ROSE_Nav/rose-nav-data/data/trials.csv) | 채점된 시행 1,085회 | id, question_id, policy, seed, common, 과제별 결과 |
 | [metrics.csv](https://kante2.github.io/ROSE_Nav/rose-nav-data/data/metrics.csv) | 9개 집계 범위와 2개 성공 기준의 지표 2,430행 | scope, weighting, criterion, task, policy, metric, mean, seed_sd, valid_groups |
 
 세 파일은 UTF-8 CSV입니다. questions와 trials는 question_id로 결합합니다. 버전이나 환경이 다르면 동일 문장도 별도 질의로 셉니다. 영어 문장은 57개입니다. 빈 값은 해당 사항이 없거나 계산에 필요한 정보가 없는 경우입니다. 0은 유효한 값입니다.
@@ -23,8 +23,8 @@ ROSE-Nav와 네 가지 비교 정책을 두 실내 시뮬레이션 환경에서 
 | 환경 | 버전 | Q1 수량 추정 | Q2 물체 찾기 | Q3 순차 이동 | 질의 합계 | 채점 시행 | 공통 시행 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Home Building 1 | v38 + v48 | 8 | 10 | 9 | **27** | 491 | 480 |
-| Home Building 2 | v39 + v49 | 10 | 11 | 10 | **31** | 593 | 585 |
-| **전체** | | **18** | **21** | **19** | **58** | **1,084** | **1,065** |
+| Home Building 2 | v39 + v49 | 10 | 11 | 10 | **31** | 594 | 590 |
+| **전체** | | **18** | **21** | **19** | **58** | **1,085** | **1,070** |
 
 <details>
 <summary>버전별 상세 보기</summary>
@@ -34,13 +34,13 @@ ROSE-Nav와 네 가지 비교 정책을 두 실내 시뮬레이션 환경에서 
 | Home Building 1 | v38 | 4 | 6 | 5 | 15 | 371 | 360 |
 | Home Building 1 | v48 | 4 | 4 | 4 | 12 | 120 | 120 |
 | Home Building 2 | v39 | 6 | 7 | 6 | 19 | 474 | 470 |
-| Home Building 2 | v49 | 4 | 4 | 4 | 12 | 119 | 115 |
+| Home Building 2 | v49 | 4 | 4 | 4 | 12 | 120 | 120 |
 
 </details>
 
 - 정책은 SysNav, Frontier, Room, Hull, ROSE-Nav R2입니다. 데이터 파일에서 ROSE-Nav R2는 room_hull_R2로 표기합니다.
 - 기존 질의(v38·v39)는 시드 0~4, 신규 질의(v48·v49)는 시드 3·4를 사용했습니다. **신규 질의는 ROSE-Nav 예비 실험에서 선별했습니다.** 정책 간 비교를 해석할 때 이 선별 과정과 서로 다른 시드 수를 고려하세요. 기존 질의와 신규 질의는 각각 base, added로 따로 비교할 수 있습니다.
-- 개별 버전은 시드별 평균과 표본 표준편차를 제공합니다. 통합 범위는 다섯 정책 모두에서 채점된 환경·과제·질의·시드 조합만 사용합니다. trials.csv에서 common이 True인 행을 고르면 됩니다. 질의마다 같은 가중치를 주고, 조건부 지표는 분자와 분모에 같은 시행 가중치를 적용합니다. 총 19회는 개별 버전에서만 집계했습니다.
+- 개별 버전은 시드별 평균과 표본 표준편차를 제공합니다. 통합 범위는 다섯 정책 모두에서 채점된 환경·과제·질의·시드 조합만 사용합니다. trials.csv에서 common이 True인 행을 고르면 됩니다. 질의마다 같은 가중치를 주고, 조건부 지표는 분자와 분모에 같은 시행 가중치를 적용합니다. 총 15회는 개별 버전에서만 집계했습니다.
 - 이 자료는 두 개발 환경에서 수행한 자체 연구 결과입니다. 다른 환경과 공식 대회 평가로 일반화할 때는 추가 검증이 필요합니다.
 
 ## 시행별 열과 평가 기준

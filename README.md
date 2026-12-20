@@ -8,6 +8,6 @@ ROSE-Nav combines exploration of unknown space with additional views of objects 
 
 ## Evaluation data
 
-The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers an extended evaluation of five policies on 58 queries across two simulated homes. It includes 1,084 scored trials, of which 1,065 share the same conditions across all five policies. The [project page](https://kante2.github.io/ROSE_Nav/#results) reports the earlier 30-query ablation study.
+The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers an extended evaluation of five policies on 58 queries across two simulated homes. It includes 1,085 scored trials, of which 1,070 share the same conditions across all five policies. The [project page](https://kante2.github.io/ROSE_Nav/#results) reports the earlier 30-query ablation study.
 
 [Download CSV files](https://kante2.github.io/ROSE_Nav/rose-nav-data/#data) · [Compare policies](https://kante2.github.io/ROSE_Nav/rose-nav-data/#results) · [Replay trajectories](https://kante2.github.io/ROSE_Nav/rose-nav-data/#replay)
