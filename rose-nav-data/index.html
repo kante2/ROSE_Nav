@@ -113,7 +113,7 @@
   <div id="failure" role="alert" hidden></div>
   <section class="wrap block" id="data">
     <div class="heading">
-      <div><h2>데이터 다운로드</h2><p class="meta">Home Building 1 · v38, v48　/　Home Building 2 · v39, v49</p></div>
+      <h2>데이터 다운로드</h2>
       <a href="https://github.com/kante2/ROSE_Nav/tree/main/rose-nav-data#readme" class="deep" target="_blank" rel="noopener">데이터 설명서<svg><use href="#external"/></svg></a>
     </div>
     <div class="files">
@@ -132,6 +132,22 @@
         <span><b>정책별 지표</b><small id="metricFile">근접과 엄격 기준 · CSV</small></span>
         <svg><use href="#save"/></svg>
       </a>
+    </div>
+    <div id="buildings">
+      <h3>홈빌딩별 질의 수</h3>
+      <div class="tableWrap">
+        <table aria-label="홈빌딩별 과제별 질의 수">
+          <thead><tr>
+            <th scope="col">환경 <span>· 버전</span></th>
+            <th scope="col">Q1 <span>수량 추정</span></th>
+            <th scope="col">Q2 <span>물체 찾기</span></th>
+            <th scope="col">Q3 <span>순차 이동</span></th>
+            <th scope="col">합계</th>
+          </tr></thead>
+          <tbody id="buildingRows"></tbody>
+          <tfoot id="buildingTotal"></tfoot>
+        </table>
+      </div>
     </div>
     <details class="dataInfo">
       <summary><span id="dataSummary">데이터 구성과 집계 방식</span><svg><use href="#down"/></svg></summary>

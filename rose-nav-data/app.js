@@ -320,21 +320,44 @@ function wire() {
   };
 }
 
+function buildingSummary(tags) {
+  // Use inventory counts, independent of the selected scoring mode and number of seeds.
+  const scenes = [...new Set(tags.map(tag => db.tags[tag]))].sort();
+  const totals = tasks.map(() => 0);
+  function row(name, versions, counts) {
+    const sum = counts.reduce((a,b) => a+b, 0);
+    return '<tr><th scope="row">' + escape(name) +
+      (versions.length ? '<small>' + escape(versions.join(' + ')) + '</small>' : '') +
+      '</th>' + [...counts,sum].map(n => '<td>' + n + '</td>').join('') + '</tr>';
+  }
+  $('buildingRows').innerHTML = scenes.map(scene => {
+    const versions = tags.filter(t => db.tags[t] === scene);
+    const counts = tasks.map((task,i) => {
+      const n = versions.reduce((sum,t) => sum + db.views[t].seed.counts[task][0], 0);
+      totals[i] += n;
+      return n;
+    });
+    return row('홈빌딩 ' + scene.split('_').at(-1), versions, counts);
+  }).join('');
+  $('buildingTotal').innerHTML = row('전체', [], totals);
+}
+
 function dataSummary(tags) {
+  buildingSummary(tags);
   const n = db.runs.length.toLocaleString('ko-KR');
   const texts = new Set(questions.map(q => q.query)).size;
   const full = db.runs.filter(r => r.common).length.toLocaleString('ko-KR');
   $('questionFile').textContent = questions.length + '개 질의 · 영어 ' + texts + '문장 · CSV';
   $('trialFile').textContent = n + '회 · 정책과 시드별 · CSV';
   $('metricFile').textContent = Object.keys(db.views).length + '개 범위 · 근접과 엄격 · CSV';
-  $('dataSummary').textContent = '전체 ' + n + '회 중 공통 시행 ' + full + '회 · 버전별 구성 보기';
+  $('dataSummary').textContent = '전체 ' + n + '회 중 공통 시행 ' + full + '회 · 버전별 상세 보기';
   $('breakdown').innerHTML = '<table aria-label="버전별 질의와 시행 수"><thead><tr><th>버전</th><th>환경</th>' +
-    '<th>Q1</th><th>Q2</th><th>Q3</th><th>전체 시행</th><th>공통 시행</th></tr></thead><tbody>' +
-    tags.map(tag => {
+    '<th>Q1</th><th>Q2</th><th>Q3</th><th>질의 합계</th><th>전체 시행</th><th>공통 시행</th></tr></thead><tbody>' +
+    [...tags].sort((a,b) => db.tags[a].localeCompare(db.tags[b])).map(tag => {
       const v = db.views[tag];
       return '<tr><th scope="row">' + escape(tag) + '</th><td>홈빌딩 ' + escape(db.tags[tag].split('_').at(-1)) + '</td>' +
         tasks.map(q => '<td>' + v.seed.counts[q][0] + '</td>').join('') +
-        '<td>' + v.seed.n + '</td><td>' + v.question.n + '</td></tr>';
+        '<td>' + howMany(v.seed) + '</td><td>' + v.seed.n + '</td><td>' + v.question.n + '</td></tr>';
     }).join('') + '</tbody></table>';
 }
 
@@ -366,7 +389,7 @@ async function init() {
   const selected = db.runs.find(r => r.id && r.id === params.get('trial'));
   if (selected) openQuestion(questions.find(q => q.runs.includes(selected)).id, selected);
   else queries();
-  if (['#data','#results','#replay','#queries'].includes(location.hash)) {
+  if (['#data','#buildings','#results','#replay','#queries'].includes(location.hash)) {
     $(location.hash.slice(1)).scrollIntoView({behavior:'instant'});
   }
 }

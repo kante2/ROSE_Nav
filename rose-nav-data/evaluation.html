@@ -8,7 +8,7 @@
 :root{--navy:#142f46;--ink:#19344b;--muted:#51687e;--line:#dce6eb;--head:#f0f5f8;--green:#006b57;--blue:#224f94;--accent:#1459a0;--added:#e7f0fc}
 *{box-sizing:border-box}
 body{background:#f4f7fa;color:var(--ink);margin:0;font:14px/1.5 system-ui,"Noto Sans CJK KR",sans-serif;word-break:keep-all;font-variant-numeric:tabular-nums}
-header{background:var(--navy);color:white}main,.top{max-width:1540px;margin:auto;padding:0 3vw}
+header{background:var(--navy);color:white}header .wordmark{color:white}main,.top{max-width:1540px;margin:auto;padding:0 3vw}
 .top,.bar,.line,.heading,.right,.tools,.legend,.query-controls,summary{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
 .top,.bar,.heading,summary{justify-content:space-between}
 .top{padding-block:18px}.wordmark{font-size:18px;letter-spacing:-.4px;font-weight:730}.wordmark svg{vertical-align:middle;margin-right:8px}.wordmark span{font-size:15px;padding-left:14px;margin-left:12px;border-left:1px solid #658194;color:#d8e7f3;font-weight:500}
@@ -27,6 +27,13 @@ main{padding-block:22px 42px}h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2.1vw,2
 .panels>div:first-child{background:#eaf2f7;border-radius:10px 0 0 10px}
 .panels b{font-size:24px;color:var(--navy);font-weight:700;letter-spacing:-.5px;margin-right:10px}
 .panels p{font-size:13px;font-weight:650}.panels span{font-size:13px;color:var(--muted)}
+.countTable{border:1px solid var(--line);border-radius:11px;background:white;overflow:hidden;margin:16px 0 11px}
+.countTable table{table-layout:fixed}
+.countTable tr>*:first-child{width:27%;min-width:0}
+.countTable td:last-child{font-weight:700}
+.countTable small{font-weight:450;margin-left:9px;font-size:12px;color:var(--muted)}
+.countTable tfoot tr>*{font-weight:700;color:var(--navy);background:#eaf2f7;border-top:1px solid var(--line);border-bottom:0}
+.countTable tfoot tr+tr>*{font-weight:500;color:var(--muted);font-size:12px;background:#fafcfd}
 #rules,.desc,.hint,footer,.notice{font-size:13px;color:var(--muted);line-height:1.68}
 #rules{margin-bottom:14px}#rules b{color:var(--ink)}
 .legend{font-size:13px;color:var(--muted);gap:16px}.legend i,.dot{display:inline-block;width:9px;height:9px;border-radius:3px;vertical-align:1px;margin-right:5px}
@@ -70,7 +77,7 @@ details[open]>summary:before{transform:rotate(90deg)}
 input{vertical-align:middle}.definitions{display:grid;gap:14px 26px;grid-template-columns:repeat(2,1fr);color:var(--muted);font-size:13px}
 .definitions b{display:block;color:var(--ink);margin-bottom:3px}
 footer{margin-top:20px}footer p{margin-bottom:7px}a{text-decoration:none}
-@media(max-width:900px){.panels>div{padding:12px}.panels b{font-size:21px}.panels span{display:block}.plot{grid-template-columns:1fr}.legend{gap:9px}td,th{padding:8px 11px}.eng{display:none}.bar,.tools{gap:8px}}
+@media(max-width:900px){.countTable small{display:block;margin:2px 0 0;font-size:11px}.countTable th,.countTable td{padding:8px 6px}.countTable thead span{display:none}.countTable tr>*:first-child{width:31%;padding-left:9px}.panels>div{padding:12px}.panels b{font-size:21px}.panels span{display:block}.plot{grid-template-columns:1fr}.legend{gap:9px}td,th{padding:8px 11px}.eng{display:none}.bar,.tools{gap:8px}}
 @media(max-width:600px){main,.top{padding:14px 10px}.wordmark{font-size:16px}.wordmark span{font-size:13px;margin-left:7px;padding-left:8px}
 .panels{grid-template-columns:1fr 1fr}.panels>div:nth-child(n+3){border-top:1px solid var(--line)}.panels>div:first-child{border-radius:10px 0 0 0}.tools{width:100%}.tools label{flex:1}.tools select{margin:3px 0 0;display:block;width:100%}.tabs button{font-size:12px;padding:5px 8px}
 .heading,summary{padding:12px}.query-controls{margin-inline:12px}.grow{order:3;flex-basis:100%}.definitions{grid-template-columns:1fr}
@@ -214,6 +221,31 @@ function panel(task){
  if(task==='Q3')notes.push('목표 방 밖에서 출발한 '+away+'문항으로 진입 시간 계산');
  return '<section><div class="heading"><h2><span class="badge">'+task+'</span>'+labels[task]+'<span class="eng">'+english[task]+'</span></h2><span class="desc">'+notes.join('　·　')+'</span></div>'+scoreTable(task)+'</section>';
 }
+function renderCounts(tags){
+ const scenes=[...new Set(tags.map(t=>db.tags[t]))].sort();
+ const counts=tasks.map(t=>[t+' '+labels[t],...view.counts[t].slice(0,2)]);
+ const total=counts.reduce((n,row)=>n+row[1],0);
+ if(scenes.length===1){
+  $('counts').className='panels';
+  counts.unshift(['사용 질의',total,view.n]);
+  $('counts').innerHTML=counts.map(([name,n,runs])=>'<div><p>'+name+'</p><b>'+n+'개</b><span>'+runs.toLocaleString('ko-KR')+'회 채점</span></div>').join('');
+  return;
+ }
+ const body=scenes.map(scene=>{
+  const versions=tags.filter(t=>db.tags[t]===scene);
+  const rows=cache.filter(r=>r.scene===scene);
+  const sizes=tasks.map(t=>new Set(rows.filter(r=>r.task===t).map(r=>r.query)).size);
+  return '<tr><th scope="row">홈빌딩 '+clean(scene.split('_').pop())+'<small>'+clean(versions.join(' + '))+'</small></th>'+
+   [...sizes,sizes.reduce((a,b)=>a+b,0)].map(n=>'<td>'+n+'</td>').join('')+'</tr>';
+ }).join('');
+ const totals=[...counts,['합계',total,view.n]];
+ $('counts').className='countTable';
+ $('counts').innerHTML='<table aria-label="선택 범위의 홈빌딩별 질의 수"><thead><tr><th scope="col">홈빌딩별 질의 수</th>'+
+  tasks.map(t=>'<th scope="col">'+t+' <span>'+labels[t]+'</span></th>').join('')+'<th scope="col">합계</th></tr></thead>'+
+  '<tbody>'+body+'</tbody><tfoot><tr><th scope="row">질의 합계</th>'+
+  totals.map(([,n])=>'<td>'+n+'</td>').join('')+'</tr><tr><th scope="row">채점 시행</th>'+
+  totals.map(([,,runs])=>'<td>'+runs.toLocaleString('ko-KR')+'회</td>').join('')+'</tr></tfoot></table>';
+}
 function render(){
  view=db.views[key][$('weight').value];
  entries=view.modes[$('mode').value];
@@ -222,9 +254,8 @@ function render(){
  $('scope').textContent='홈빌딩 '+scope+'　'+tags.join(' + ');
  document.title='ROSE-Nav · '+tags.join(' + ')+' 확장 평가표';
  document.querySelectorAll('#versions button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.view===key)));
- const counts=tasks.map(t=>[t+' '+labels[t],...view.counts[t].slice(0,2)]);
- counts.unshift(['사용 질의',counts.reduce((v,r)=>v+r[1],0),view.n]);
- $('counts').innerHTML=counts.map(([name,n,runs])=>'<div><p>'+name+'</p><b>'+n+'개</b><span>'+runs.toLocaleString('ko-KR')+'회 채점</span></div>').join('');
+ cache=db.runs.filter(r=>tags.includes(r.tag)&&(bySeed()||r.common));
+ renderCounts(tags);
  const seeds=view.seeds.join(', ');
  const formula=bySeed()?'시드별 평균 ± 표본 표준편차':'다섯 정책의 공통 조건 · 질의별 동일 가중';
  const partial=bySeed()&&db.views[key].question.omitted>0?'　<span class="warning">정책별 시행 수가 다름</span>':'';
@@ -235,7 +266,6 @@ function render(){
  $('scores').innerHTML=panels();
  $('micro').innerHTML=scoreTable('micro')+'<div class="hint">'+(bySeed()?'각 시드에서 Q2와 Q3 시행을 모은 뒤 계산한 micro 집계':'Q2와 Q3의 각 질의에 동일한 가중치를 부여한 집계')+'</div>';
  $('sources').innerHTML=link('./#data','데이터 다운로드');
- cache=db.runs.filter(r=>tags.includes(r.tag)&&(bySeed()||r.common));
  fillQuestions();
 }
 function setView(id,restore=false){
