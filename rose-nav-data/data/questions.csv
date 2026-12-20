@@ -1,0 +1,59 @@
+﻿question_id,tag,scene,task,query,trials,common_trials
+v38-q1-01,v38,home_building_1,Q1,How many bedside lamps are in the bedroom with the blue chairs?,22,15
+v38-q1-02,v38,home_building_1,Q1,How many blue chairs are in the bedroom?,25,25
+v38-q1-03,v38,home_building_1,Q1,How many floor-standing air conditioners are in the bedroom?,24,20
+v38-q1-04,v38,home_building_1,Q1,How many towel in the bathroom?,25,25
+v38-q2-05,v38,home_building_1,Q2,Find the air conditioner in the bedroom.,25,25
+v38-q2-06,v38,home_building_1,Q2,Find the blue chair in the bedroom.,25,25
+v38-q2-07,v38,home_building_1,Q2,Find the blue chair next to the bed in the bedroom.,25,25
+v38-q2-08,v38,home_building_1,Q2,Find the clock on the TV cabinet.,25,25
+v38-q2-09,v38,home_building_1,Q2,Find the toilet in the bathroom.,25,25
+v38-q2-10,v38,home_building_1,Q2,Find the towel in the bathroom.,25,25
+v38-q3-11,v38,home_building_1,Q3,First go to the TV in the bedroom and go to the towel in the bathroom.,25,25
+v38-q3-12,v38,home_building_1,Q3,First go to the blue chair next to the bed in the bedroom and go to the towel in the bathroom.,25,25
+v38-q3-13,v38,home_building_1,Q3,First go to the toilet in the bathroom and go to the table next to the bed in the bedroom.,25,25
+v38-q3-14,v38,home_building_1,Q3,First go to the towel in the bathroom and go to the blue chair next to the bed in the bedroom.,25,25
+v38-q3-15,v38,home_building_1,Q3,"First go to the towel in the bathroom, then go to the chair in the bedroom.",25,25
+v39-q1-16,v39,home_building_2,Q1,How many pictures are above the TV in the living room?,25,25
+v39-q1-17,v39,home_building_2,Q1,How many potted plants are in the bedroom with the dressing table?,24,20
+v39-q1-18,v39,home_building_2,Q1,How many red pillows are on the sofa?,25,25
+v39-q1-19,v39,home_building_2,Q1,How many table lamps are in the bedroom with the wardrobe?,25,25
+v39-q1-20,v39,home_building_2,Q1,How many towels are in the bathroom?,25,25
+v39-q1-21,v39,home_building_2,Q1,How many wine bottles are on the coffee table?,25,25
+v39-q2-22,v39,home_building_2,Q2,Find a nightstand in either bedroom.,25,25
+v39-q2-23,v39,home_building_2,Q2,Find a pillow on a bed in either bedroom.,25,25
+v39-q2-24,v39,home_building_2,Q2,Find the kettle on the coffee table.,25,25
+v39-q2-25,v39,home_building_2,Q2,Find the lamp on the nightstand that has the photo on it.,25,25
+v39-q2-26,v39,home_building_2,Q2,Find the sink below the mirror in the bathroom.,25,25
+v39-q2-27,v39,home_building_2,Q2,Find the sofa in the living room.,25,25
+v39-q2-28,v39,home_building_2,Q2,Find the trash can next to the toilet in the bathroom.,25,25
+v39-q3-29,v39,home_building_2,Q3,"First go to a potted plant in the living room, then go to a potted plant in either bedroom.",25,25
+v39-q3-30,v39,home_building_2,Q3,"First go to the coffee table in the living room, then go to a bed in either bedroom.",25,25
+v39-q3-31,v39,home_building_2,Q3,"First go to the coffee table in the living room, then go to the TV in the bedroom.",25,25
+v39-q3-32,v39,home_building_2,Q3,"First go to the sofa in the living room, then go to a lamp on a nightstand in either bedroom.",25,25
+v39-q3-33,v39,home_building_2,Q3,"First go to the toilet in the bathroom, then go to a bed in either bedroom.",25,25
+v39-q3-34,v39,home_building_2,Q3,"First go to the toilet in the bathroom, then go to the coffee table in the living room.",25,25
+v48-q1-35,v48,home_building_1,Q1,How many TVs are in the bedroom with the blue chairs?,10,10
+v48-q1-36,v48,home_building_1,Q1,How many coffee tables are in the living room?,10,10
+v48-q1-37,v48,home_building_1,Q1,How many sofas are directly below the framed pictures in the living room?,10,10
+v48-q1-38,v48,home_building_1,Q1,How many toilets are in the bathroom?,10,10
+v48-q2-39,v48,home_building_1,Q2,Find a pillow on a sofa in the living room.,10,10
+v48-q2-40,v48,home_building_1,Q2,Find a potted plant in the living room.,10,10
+v48-q2-41,v48,home_building_1,Q2,Find a sofa with pillows on it in the living room.,10,10
+v48-q2-42,v48,home_building_1,Q2,Find the picture above the sofa in the living room.,10,10
+v48-q3-43,v48,home_building_1,Q3,"First go to a sofa with pillows on it in the living room, then go to the sink in the bathroom.",10,10
+v48-q3-44,v48,home_building_1,Q3,"First go to a sofa with pillows on it in the living room, then go to the toilet in the bathroom.",10,10
+v48-q3-45,v48,home_building_1,Q3,"First go to the toilet in the bathroom, then go to a TV in either bedroom.",10,10
+v48-q3-46,v48,home_building_1,Q3,"First go to the toilet in the bathroom, then go to a potted plant in either bedroom.",10,10
+v49-q1-47,v49,home_building_2,Q1,How many TVs are in the living room?,10,10
+v49-q1-48,v49,home_building_2,Q1,How many coffee tables are in the living room?,10,10
+v49-q1-49,v49,home_building_2,Q1,How many nightstands are in the bedroom with the wardrobe?,9,5
+v49-q1-50,v49,home_building_2,Q1,How many sofas are in the living room?,10,10
+v49-q2-51,v49,home_building_2,Q2,Find the TV cabinet in the living room.,10,10
+v49-q2-52,v49,home_building_2,Q2,Find the TV in the living room.,10,10
+v49-q2-53,v49,home_building_2,Q2,Find the coffee table in the living room.,10,10
+v49-q2-54,v49,home_building_2,Q2,Find the side table next to the sofa in the living room.,10,10
+v49-q3-55,v49,home_building_2,Q3,"First go to a pillow on the sofa in the living room, then go to the sink in the bathroom.",10,10
+v49-q3-56,v49,home_building_2,Q3,"First go to the coffee table in the living room, then go to the sink in the bathroom.",10,10
+v49-q3-57,v49,home_building_2,Q3,"First go to the lamp on the side table in the living room, then go to the sink in the bathroom.",10,10
+v49-q3-58,v49,home_building_2,Q3,"First go to the sofa in the living room, then go to the toilet in the bathroom.",10,10

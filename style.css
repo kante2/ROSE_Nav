@@ -88,3 +88,31 @@ footer a { margin-left: auto; }
   .map b { font-size: .83rem; }
 
 }
+
+.project-links, .data-links { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1rem; }
+.project-links { justify-content: center; margin-top: 1.35rem; }
+.project-links .paper { margin: 0; }
+.dataset-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 21px;
+  border: 1px solid var(--rose);
+  color: var(--rose);
+  font-size: .94rem;
+  border-radius: 30px;
+}
+.dataset-link svg { width: 16px; height: 16px; }
+.dataset-link:hover { background: #fbf0f4; }
+@media (max-width: 520px) {
+  nav { gap: 12px; font-size: .8rem; }
+  nav strong { font-size: 1rem; }
+  .project-links { gap: .9rem .55rem; }
+  .project-links .paper, .dataset-link { padding-inline: 12px; gap: 6px; font-size: .85rem; }
+  .project-links .result-link { flex-basis: 100%; font-size: .9rem; }
+}
+@media (max-width: 360px) {
+  nav { gap: 8px; font-size: .74rem; }
+  nav strong { font-size: .9rem; }
+  .project-links .paper, .dataset-link { padding-inline: 9px; font-size: .8rem; }
+}

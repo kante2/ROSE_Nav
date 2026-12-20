@@ -1,0 +1,2431 @@
+﻿scope,tags,weighting,criterion,task,policy,questions,runs,metric,mean,seed_sd,valid_groups
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,Acc,82.96296296296296,,18
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,MAE,0.24074074074074073,,18
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,Time,282.3573148148148,,18
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,OFC,22.221797810033106,,17
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,OFC_T,22.221797810033106,,17
+all,v38+v39+v48+v49,question,near,Q1,sysnav,18,61,AUC,12.709868227594068,,17
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,Acc,83.61111111111111,,18
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,MAE,0.18611111111111112,,18
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,Time,282.8119444444444,,18
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,OFC,26.27928444104915,,17
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,OFC_T,26.27928444104915,,17
+all,v38+v39+v48+v49,question,near,Q1,frontier,18,61,AUC,16.231329440867256,,17
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,Acc,92.31481481481482,,18
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,MAE,0.12129629629629629,,18
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,Time,293.9943518518519,,18
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,OFC,28.60485103132162,,17
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,OFC_T,28.60485103132162,,17
+all,v38+v39+v48+v49,question,near,Q1,room,18,61,AUC,17.093820020432414,,17
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,Acc,89.25925925925927,,18
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,MAE,0.2037037037037037,,18
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,Time,270.7660185185185,,18
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,OFC,23.997326203208555,,17
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,OFC_T,23.997326203208555,,17
+all,v38+v39+v48+v49,question,near,Q1,hull,18,61,AUC,15.71394360774613,,17
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,Acc,92.68518518518518,,18
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,MAE,0.11018518518518518,,18
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,Time,271.32935185185187,,18
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,OFC,31.636108989050165,,17
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,OFC_T,31.34899414311179,,17
+all,v38+v39+v48+v49,question,near,Q1,room_hull_R2,18,61,AUC,20.928803339517625,,17
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,SR,79.04761904761905,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,SPT,42.272063492063495,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,AT,279.1397590361446,,20
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,OFC,29.24091672411,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,SPL,13.91134890486614,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,OFC_T,26.267547578471948,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,AUC,17.50574419255992,,21
+all,v38+v39+v48+v49,question,near,Q2,sysnav,21,81,LocAcc,64.28571428571429,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,SR,82.38095238095238,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,SPT,43.70865079365079,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,AT,281.65953757225435,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,OFC,29.00153713389007,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,SPL,13.05274060580218,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,OFC_T,27.84957432856592,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,AUC,19.253768045924108,,21
+all,v38+v39+v48+v49,question,near,Q2,frontier,21,81,LocAcc,65.23809523809524,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,SR,76.19047619047619,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,SPT,45.81674603174603,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,AT,239.193125,,19
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,OFC,28.996068279681726,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,SPL,15.762497519095174,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,OFC_T,24.980220526439012,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,AUC,18.34672095900187,,21
+all,v38+v39+v48+v49,question,near,Q2,room,21,81,LocAcc,57.142857142857146,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,SR,80.95238095238095,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,SPT,44.42968253968254,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,AT,270.6976470588235,,20
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,OFC,27.845217535343586,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,SPL,13.330076503418896,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,OFC_T,26.708517439609874,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,AUC,18.281214550233457,,21
+all,v38+v39+v48+v49,question,near,Q2,hull,21,81,LocAcc,59.523809523809526,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,SR,86.19047619047619,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,SPT,46.77285714285714,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,AT,274.3988950276243,,20
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,OFC,32.737173812804066,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,SPL,16.899033559024172,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,OFC_T,28.648051295110115,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,AUC,20.19564369393001,,21
+all,v38+v39+v48+v49,question,near,Q2,room_hull_R2,21,81,LocAcc,65.23809523809524,,21
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,SR,83.6842105263158,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,SPT,57.44043859649123,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,AT,188.162893081761,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,OFC,34.98409997966953,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,OFC_T,43.33033551564031,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,AUC,33.8160301954707,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,Entry,160.09855555555555,,9
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,First,94.73684210526316,,19
+all,v38+v39+v48+v49,question,near,Q3,sysnav,19,71,Conditional,88.33333333333333,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,SR,78.94736842105263,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,SPT,56.251842105263165,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,AT,172.486,,18
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,OFC,32.948600750004616,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,OFC_T,41.80425296030612,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,AUC,31.860590298329814,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,Entry,154.2198888888889,,9
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,First,91.57894736842105,,19
+all,v38+v39+v48+v49,question,near,Q3,frontier,19,71,Conditional,86.20689655172414,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,SR,84.21052631578948,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,SPT,61.310438596491224,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,AT,163.163125,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,OFC,32.45323170832939,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,OFC_T,41.59042017701407,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,AUC,32.58295505315071,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,Entry,133.3828888888889,,9
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,First,95.26315789473684,,19
+all,v38+v39+v48+v49,question,near,Q3,room,19,71,Conditional,88.39779005524862,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,SR,71.05263157894737,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,SPT,51.853157894736846,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,AT,162.1288888888889,,17
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,OFC,32.07907048083999,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,OFC_T,40.10069374417618,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,AUC,29.83190734018738,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,Entry,177.25188888888889,,9
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,First,91.57894736842105,,19
+all,v38+v39+v48+v49,question,near,Q3,hull,19,71,Conditional,77.58620689655173,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,SR,86.84210526315789,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,SPT,67.83105263157894,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,AT,131.3490909090909,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,OFC,31.349742243834726,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,OFC_T,40.43283296570101,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,AUC,33.61806176006718,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,Entry,117.58266666666665,,9
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,First,93.15789473684211,,19
+all,v38+v39+v48+v49,question,near,Q3,room_hull_R2,19,71,Conditional,93.22033898305085,,19
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,sysnav,40,152,SR,81.25,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,sysnav,40,152,SPT,49.477041666666665,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,sysnav,40,152,AT,234.63107692307693,,39
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,frontier,40,152,SR,80.75,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,frontier,40,152,SPT,49.66666666666667,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,frontier,40,152,AT,230.95975232198143,,39
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room,40,152,SR,80.0,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room,40,152,SPT,53.17625,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room,40,152,AT,201.178125,,38
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,hull,40,152,SR,76.25,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,hull,40,152,SPT,47.95583333333333,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,hull,40,152,AT,222.64262295081969,,37
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room_hull_R2,40,152,SR,86.5,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room_hull_R2,40,152,SPT,56.7755,,40
+all,v38+v39+v48+v49,question,near,Q2+Q3 macro,room_hull_R2,40,152,AT,206.18150289017342,,39
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,Acc,82.96296296296296,,18
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,MAE,0.24074074074074073,,18
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,Time,282.3573148148148,,18
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,OFC,22.221797810033106,,17
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,OFC_T,22.221797810033106,,17
+all,v38+v39+v48+v49,question,strict,Q1,sysnav,18,61,AUC,12.709868227594068,,17
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,Acc,83.61111111111111,,18
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,MAE,0.18611111111111112,,18
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,Time,282.8119444444444,,18
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,OFC,26.27928444104915,,17
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,OFC_T,26.27928444104915,,17
+all,v38+v39+v48+v49,question,strict,Q1,frontier,18,61,AUC,16.231329440867256,,17
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,Acc,92.31481481481482,,18
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,MAE,0.12129629629629629,,18
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,Time,293.9943518518519,,18
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,OFC,28.60485103132162,,17
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,OFC_T,28.60485103132162,,17
+all,v38+v39+v48+v49,question,strict,Q1,room,18,61,AUC,17.093820020432414,,17
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,Acc,89.25925925925927,,18
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,MAE,0.2037037037037037,,18
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,Time,270.7660185185185,,18
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,OFC,23.997326203208555,,17
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,OFC_T,23.997326203208555,,17
+all,v38+v39+v48+v49,question,strict,Q1,hull,18,61,AUC,15.71394360774613,,17
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,Acc,92.68518518518518,,18
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,MAE,0.11018518518518518,,18
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,VR,100.0,,18
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,Time,271.32935185185187,,18
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,OFC,31.636108989050165,,17
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,OFC_T,31.34899414311179,,17
+all,v38+v39+v48+v49,question,strict,Q1,room_hull_R2,18,61,AUC,20.928803339517625,,17
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,SR,78.0952380952381,,21
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,SPT,41.89523809523809,,21
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,AT,278.1219512195122,,20
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,OFC,29.24091672411,,21
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,SPL,,,18
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,OFC_T,26.267547578471948,,21
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,AUC,17.50574419255992,,21
+all,v38+v39+v48+v49,question,strict,Q2,sysnav,21,81,LocAcc,64.28571428571429,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,SR,81.42857142857143,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,SPT,43.384206349206345,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,AT,280.32690058479534,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,OFC,29.00153713389007,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,SPL,,,19
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,OFC_T,27.84957432856592,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,AUC,19.253768045924108,,21
+all,v38+v39+v48+v49,question,strict,Q2,frontier,21,81,LocAcc,65.23809523809524,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,SR,71.42857142857143,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,SPT,43.25047619047619,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,AT,236.696,,18
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,OFC,28.996068279681726,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,SPL,,,18
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,OFC_T,24.980220526439012,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,AUC,18.34672095900187,,21
+all,v38+v39+v48+v49,question,strict,Q2,room,21,81,LocAcc,57.142857142857146,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,SR,79.04761904761905,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,SPT,43.80095238095238,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,AT,267.53493975903615,,20
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,OFC,27.845217535343586,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,SPL,,,19
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,OFC_T,26.708517439609874,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,AUC,18.281214550233457,,21
+all,v38+v39+v48+v49,question,strict,Q2,hull,21,81,LocAcc,59.523809523809526,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,SR,84.28571428571429,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,SPT,45.9052380952381,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,AT,273.2169491525424,,20
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,OFC,32.737173812804066,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,SPL,,,18
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,OFC_T,28.648051295110115,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,AUC,20.19564369393001,,21
+all,v38+v39+v48+v49,question,strict,Q2,room_hull_R2,21,81,LocAcc,65.23809523809524,,21
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,SR,12.105263157894736,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,SPT,8.501315789473685,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,AT,178.6304347826087,,6
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,OFC,34.98409997966953,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,OFC_T,43.33033551564031,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,AUC,33.8160301954707,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,Entry,160.09855555555555,,9
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,First,57.36842105263158,,19
+all,v38+v39+v48+v49,question,strict,Q3,sysnav,19,71,Conditional,21.10091743119266,,15
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,SR,7.368421052631579,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,SPT,4.933859649122806,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,AT,198.24285714285713,,4
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,OFC,32.948600750004616,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,OFC_T,41.80425296030612,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,AUC,31.860590298329814,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,Entry,154.2198888888889,,9
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,First,47.36842105263158,,19
+all,v38+v39+v48+v49,question,strict,Q3,frontier,19,71,Conditional,15.555555555555555,,11
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,SR,17.36842105263158,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,SPT,12.264473684210527,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,AT,176.3181818181818,,8
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,OFC,32.45323170832939,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,OFC_T,41.59042017701407,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,AUC,32.58295505315071,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,Entry,133.3828888888889,,9
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,First,56.8421052631579,,19
+all,v38+v39+v48+v49,question,strict,Q3,room,19,71,Conditional,30.555555555555557,,15
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,SR,7.894736842105263,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,SPT,5.5718421052631575,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,AT,176.54,,4
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,OFC,32.07907048083999,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,OFC_T,40.10069374417618,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,AUC,29.83190734018738,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,Entry,177.25188888888889,,9
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,First,51.05263157894737,,19
+all,v38+v39+v48+v49,question,strict,Q3,hull,19,71,Conditional,15.463917525773196,,15
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,SR,15.263157894736842,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,SPT,11.541578947368421,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,AT,146.29655172413794,,6
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,OFC,31.349742243834726,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,OFC_T,40.43283296570101,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,AUC,33.61806176006718,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,Entry,117.58266666666665,,9
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,First,51.578947368421055,,19
+all,v38+v39+v48+v49,question,strict,Q3,room_hull_R2,19,71,Conditional,29.591836734693878,,14
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,sysnav,40,152,SR,46.75,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,sysnav,40,152,SPT,26.033125000000002,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,sysnav,40,152,AT,265.8850267379679,,26
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,frontier,40,152,SR,46.25,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,frontier,40,152,SPT,25.120291666666667,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,frontier,40,152,AT,274.1151351351351,,25
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room,40,152,SR,45.75,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room,40,152,SPT,28.532125,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room,40,152,AT,225.80819672131148,,26
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,hull,40,152,SR,45.25,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,hull,40,152,SPT,25.642125,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,hull,40,152,AT,259.9939226519337,,24
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,40,152,SR,51.5,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,40,152,SPT,29.5825,,40
+all,v38+v39+v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,40,152,AT,255.3495145631068,,26
+v38,v38,seed,near,Q1,sysnav,4,19,Acc,53.333333333333336,26.087459737497547,5
+v38,v38,seed,near,Q1,sysnav,4,19,MAE,0.6166666666666667,0.47360907461276075,5
+v38,v38,seed,near,Q1,sysnav,4,19,VR,100.0,0.0,5
+v38,v38,seed,near,Q1,sysnav,4,19,Time,358.5883333333333,42.50647197453844,5
+v38,v38,seed,near,Q1,sysnav,4,19,OFC,31.4375,13.694727924156313,5
+v38,v38,seed,near,Q1,sysnav,4,19,OFC_T,31.4375,13.694727924156313,5
+v38,v38,seed,near,Q1,sysnav,4,19,AUC,12.19580853174603,10.974339701193855,5
+v38,v38,seed,near,Q1,frontier,4,19,Acc,66.66666666666666,25.685058345704068,5
+v38,v38,seed,near,Q1,frontier,4,19,MAE,0.4,0.3791437722025775,5
+v38,v38,seed,near,Q1,frontier,4,19,VR,100.0,0.0,5
+v38,v38,seed,near,Q1,frontier,4,19,Time,364.4,57.853000678443635,5
+v38,v38,seed,near,Q1,frontier,4,19,OFC,39.5625,10.565704642064027,5
+v38,v38,seed,near,Q1,frontier,4,19,OFC_T,39.5625,10.565704642064027,5
+v38,v38,seed,near,Q1,frontier,4,19,AUC,14.755251488095237,4.840095304543809,5
+v38,v38,seed,near,Q1,room,4,19,Acc,78.33333333333334,33.124344857252986,5
+v38,v38,seed,near,Q1,room,4,19,MAE,0.26666666666666666,0.4346134936801766,5
+v38,v38,seed,near,Q1,room,4,19,VR,100.0,0.0,5
+v38,v38,seed,near,Q1,room,4,19,Time,359.26,73.22461292147607,5
+v38,v38,seed,near,Q1,room,4,19,OFC,50.083333333333336,9.617635620595927,5
+v38,v38,seed,near,Q1,room,4,19,OFC_T,50.083333333333336,9.617635620595927,5
+v38,v38,seed,near,Q1,room,4,19,AUC,19.407125661375662,7.3040377157397804,5
+v38,v38,seed,near,Q1,hull,4,19,Acc,61.666666666666664,31.51278400198173,5
+v38,v38,seed,near,Q1,hull,4,19,MAE,0.6333333333333333,0.6734034616945641,5
+v38,v38,seed,near,Q1,hull,4,19,VR,100.0,0.0,5
+v38,v38,seed,near,Q1,hull,4,19,Time,377.62166666666667,48.57003591607575,5
+v38,v38,seed,near,Q1,hull,4,19,OFC,27.291666666666668,14.865572409280295,5
+v38,v38,seed,near,Q1,hull,4,19,OFC_T,27.291666666666668,14.865572409280295,5
+v38,v38,seed,near,Q1,hull,4,19,AUC,13.005060515873016,6.927945617002949,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,Acc,80.0,20.91650066335189,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,MAE,0.35,0.33541019662496846,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,VR,100.0,0.0,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,Time,346.485,31.09333027354903,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,OFC,44.791666666666664,5.2807466065152395,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,OFC_T,44.166666666666664,5.432668671002206,5
+v38,v38,seed,near,Q1,room_hull_R2,4,20,AUC,25.30817757936508,4.2625319171953615,5
+v38,v38,seed,near,Q2,sysnav,6,30,SR,90.0,9.128709291752772,5
+v38,v38,seed,near,Q2,sysnav,6,30,SPT,46.190000000000005,6.609845992397241,5
+v38,v38,seed,near,Q2,sysnav,6,30,AT,290.844,41.41510147277198,5
+v38,v38,seed,near,Q2,sysnav,6,30,OFC,35.388888888888886,3.0164799410186554,5
+v38,v38,seed,near,Q2,sysnav,6,30,SPL,19.953662146166284,5.60174230148178,5
+v38,v38,seed,near,Q2,sysnav,6,30,OFC_T,28.5,4.696005657556481,5
+v38,v38,seed,near,Q2,sysnav,6,30,AUC,11.072771164021166,8.184344310076701,5
+v38,v38,seed,near,Q2,sysnav,6,30,LocAcc,80.0,7.453559924999308,5
+v38,v38,seed,near,Q2,frontier,6,30,SR,86.66666666666666,13.944333775567925,5
+v38,v38,seed,near,Q2,frontier,6,30,SPT,46.47888888888889,8.365600861730004,5
+v38,v38,seed,near,Q2,frontier,6,30,AT,276.49733333333336,49.3652148334792,5
+v38,v38,seed,near,Q2,frontier,6,30,OFC,36.416666666666664,2.3598853027160653,5
+v38,v38,seed,near,Q2,frontier,6,30,SPL,19.773060196722675,3.9910511916617297,5
+v38,v38,seed,near,Q2,frontier,6,30,OFC_T,28.5,7.626505113544052,5
+v38,v38,seed,near,Q2,frontier,6,30,AUC,12.335757936507935,6.93519707542334,5
+v38,v38,seed,near,Q2,frontier,6,30,LocAcc,73.33333333333334,25.27625148017184,5
+v38,v38,seed,near,Q2,room,6,30,SR,93.33333333333333,9.128709291752772,5
+v38,v38,seed,near,Q2,room,6,30,SPT,56.18388888888889,7.351349239979569,5
+v38,v38,seed,near,Q2,room,6,30,AT,239.47599999999997,21.02517926994521,5
+v38,v38,seed,near,Q2,room,6,30,OFC,33.38888888888889,4.756412176223109,5
+v38,v38,seed,near,Q2,room,6,30,SPL,25.732734122261526,4.808681574385346,5
+v38,v38,seed,near,Q2,room,6,30,OFC_T,25.0,7.0819715466566455,5
+v38,v38,seed,near,Q2,room,6,30,AUC,12.026825396825398,4.480627456578744,5
+v38,v38,seed,near,Q2,room,6,30,LocAcc,66.66666666666666,0.0,5
+v38,v38,seed,near,Q2,hull,6,30,SR,66.66666666666666,16.666666666666664,5
+v38,v38,seed,near,Q2,hull,6,30,SPT,39.333333333333336,9.296606185811793,5
+v38,v38,seed,near,Q2,hull,6,30,AT,244.52733333333336,29.830886715319437,5
+v38,v38,seed,near,Q2,hull,6,30,OFC,29.805555555555554,10.274774335931713,5
+v38,v38,seed,near,Q2,hull,6,30,SPL,16.910920722249287,4.093536286137568,5
+v38,v38,seed,near,Q2,hull,6,30,OFC_T,24.22222222222222,10.78586466367949,5
+v38,v38,seed,near,Q2,hull,6,30,AUC,10.144281746031748,7.974551555665757,5
+v38,v38,seed,near,Q2,hull,6,30,LocAcc,53.33333333333333,21.730674684008832,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,SR,90.0,14.907119849998598,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,SPT,51.74166666666666,12.979743685526897,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,AT,257.746,42.99109852309221,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,OFC,35.833333333333336,9.283244397472787,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,SPL,26.232495883301862,6.923474518016441,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,OFC_T,28.888888888888893,11.171709751216781,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,AUC,11.965019841269841,4.213481758383863,5
+v38,v38,seed,near,Q2,room_hull_R2,6,30,LocAcc,66.66666666666666,20.412414523193156,5
+v38,v38,seed,near,Q3,sysnav,5,25,SR,80.0,14.142135623730951,5
+v38,v38,seed,near,Q3,sysnav,5,25,SPT,39.95466666666666,12.613102887253573,5
+v38,v38,seed,near,Q3,sysnav,5,25,AT,304.56,75.2367131126819,5
+v38,v38,seed,near,Q3,sysnav,5,25,OFC,46.88253968253969,4.958861373586584,5
+v38,v38,seed,near,Q3,sysnav,5,25,OFC_T,61.18333333333334,6.889605697474036,5
+v38,v38,seed,near,Q3,sysnav,5,25,AUC,36.65503226851852,3.1761633727412275,5
+v38,v38,seed,near,Q3,sysnav,5,25,Entry,216.356,74.6327565081178,5
+v38,v38,seed,near,Q3,sysnav,5,25,First,84.0,8.94427190999916,5
+v38,v38,seed,near,Q3,sysnav,5,25,Conditional,95.0,11.180339887498949,5
+v38,v38,seed,near,Q3,frontier,5,25,SR,64.0,16.73320053068151,5
+v38,v38,seed,near,Q3,frontier,5,25,SPT,27.644666666666673,4.070620072885432,5
+v38,v38,seed,near,Q3,frontier,5,25,AT,324.4616666666667,87.2186077718893,5
+v38,v38,seed,near,Q3,frontier,5,25,OFC,46.81428571428572,3.168275439695669,5
+v38,v38,seed,near,Q3,frontier,5,25,OFC_T,58.25,7.33617369235792,5
+v38,v38,seed,near,Q3,frontier,5,25,AUC,31.02052398148148,5.745848405164763,5
+v38,v38,seed,near,Q3,frontier,5,25,Entry,205.0768,34.02027317938527,5
+v38,v38,seed,near,Q3,frontier,5,25,First,92.0,10.954451150103322,5
+v38,v38,seed,near,Q3,frontier,5,25,Conditional,70.0,20.0,5
+v38,v38,seed,near,Q3,room,5,25,SR,84.0,8.94427190999916,5
+v38,v38,seed,near,Q3,room,5,25,SPT,45.706,9.694994814049384,5
+v38,v38,seed,near,Q3,room,5,25,AT,271.557,75.7808822857058,5
+v38,v38,seed,near,Q3,room,5,25,OFC,48.65793650793651,2.208384852291988,5
+v38,v38,seed,near,Q3,room,5,25,OFC_T,64.18055555555556,3.6577516832807544,5
+v38,v38,seed,near,Q3,room,5,25,AUC,38.535000740740735,4.167141340134116,5
+v38,v38,seed,near,Q3,room,5,25,Entry,190.1208,23.027821286435245,5
+v38,v38,seed,near,Q3,room,5,25,First,92.0,10.954451150103322,5
+v38,v38,seed,near,Q3,room,5,25,Conditional,92.0,10.954451150103322,5
+v38,v38,seed,near,Q3,hull,5,25,SR,64.0,16.73320053068151,5
+v38,v38,seed,near,Q3,hull,5,25,SPT,29.104666666666663,11.219574065989411,5
+v38,v38,seed,near,Q3,hull,5,25,AT,331.16833333333335,46.67436260946688,5
+v38,v38,seed,near,Q3,hull,5,25,OFC,46.66428571428572,7.757731292702512,5
+v38,v38,seed,near,Q3,hull,5,25,OFC_T,57.794444444444444,13.898879739917575,5
+v38,v38,seed,near,Q3,hull,5,25,AUC,27.92772449074074,8.237926708004636,5
+v38,v38,seed,near,Q3,hull,5,25,Entry,273.07160000000005,56.780660165235844,5
+v38,v38,seed,near,Q3,hull,5,25,First,88.0,10.954451150103322,5
+v38,v38,seed,near,Q3,hull,5,25,Conditional,72.0,12.549900398011133,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,SR,76.0,8.94427190999916,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,SPT,50.116,5.934617089585478,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,AT,202.26500000000001,41.87406939264441,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,OFC,43.48934240362812,2.9873426571009634,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,OFC_T,56.363888888888894,5.868745028528377,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,AUC,39.64874037037037,4.2544502849824815,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,Entry,155.8404,56.14368472766994,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,First,84.0,16.73320053068151,5
+v38,v38,seed,near,Q3,room_hull_R2,5,25,Conditional,92.0,10.954451150103322,5
+v38,v38,seed,near,Q2+Q3 micro,sysnav,11,55,SR,85.45454545454545,4.979295977319693,5
+v38,v38,seed,near,Q2+Q3 micro,sysnav,11,55,SPT,43.35575757575758,7.4863715632298415,5
+v38,v38,seed,near,Q2+Q3 micro,sysnav,11,55,AT,295.73133333333334,50.21139991803051,5
+v38,v38,seed,near,Q2+Q3 micro,frontier,11,55,SR,76.36363636363636,12.196734422726125,5
+v38,v38,seed,near,Q2+Q3 micro,frontier,11,55,SPT,37.91787878787879,5.158807605802167,5
+v38,v38,seed,near,Q2+Q3 micro,frontier,11,55,AT,296.49549206349207,61.824332894812834,5
+v38,v38,seed,near,Q2+Q3 micro,room,11,55,SR,89.0909090909091,4.06557814090871,5
+v38,v38,seed,near,Q2+Q3 micro,room,11,55,SPT,51.42121212121212,5.810971009044204,5
+v38,v38,seed,near,Q2+Q3 micro,room,11,55,AT,253.8871111111111,32.937415275970395,5
+v38,v38,seed,near,Q2+Q3 micro,hull,11,55,SR,65.45454545454545,11.853095282186633,5
+v38,v38,seed,near,Q2+Q3 micro,hull,11,55,SPT,34.6839393939394,6.851743207843234,5
+v38,v38,seed,near,Q2+Q3 micro,hull,11,55,AT,282.18035714285713,19.188051983758182,5
+v38,v38,seed,near,Q2+Q3 micro,room_hull_R2,11,55,SR,83.63636363636364,9.95859195463938,5
+v38,v38,seed,near,Q2+Q3 micro,room_hull_R2,11,55,SPT,51.00272727272727,7.601164472072475,5
+v38,v38,seed,near,Q2+Q3 micro,room_hull_R2,11,55,AT,234.22600000000003,29.31331537245489,5
+v38,v38,seed,strict,Q1,sysnav,4,19,Acc,53.333333333333336,26.087459737497547,5
+v38,v38,seed,strict,Q1,sysnav,4,19,MAE,0.6166666666666667,0.47360907461276075,5
+v38,v38,seed,strict,Q1,sysnav,4,19,VR,100.0,0.0,5
+v38,v38,seed,strict,Q1,sysnav,4,19,Time,358.5883333333333,42.50647197453844,5
+v38,v38,seed,strict,Q1,sysnav,4,19,OFC,31.4375,13.694727924156313,5
+v38,v38,seed,strict,Q1,sysnav,4,19,OFC_T,31.4375,13.694727924156313,5
+v38,v38,seed,strict,Q1,sysnav,4,19,AUC,12.19580853174603,10.974339701193855,5
+v38,v38,seed,strict,Q1,frontier,4,19,Acc,66.66666666666666,25.685058345704068,5
+v38,v38,seed,strict,Q1,frontier,4,19,MAE,0.4,0.3791437722025775,5
+v38,v38,seed,strict,Q1,frontier,4,19,VR,100.0,0.0,5
+v38,v38,seed,strict,Q1,frontier,4,19,Time,364.4,57.853000678443635,5
+v38,v38,seed,strict,Q1,frontier,4,19,OFC,39.5625,10.565704642064027,5
+v38,v38,seed,strict,Q1,frontier,4,19,OFC_T,39.5625,10.565704642064027,5
+v38,v38,seed,strict,Q1,frontier,4,19,AUC,14.755251488095237,4.840095304543809,5
+v38,v38,seed,strict,Q1,room,4,19,Acc,78.33333333333334,33.124344857252986,5
+v38,v38,seed,strict,Q1,room,4,19,MAE,0.26666666666666666,0.4346134936801766,5
+v38,v38,seed,strict,Q1,room,4,19,VR,100.0,0.0,5
+v38,v38,seed,strict,Q1,room,4,19,Time,359.26,73.22461292147607,5
+v38,v38,seed,strict,Q1,room,4,19,OFC,50.083333333333336,9.617635620595927,5
+v38,v38,seed,strict,Q1,room,4,19,OFC_T,50.083333333333336,9.617635620595927,5
+v38,v38,seed,strict,Q1,room,4,19,AUC,19.407125661375662,7.3040377157397804,5
+v38,v38,seed,strict,Q1,hull,4,19,Acc,61.666666666666664,31.51278400198173,5
+v38,v38,seed,strict,Q1,hull,4,19,MAE,0.6333333333333333,0.6734034616945641,5
+v38,v38,seed,strict,Q1,hull,4,19,VR,100.0,0.0,5
+v38,v38,seed,strict,Q1,hull,4,19,Time,377.62166666666667,48.57003591607575,5
+v38,v38,seed,strict,Q1,hull,4,19,OFC,27.291666666666668,14.865572409280295,5
+v38,v38,seed,strict,Q1,hull,4,19,OFC_T,27.291666666666668,14.865572409280295,5
+v38,v38,seed,strict,Q1,hull,4,19,AUC,13.005060515873016,6.927945617002949,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,Acc,80.0,20.91650066335189,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,MAE,0.35,0.33541019662496846,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,VR,100.0,0.0,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,Time,346.485,31.09333027354903,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,OFC,44.791666666666664,5.2807466065152395,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,OFC_T,44.166666666666664,5.432668671002206,5
+v38,v38,seed,strict,Q1,room_hull_R2,4,20,AUC,25.30817757936508,4.2625319171953615,5
+v38,v38,seed,strict,Q2,sysnav,6,30,SR,90.0,9.128709291752772,5
+v38,v38,seed,strict,Q2,sysnav,6,30,SPT,46.190000000000005,6.609845992397241,5
+v38,v38,seed,strict,Q2,sysnav,6,30,AT,290.844,41.41510147277198,5
+v38,v38,seed,strict,Q2,sysnav,6,30,OFC,35.388888888888886,3.0164799410186554,5
+v38,v38,seed,strict,Q2,sysnav,6,30,SPL,21.89836438751533,6.185832488222396,5
+v38,v38,seed,strict,Q2,sysnav,6,30,OFC_T,28.5,4.696005657556481,5
+v38,v38,seed,strict,Q2,sysnav,6,30,AUC,11.072771164021166,8.184344310076701,5
+v38,v38,seed,strict,Q2,sysnav,6,30,LocAcc,80.0,7.453559924999308,5
+v38,v38,seed,strict,Q2,frontier,6,30,SR,86.66666666666666,13.944333775567925,5
+v38,v38,seed,strict,Q2,frontier,6,30,SPT,46.47888888888889,8.365600861730004,5
+v38,v38,seed,strict,Q2,frontier,6,30,AT,276.49733333333336,49.3652148334792,5
+v38,v38,seed,strict,Q2,frontier,6,30,OFC,36.416666666666664,2.3598853027160653,5
+v38,v38,seed,strict,Q2,frontier,6,30,SPL,21.622809999952185,4.410889702391137,5
+v38,v38,seed,strict,Q2,frontier,6,30,OFC_T,28.5,7.626505113544052,5
+v38,v38,seed,strict,Q2,frontier,6,30,AUC,12.335757936507935,6.93519707542334,5
+v38,v38,seed,strict,Q2,frontier,6,30,LocAcc,73.33333333333334,25.27625148017184,5
+v38,v38,seed,strict,Q2,room,6,30,SR,93.33333333333333,9.128709291752772,5
+v38,v38,seed,strict,Q2,room,6,30,SPT,56.18388888888889,7.351349239979569,5
+v38,v38,seed,strict,Q2,room,6,30,AT,239.47599999999997,21.02517926994521,5
+v38,v38,seed,strict,Q2,room,6,30,OFC,33.38888888888889,4.756412176223109,5
+v38,v38,seed,strict,Q2,room,6,30,SPL,28.104567130853535,5.28493490353147,5
+v38,v38,seed,strict,Q2,room,6,30,OFC_T,25.0,7.0819715466566455,5
+v38,v38,seed,strict,Q2,room,6,30,AUC,12.026825396825398,4.480627456578744,5
+v38,v38,seed,strict,Q2,room,6,30,LocAcc,66.66666666666666,0.0,5
+v38,v38,seed,strict,Q2,hull,6,30,SR,66.66666666666666,16.666666666666664,5
+v38,v38,seed,strict,Q2,hull,6,30,SPT,39.333333333333336,9.296606185811793,5
+v38,v38,seed,strict,Q2,hull,6,30,AT,244.52733333333336,29.830886715319437,5
+v38,v38,seed,strict,Q2,hull,6,30,OFC,29.805555555555554,10.274774335931713,5
+v38,v38,seed,strict,Q2,hull,6,30,SPL,18.377938623213,4.428965377529687,5
+v38,v38,seed,strict,Q2,hull,6,30,OFC_T,24.22222222222222,10.78586466367949,5
+v38,v38,seed,strict,Q2,hull,6,30,AUC,10.144281746031748,7.974551555665757,5
+v38,v38,seed,strict,Q2,hull,6,30,LocAcc,53.33333333333333,21.730674684008832,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,SR,86.66666666666666,13.944333775567925,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,SPT,49.31388888888888,10.086802089309025,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,AT,259.004,40.70726534934792,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,OFC,35.833333333333336,9.283244397472787,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,SPL,27.94034080910189,6.338201808651251,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,OFC_T,28.888888888888893,11.171709751216781,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,AUC,11.965019841269841,4.213481758383863,5
+v38,v38,seed,strict,Q2,room_hull_R2,6,30,LocAcc,66.66666666666666,20.412414523193156,5
+v38,v38,seed,strict,Q3,sysnav,5,25,SR,12.0,10.954451150103322,5
+v38,v38,seed,strict,Q3,sysnav,5,25,SPT,10.010666666666665,9.189413413754377,5
+v38,v38,seed,strict,Q3,sysnav,5,25,AT,99.46666666666665,41.00491840417846,3
+v38,v38,seed,strict,Q3,sysnav,5,25,OFC,46.88253968253969,4.958861373586584,5
+v38,v38,seed,strict,Q3,sysnav,5,25,OFC_T,61.18333333333334,6.889605697474036,5
+v38,v38,seed,strict,Q3,sysnav,5,25,AUC,36.65503226851852,3.1761633727412275,5
+v38,v38,seed,strict,Q3,sysnav,5,25,Entry,216.356,74.6327565081178,5
+v38,v38,seed,strict,Q3,sysnav,5,25,First,28.0,10.954451150103322,5
+v38,v38,seed,strict,Q3,sysnav,5,25,Conditional,50.0,50.0,5
+v38,v38,seed,strict,Q3,frontier,5,25,SR,4.0,8.94427190999916,5
+v38,v38,seed,strict,Q3,frontier,5,25,SPT,3.474666666666667,7.76959086581927,5
+v38,v38,seed,strict,Q3,frontier,5,25,AT,78.8,,1
+v38,v38,seed,strict,Q3,frontier,5,25,OFC,46.81428571428572,3.168275439695669,5
+v38,v38,seed,strict,Q3,frontier,5,25,OFC_T,58.25,7.33617369235792,5
+v38,v38,seed,strict,Q3,frontier,5,25,AUC,31.02052398148148,5.745848405164763,5
+v38,v38,seed,strict,Q3,frontier,5,25,Entry,205.0768,34.02027317938527,5
+v38,v38,seed,strict,Q3,frontier,5,25,First,36.0,8.94427190999916,5
+v38,v38,seed,strict,Q3,frontier,5,25,Conditional,10.0,22.360679774997898,5
+v38,v38,seed,strict,Q3,room,5,25,SR,16.0,16.73320053068151,5
+v38,v38,seed,strict,Q3,room,5,25,SPT,9.896,9.159853649971101,5
+v38,v38,seed,strict,Q3,room,5,25,AT,195.35,126.65840872204262,3
+v38,v38,seed,strict,Q3,room,5,25,OFC,48.65793650793651,2.208384852291988,5
+v38,v38,seed,strict,Q3,room,5,25,OFC_T,64.18055555555556,3.6577516832807544,5
+v38,v38,seed,strict,Q3,room,5,25,AUC,38.535000740740735,4.167141340134116,5
+v38,v38,seed,strict,Q3,room,5,25,Entry,190.1208,23.027821286435245,5
+v38,v38,seed,strict,Q3,room,5,25,First,32.0,22.80350850198276,5
+v38,v38,seed,strict,Q3,room,5,25,Conditional,41.666666666666664,28.867513459481284,4
+v38,v38,seed,strict,Q3,hull,5,25,SR,0.0,0.0,5
+v38,v38,seed,strict,Q3,hull,5,25,SPT,0.0,0.0,5
+v38,v38,seed,strict,Q3,hull,5,25,AT,,,0
+v38,v38,seed,strict,Q3,hull,5,25,OFC,46.66428571428572,7.757731292702512,5
+v38,v38,seed,strict,Q3,hull,5,25,OFC_T,57.794444444444444,13.898879739917575,5
+v38,v38,seed,strict,Q3,hull,5,25,AUC,27.92772449074074,8.237926708004636,5
+v38,v38,seed,strict,Q3,hull,5,25,Entry,273.07160000000005,56.780660165235844,5
+v38,v38,seed,strict,Q3,hull,5,25,First,32.0,10.954451150103322,5
+v38,v38,seed,strict,Q3,hull,5,25,Conditional,0.0,0.0,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,SR,12.0,10.954451150103322,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,SPT,7.969999999999999,7.828670952906942,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,AT,201.5,122.62630223569494,3
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,OFC,43.48934240362812,2.9873426571009634,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,OFC_T,56.363888888888894,5.868745028528377,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,AUC,39.64874037037037,4.2544502849824815,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,Entry,155.8404,56.14368472766994,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,First,36.0,8.94427190999916,5
+v38,v38,seed,strict,Q3,room_hull_R2,5,25,Conditional,30.0,27.386127875258307,5
+v38,v38,seed,strict,Q2+Q3 micro,sysnav,11,55,SR,54.54545454545455,6.428243465332249,5
+v38,v38,seed,strict,Q2+Q3 micro,sysnav,11,55,SPT,29.744848484848482,6.839711177374303,5
+v38,v38,seed,strict,Q2+Q3 micro,sysnav,11,55,AT,274.30247619047617,52.32716526912231,5
+v38,v38,seed,strict,Q2+Q3 micro,frontier,11,55,SR,49.09090909090909,8.131156281817416,5
+v38,v38,seed,strict,Q2+Q3 micro,frontier,11,55,SPT,26.93151515151515,7.189842595446097,5
+v38,v38,seed,strict,Q2+Q3 micro,frontier,11,55,AT,272.32933333333335,57.2789225534916,5
+v38,v38,seed,strict,Q2+Q3 micro,room,11,55,SR,58.18181818181819,10.365231137264892,5
+v38,v38,seed,strict,Q2+Q3 micro,room,11,55,SPT,35.14393939393939,6.31133731075576,5
+v38,v38,seed,strict,Q2+Q3 micro,room,11,55,AT,237.48811904761905,26.042254039688792,5
+v38,v38,seed,strict,Q2+Q3 micro,hull,11,55,SR,36.36363636363636,9.09090909090909,5
+v38,v38,seed,strict,Q2+Q3 micro,hull,11,55,SPT,21.454545454545457,5.070876101351888,5
+v38,v38,seed,strict,Q2+Q3 micro,hull,11,55,AT,244.52733333333336,29.830886715319437,5
+v38,v38,seed,strict,Q2+Q3 micro,room_hull_R2,11,55,SR,52.72727272727273,9.958591954639381,5
+v38,v38,seed,strict,Q2+Q3 micro,room_hull_R2,11,55,SPT,30.52121212121212,7.044845037174073,5
+v38,v38,seed,strict,Q2+Q3 micro,room_hull_R2,11,55,AT,254.1538095238095,33.53714141527852,5
+v39,v39,seed,near,Q1,sysnav,6,30,Acc,86.66666666666666,7.453559924999301,5
+v39,v39,seed,near,Q1,sysnav,6,30,MAE,0.2,0.13944333775567924,5
+v39,v39,seed,near,Q1,sysnav,6,30,VR,100.0,0.0,5
+v39,v39,seed,near,Q1,sysnav,6,30,Time,266.65999999999997,36.72676249458062,5
+v39,v39,seed,near,Q1,sysnav,6,30,OFC,13.636363636363635,2.032789070454353,5
+v39,v39,seed,near,Q1,sysnav,6,30,OFC_T,13.636363636363635,2.032789070454353,5
+v39,v39,seed,near,Q1,sysnav,6,30,AUC,7.316125541125541,2.4673825483715777,5
+v39,v39,seed,near,Q1,frontier,6,29,Acc,73.33333333333334,25.276251480171833,5
+v39,v39,seed,near,Q1,frontier,6,29,MAE,0.3,0.27386127875258304,5
+v39,v39,seed,near,Q1,frontier,6,29,VR,100.0,0.0,5
+v39,v39,seed,near,Q1,frontier,6,29,Time,285.7386666666667,32.79676776079552,5
+v39,v39,seed,near,Q1,frontier,6,29,OFC,13.954545454545453,0.9033912233796257,5
+v39,v39,seed,near,Q1,frontier,6,29,OFC_T,13.954545454545453,0.9033912233796257,5
+v39,v39,seed,near,Q1,frontier,6,29,AUC,9.688456709956709,1.2935931183578928,5
+v39,v39,seed,near,Q1,room,6,30,Acc,90.0,9.128709291752772,5
+v39,v39,seed,near,Q1,room,6,30,MAE,0.2,0.27386127875258304,5
+v39,v39,seed,near,Q1,room,6,30,VR,100.0,0.0,5
+v39,v39,seed,near,Q1,room,6,30,Time,275.36,10.82203000057444,5
+v39,v39,seed,near,Q1,room,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,room,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,room,6,30,AUC,8.562887445887446,2.0678100674635327,5
+v39,v39,seed,near,Q1,hull,6,30,Acc,90.0,22.360679774997898,5
+v39,v39,seed,near,Q1,hull,6,30,MAE,0.2,0.4472135954999579,5
+v39,v39,seed,near,Q1,hull,6,30,VR,100.0,0.0,5
+v39,v39,seed,near,Q1,hull,6,30,Time,287.7266666666667,26.39206951592341,5
+v39,v39,seed,near,Q1,hull,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,hull,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,hull,6,30,AUC,8.316277056277055,3.0024380700942706,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,Acc,93.33333333333333,9.128709291752772,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,MAE,0.06666666666666667,0.09128709291752768,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,VR,100.0,0.0,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,Time,280.29333333333335,17.59729540456588,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,near,Q1,room_hull_R2,6,30,AUC,8.347497835497835,0.8509320992527265,5
+v39,v39,seed,near,Q2,sysnav,7,35,SR,60.0,21.189138534559035,5
+v39,v39,seed,near,Q2,sysnav,7,35,SPT,36.31761904761905,15.130342856105761,5
+v39,v39,seed,near,Q2,sysnav,7,35,AT,237.921,69.72351167289266,5
+v39,v39,seed,near,Q2,sysnav,7,35,OFC,16.290019504305217,4.0038902298508905,5
+v39,v39,seed,near,Q2,sysnav,7,35,SPL,7.434617474762723,6.064036191029043,5
+v39,v39,seed,near,Q2,sysnav,7,35,OFC_T,17.352171637885924,5.381249078054034,5
+v39,v39,seed,near,Q2,sysnav,7,35,AUC,12.059746704542622,5.304373641213296,5
+v39,v39,seed,near,Q2,sysnav,7,35,LocAcc,45.71428571428571,21.18913853455904,5
+v39,v39,seed,near,Q2,frontier,7,35,SR,65.71428571428571,12.777531299998795,5
+v39,v39,seed,near,Q2,frontier,7,35,SPT,39.74285714285715,12.483817529641273,5
+v39,v39,seed,near,Q2,frontier,7,35,AT,236.936,102.29452321605494,5
+v39,v39,seed,near,Q2,frontier,7,35,OFC,17.696945911231627,4.467363079014522,5
+v39,v39,seed,near,Q2,frontier,7,35,SPL,9.133504716310936,4.6707357264272105,5
+v39,v39,seed,near,Q2,frontier,7,35,OFC_T,17.760334903192046,5.217514121427296,5
+v39,v39,seed,near,Q2,frontier,7,35,AUC,11.063728040666815,4.5845921613474,5
+v39,v39,seed,near,Q2,frontier,7,35,LocAcc,54.28571428571429,11.952286093343938,5
+v39,v39,seed,near,Q2,room,7,35,SR,77.14285714285714,12.777531299998797,5
+v39,v39,seed,near,Q2,room,7,35,SPT,45.617619047619044,11.230192514952826,5
+v39,v39,seed,near,Q2,room,7,35,AT,246.01542857142857,61.865018192176805,5
+v39,v39,seed,near,Q2,room,7,35,OFC,20.320631749203176,1.9763188437352577,5
+v39,v39,seed,near,Q2,room,7,35,SPL,12.249064209913067,4.4368349462536,5
+v39,v39,seed,near,Q2,room,7,35,OFC_T,19.25693354264783,4.062098949828635,5
+v39,v39,seed,near,Q2,room,7,35,AUC,14.004692507039445,4.934882389198316,5
+v39,v39,seed,near,Q2,room,7,35,LocAcc,57.14285714285713,17.49635530559413,5
+v39,v39,seed,near,Q2,hull,7,35,SR,71.42857142857143,17.49635530559413,5
+v39,v39,seed,near,Q2,hull,7,35,SPT,40.769999999999996,9.008642644163958,5
+v39,v39,seed,near,Q2,hull,7,35,AT,248.2177142857143,94.08736955644483,5
+v39,v39,seed,near,Q2,hull,7,35,OFC,16.260644117786974,3.597592549127363,5
+v39,v39,seed,near,Q2,hull,7,35,SPL,9.631814285712405,4.111759430866501,5
+v39,v39,seed,near,Q2,hull,7,35,OFC_T,16.72422815279958,6.512612052697764,5
+v39,v39,seed,near,Q2,hull,7,35,AUC,9.877350427350427,4.099241403743084,5
+v39,v39,seed,near,Q2,hull,7,35,LocAcc,54.28571428571428,21.189138534559035,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,SR,88.57142857142857,6.388765649999402,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,SPT,46.86380952380952,9.762787619775589,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,AT,279.7714285714286,77.71372919020503,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,OFC,25.874125874125877,4.495365035293698,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,SPL,12.397205070660233,5.316757068866282,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,OFC_T,23.40659340659341,6.908823911576941,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,AUC,16.85664536144128,5.048686591483363,5
+v39,v39,seed,near,Q2,room_hull_R2,7,35,LocAcc,74.28571428571429,18.62629258629328,5
+v39,v39,seed,near,Q3,sysnav,6,30,SR,73.33333333333333,14.907119849998596,5
+v39,v39,seed,near,Q3,sysnav,6,30,SPT,54.13666666666667,10.833572183976628,5
+v39,v39,seed,near,Q3,sysnav,6,30,AT,153.72899999999998,48.400180319912046,5
+v39,v39,seed,near,Q3,sysnav,6,30,OFC,28.28879163995797,3.5856307427920737,5
+v39,v39,seed,near,Q3,sysnav,6,30,OFC_T,37.380968845218334,4.902469550594313,5
+v39,v39,seed,near,Q3,sysnav,6,30,AUC,34.60242151584016,4.00063560735577,5
+v39,v39,seed,near,Q3,sysnav,6,30,Entry,123.596,113.52641192691682,5
+v39,v39,seed,near,Q3,sysnav,6,30,First,96.66666666666667,7.453559924999294,5
+v39,v39,seed,near,Q3,sysnav,6,30,Conditional,75.33333333333334,11.205157542647747,5
+v39,v39,seed,near,Q3,frontier,6,30,SR,80.0,7.453559924999294,5
+v39,v39,seed,near,Q3,frontier,6,30,SPT,62.16444444444444,7.6906226469337895,5
+v39,v39,seed,near,Q3,frontier,6,30,AT,132.714,48.67901169908855,5
+v39,v39,seed,near,Q3,frontier,6,30,OFC,27.058652544960857,4.426272829562062,5
+v39,v39,seed,near,Q3,frontier,6,30,OFC_T,37.678286657749126,4.900458877141374,5
+v39,v39,seed,near,Q3,frontier,6,30,AUC,34.74933874065561,4.479668714203756,5
+v39,v39,seed,near,Q3,frontier,6,30,Entry,132.32999999999998,111.02752012451687,5
+v39,v39,seed,near,Q3,frontier,6,30,First,96.66666666666667,7.453559924999294,5
+v39,v39,seed,near,Q3,frontier,6,30,Conditional,83.33333333333334,11.785113019775796,5
+v39,v39,seed,near,Q3,room,6,30,SR,80.0,13.944333775567923,5
+v39,v39,seed,near,Q3,room,6,30,SPT,60.94888888888888,14.92040748148589,5
+v39,v39,seed,near,Q3,room,6,30,AT,146.63466666666665,39.40178750880331,5
+v39,v39,seed,near,Q3,room,6,30,OFC,25.313083017951172,4.33918300298677,5
+v39,v39,seed,near,Q3,room,6,30,OFC_T,35.320273877576106,5.273971616041763,5
+v39,v39,seed,near,Q3,room,6,30,AUC,32.929528502317275,4.959578201855903,5
+v39,v39,seed,near,Q3,room,6,30,Entry,68.26599999999999,10.847001544205664,5
+v39,v39,seed,near,Q3,room,6,30,First,100.0,0.0,5
+v39,v39,seed,near,Q3,room,6,30,Conditional,80.0,13.944333775567932,5
+v39,v39,seed,near,Q3,hull,6,30,SR,80.0,21.73067468400883,5
+v39,v39,seed,near,Q3,hull,6,30,SPT,61.91722222222222,13.066074279136073,5
+v39,v39,seed,near,Q3,hull,6,30,AT,127.14666666666668,47.539918022179585,5
+v39,v39,seed,near,Q3,hull,6,30,OFC,28.41318947467527,1.3567538470377105,5
+v39,v39,seed,near,Q3,hull,6,30,OFC_T,37.26942222378328,1.0975342629477902,5
+v39,v39,seed,near,Q3,hull,6,30,AUC,34.59503350789114,1.3522270843304138,5
+v39,v39,seed,near,Q3,hull,6,30,Entry,59.097,8.254383380967955,5
+v39,v39,seed,near,Q3,hull,6,30,First,100.0,0.0,5
+v39,v39,seed,near,Q3,hull,6,30,Conditional,80.0,21.730674684008832,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,SR,86.66666666666666,13.944333775567925,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,SPT,67.20722222222221,14.044315004677774,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,AT,137.62533333333334,44.86583565352248,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,OFC,27.00905144363562,3.1339385811139793,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,OFC_T,37.36031838719465,3.863874131837363,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,AUC,34.51406181394826,3.750430132928042,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,Entry,79.011,21.69824745227135,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,First,100.0,0.0,5
+v39,v39,seed,near,Q3,room_hull_R2,6,30,Conditional,86.66666666666667,13.944333775567928,5
+v39,v39,seed,near,Q2+Q3 micro,sysnav,13,65,SR,66.15384615384616,8.77058019307029,5
+v39,v39,seed,near,Q2+Q3 micro,sysnav,13,65,SPT,44.54179487179487,6.901599674976501,5
+v39,v39,seed,near,Q2+Q3 micro,sysnav,13,65,AT,194.97316666666666,47.73056032270243,5
+v39,v39,seed,near,Q2+Q3 micro,frontier,13,65,SR,72.3076923076923,8.770580193070291,5
+v39,v39,seed,near,Q2+Q3 micro,frontier,13,65,SPT,50.09128205128205,9.779802577840641,5
+v39,v39,seed,near,Q2+Q3 micro,frontier,13,65,AT,185.56127272727275,58.53831434130851,5
+v39,v39,seed,near,Q2+Q3 micro,room,13,65,SR,78.46153846153845,10.02954216185023,5
+v39,v39,seed,near,Q2+Q3 micro,room,13,65,SPT,52.69358974358975,9.97378936808745,5
+v39,v39,seed,near,Q2+Q3 micro,room,13,65,AT,198.1809696969697,44.85564458533849,5
+v39,v39,seed,near,Q2+Q3 micro,hull,13,65,SR,75.38461538461539,10.029542161850229,5
+v39,v39,seed,near,Q2+Q3 micro,hull,13,65,SPT,50.53025641025641,6.011205813480222,5
+v39,v39,seed,near,Q2+Q3 micro,hull,13,65,AT,194.53179292929292,54.43811779252992,5
+v39,v39,seed,near,Q2+Q3 micro,room_hull_R2,13,65,SR,87.6923076923077,8.770580193070293,5
+v39,v39,seed,near,Q2+Q3 micro,room_hull_R2,13,65,SPT,56.253076923076925,1.8843102404282512,5
+v39,v39,seed,near,Q2+Q3 micro,room_hull_R2,13,65,AT,212.6934289044289,31.43178099216421,5
+v39,v39,seed,strict,Q1,sysnav,6,30,Acc,86.66666666666666,7.453559924999301,5
+v39,v39,seed,strict,Q1,sysnav,6,30,MAE,0.2,0.13944333775567924,5
+v39,v39,seed,strict,Q1,sysnav,6,30,VR,100.0,0.0,5
+v39,v39,seed,strict,Q1,sysnav,6,30,Time,266.65999999999997,36.72676249458062,5
+v39,v39,seed,strict,Q1,sysnav,6,30,OFC,13.636363636363635,2.032789070454353,5
+v39,v39,seed,strict,Q1,sysnav,6,30,OFC_T,13.636363636363635,2.032789070454353,5
+v39,v39,seed,strict,Q1,sysnav,6,30,AUC,7.316125541125541,2.4673825483715777,5
+v39,v39,seed,strict,Q1,frontier,6,29,Acc,73.33333333333334,25.276251480171833,5
+v39,v39,seed,strict,Q1,frontier,6,29,MAE,0.3,0.27386127875258304,5
+v39,v39,seed,strict,Q1,frontier,6,29,VR,100.0,0.0,5
+v39,v39,seed,strict,Q1,frontier,6,29,Time,285.7386666666667,32.79676776079552,5
+v39,v39,seed,strict,Q1,frontier,6,29,OFC,13.954545454545453,0.9033912233796257,5
+v39,v39,seed,strict,Q1,frontier,6,29,OFC_T,13.954545454545453,0.9033912233796257,5
+v39,v39,seed,strict,Q1,frontier,6,29,AUC,9.688456709956709,1.2935931183578928,5
+v39,v39,seed,strict,Q1,room,6,30,Acc,90.0,9.128709291752772,5
+v39,v39,seed,strict,Q1,room,6,30,MAE,0.2,0.27386127875258304,5
+v39,v39,seed,strict,Q1,room,6,30,VR,100.0,0.0,5
+v39,v39,seed,strict,Q1,room,6,30,Time,275.36,10.82203000057444,5
+v39,v39,seed,strict,Q1,room,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,room,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,room,6,30,AUC,8.562887445887446,2.0678100674635327,5
+v39,v39,seed,strict,Q1,hull,6,30,Acc,90.0,22.360679774997898,5
+v39,v39,seed,strict,Q1,hull,6,30,MAE,0.2,0.4472135954999579,5
+v39,v39,seed,strict,Q1,hull,6,30,VR,100.0,0.0,5
+v39,v39,seed,strict,Q1,hull,6,30,Time,287.7266666666667,26.39206951592341,5
+v39,v39,seed,strict,Q1,hull,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,hull,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,hull,6,30,AUC,8.316277056277055,3.0024380700942706,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,Acc,93.33333333333333,9.128709291752772,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,MAE,0.06666666666666667,0.09128709291752768,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,VR,100.0,0.0,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,Time,280.29333333333335,17.59729540456588,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,OFC,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,OFC_T,14.545454545454543,0.0,5
+v39,v39,seed,strict,Q1,room_hull_R2,6,30,AUC,8.347497835497835,0.8509320992527265,5
+v39,v39,seed,strict,Q2,sysnav,7,35,SR,57.142857142857146,20.203050891044214,5
+v39,v39,seed,strict,Q2,sysnav,7,35,SPT,35.18714285714286,13.85998995052202,5
+v39,v39,seed,strict,Q2,sysnav,7,35,AT,228.115,84.22311069415566,5
+v39,v39,seed,strict,Q2,sysnav,7,35,OFC,16.290019504305217,4.0038902298508905,5
+v39,v39,seed,strict,Q2,sysnav,7,35,SPL,14.50929183238042,8.713602625856414,4
+v39,v39,seed,strict,Q2,sysnav,7,35,OFC_T,17.352171637885924,5.381249078054034,5
+v39,v39,seed,strict,Q2,sysnav,7,35,AUC,12.059746704542622,5.304373641213296,5
+v39,v39,seed,strict,Q2,sysnav,7,35,LocAcc,45.71428571428571,21.18913853455904,5
+v39,v39,seed,strict,Q2,frontier,7,35,SR,62.857142857142854,12.777531299998794,5
+v39,v39,seed,strict,Q2,frontier,7,35,SPT,38.76952380952381,12.621956246099813,5
+v39,v39,seed,strict,Q2,frontier,7,35,AT,230.24499999999998,101.35304077826181,5
+v39,v39,seed,strict,Q2,frontier,7,35,OFC,17.696945911231627,4.467363079014522,5
+v39,v39,seed,strict,Q2,frontier,7,35,SPL,18.3009011683255,12.11621579594208,3
+v39,v39,seed,strict,Q2,frontier,7,35,OFC_T,17.760334903192046,5.217514121427296,5
+v39,v39,seed,strict,Q2,frontier,7,35,AUC,11.063728040666815,4.5845921613474,5
+v39,v39,seed,strict,Q2,frontier,7,35,LocAcc,54.28571428571429,11.952286093343938,5
+v39,v39,seed,strict,Q2,room,7,35,SR,77.14285714285714,12.777531299998797,5
+v39,v39,seed,strict,Q2,room,7,35,SPT,45.617619047619044,11.230192514952826,5
+v39,v39,seed,strict,Q2,room,7,35,AT,246.01542857142857,61.865018192176805,5
+v39,v39,seed,strict,Q2,room,7,35,OFC,20.320631749203176,1.9763188437352577,5
+v39,v39,seed,strict,Q2,room,7,35,SPL,28.95726464020069,9.743146786906145,2
+v39,v39,seed,strict,Q2,room,7,35,OFC_T,19.25693354264783,4.062098949828635,5
+v39,v39,seed,strict,Q2,room,7,35,AUC,14.004692507039445,4.934882389198316,5
+v39,v39,seed,strict,Q2,room,7,35,LocAcc,57.14285714285713,17.49635530559413,5
+v39,v39,seed,strict,Q2,hull,7,35,SR,65.71428571428571,21.66535841157586,5
+v39,v39,seed,strict,Q2,hull,7,35,SPT,38.883809523809525,10.10084853645784,5
+v39,v39,seed,strict,Q2,hull,7,35,AT,231.1350476190476,93.40023561909153,5
+v39,v39,seed,strict,Q2,hull,7,35,OFC,16.260644117786974,3.597592549127363,5
+v39,v39,seed,strict,Q2,hull,7,35,SPL,20.79418182720483,10.904339167709777,4
+v39,v39,seed,strict,Q2,hull,7,35,OFC_T,16.72422815279958,6.512612052697764,5
+v39,v39,seed,strict,Q2,hull,7,35,AUC,9.877350427350427,4.099241403743084,5
+v39,v39,seed,strict,Q2,hull,7,35,LocAcc,54.28571428571428,21.189138534559035,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,SR,85.71428571428571,10.101525445522107,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,SPT,46.34190476190476,8.668428098081563,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,AT,266.4127619047619,105.1226656538557,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,OFC,25.874125874125877,4.495365035293698,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,SPL,28.91316856104847,3.4829640737084313,3
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,OFC_T,23.40659340659341,6.908823911576941,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,AUC,16.85664536144128,5.048686591483363,5
+v39,v39,seed,strict,Q2,room_hull_R2,7,35,LocAcc,74.28571428571429,18.62629258629328,5
+v39,v39,seed,strict,Q3,sysnav,6,30,SR,20.0,13.944333775567927,5
+v39,v39,seed,strict,Q3,sysnav,6,30,SPT,11.39111111111111,11.366991041586429,5
+v39,v39,seed,strict,Q3,sysnav,6,30,AT,286.5875,201.94695002648592,4
+v39,v39,seed,strict,Q3,sysnav,6,30,OFC,28.28879163995797,3.5856307427920737,5
+v39,v39,seed,strict,Q3,sysnav,6,30,OFC_T,37.380968845218334,4.902469550594313,5
+v39,v39,seed,strict,Q3,sysnav,6,30,AUC,34.60242151584016,4.00063560735577,5
+v39,v39,seed,strict,Q3,sysnav,6,30,Entry,123.596,113.52641192691682,5
+v39,v39,seed,strict,Q3,sysnav,6,30,First,66.66666666666666,11.785113019775796,5
+v39,v39,seed,strict,Q3,sysnav,6,30,Conditional,29.666666666666664,18.94436298451043,5
+v39,v39,seed,strict,Q3,frontier,6,30,SR,20.0,18.257418583505537,5
+v39,v39,seed,strict,Q3,frontier,6,30,SPT,12.728333333333335,8.830745690169346,5
+v39,v39,seed,strict,Q3,frontier,6,30,AT,174.475,109.48179072338925,4
+v39,v39,seed,strict,Q3,frontier,6,30,OFC,27.058652544960857,4.426272829562062,5
+v39,v39,seed,strict,Q3,frontier,6,30,OFC_T,37.678286657749126,4.900458877141374,5
+v39,v39,seed,strict,Q3,frontier,6,30,AUC,34.74933874065561,4.479668714203756,5
+v39,v39,seed,strict,Q3,frontier,6,30,Entry,132.32999999999998,111.02752012451687,5
+v39,v39,seed,strict,Q3,frontier,6,30,First,53.33333333333333,7.453559924999294,5
+v39,v39,seed,strict,Q3,frontier,6,30,Conditional,35.0,26.614532371118855,5
+v39,v39,seed,strict,Q3,room,6,30,SR,33.333333333333336,20.412414523193153,5
+v39,v39,seed,strict,Q3,room,6,30,SPT,23.358888888888888,19.82634237200225,5
+v39,v39,seed,strict,Q3,room,6,30,AT,213.51999999999998,181.4648953654673,5
+v39,v39,seed,strict,Q3,room,6,30,OFC,25.313083017951172,4.33918300298677,5
+v39,v39,seed,strict,Q3,room,6,30,OFC_T,35.320273877576106,5.273971616041763,5
+v39,v39,seed,strict,Q3,room,6,30,AUC,32.929528502317275,4.959578201855903,5
+v39,v39,seed,strict,Q3,room,6,30,Entry,68.26599999999999,10.847001544205664,5
+v39,v39,seed,strict,Q3,room,6,30,First,70.0,13.944333775567932,5
+v39,v39,seed,strict,Q3,room,6,30,Conditional,45.666666666666664,21.26551721031544,5
+v39,v39,seed,strict,Q3,hull,6,30,SR,16.666666666666668,16.666666666666668,5
+v39,v39,seed,strict,Q3,hull,6,30,SPT,11.117777777777777,11.972932532421867,5
+v39,v39,seed,strict,Q3,hull,6,30,AT,189.36666666666667,142.58853682303263,3
+v39,v39,seed,strict,Q3,hull,6,30,OFC,28.41318947467527,1.3567538470377105,5
+v39,v39,seed,strict,Q3,hull,6,30,OFC_T,37.26942222378328,1.0975342629477902,5
+v39,v39,seed,strict,Q3,hull,6,30,AUC,34.59503350789114,1.3522270843304138,5
+v39,v39,seed,strict,Q3,hull,6,30,Entry,59.097,8.254383380967955,5
+v39,v39,seed,strict,Q3,hull,6,30,First,60.0,9.128709291752763,5
+v39,v39,seed,strict,Q3,hull,6,30,Conditional,26.666666666666664,25.276251480171833,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,SR,13.333333333333334,7.4535599249993,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,SPT,8.415000000000001,6.880140222067327,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,AT,221.325,208.70691371713906,4
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,OFC,27.00905144363562,3.1339385811139793,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,OFC_T,37.36031838719465,3.863874131837363,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,AUC,34.51406181394826,3.750430132928042,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,Entry,79.011,21.69824745227135,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,First,50.0,11.78511301977579,5
+v39,v39,seed,strict,Q3,room_hull_R2,6,30,Conditional,30.0,18.257418583505537,5
+v39,v39,seed,strict,Q2+Q3 micro,sysnav,13,65,SR,40.0,14.796449278208728,5
+v39,v39,seed,strict,Q2+Q3 micro,sysnav,13,65,SPT,24.204358974358975,12.400096087197433,5
+v39,v39,seed,strict,Q2+Q3 micro,sysnav,13,65,AT,251.72233333333332,99.31823337132009,5
+v39,v39,seed,strict,Q2+Q3 micro,frontier,13,65,SR,43.07692307692308,10.320313742306721,5
+v39,v39,seed,strict,Q2+Q3 micro,frontier,13,65,SPT,26.750512820512817,5.784179962358484,5
+v39,v39,seed,strict,Q2+Q3 micro,frontier,13,65,AT,218.37742857142857,89.53512728965939,5
+v39,v39,seed,strict,Q2+Q3 micro,room,13,65,SR,56.92307692307692,11.665962221617768,5
+v39,v39,seed,strict,Q2+Q3 micro,room,13,65,SPT,35.344358974358975,11.939753659754512,5
+v39,v39,seed,strict,Q2+Q3 micro,room,13,65,AT,231.56809523809525,79.62887708463329,5
+v39,v39,seed,strict,Q2+Q3 micro,hull,13,65,SR,43.07692307692308,17.709022204955904,5
+v39,v39,seed,strict,Q2+Q3 micro,hull,13,65,SPT,26.06871794871795,9.188773173422561,5
+v39,v39,seed,strict,Q2+Q3 micro,hull,13,65,AT,223.16388888888886,81.695216901029,5
+v39,v39,seed,strict,Q2+Q3 micro,room_hull_R2,13,65,SR,52.30769230769231,6.4358463579544285,5
+v39,v39,seed,strict,Q2+Q3 micro,room_hull_R2,13,65,SPT,28.837179487179487,4.637848377638547,5
+v39,v39,seed,strict,Q2+Q3 micro,room_hull_R2,13,65,AT,264.7317857142857,71.99125533916572,5
+v48,v48,seed,near,Q1,sysnav,4,8,Acc,100.0,0.0,2
+v48,v48,seed,near,Q1,sysnav,4,8,MAE,0.0,0.0,2
+v48,v48,seed,near,Q1,sysnav,4,8,VR,100.0,0.0,2
+v48,v48,seed,near,Q1,sysnav,4,8,Time,266.975,23.33452377915609,2
+v48,v48,seed,near,Q1,sysnav,4,8,OFC,13.333333333333334,11.785113019775793,2
+v48,v48,seed,near,Q1,sysnav,4,8,OFC_T,13.333333333333334,11.785113019775793,2
+v48,v48,seed,near,Q1,sysnav,4,8,AUC,8.549456845238096,8.77813091035766,2
+v48,v48,seed,near,Q1,frontier,4,8,Acc,100.0,0.0,2
+v48,v48,seed,near,Q1,frontier,4,8,MAE,0.0,0.0,2
+v48,v48,seed,near,Q1,frontier,4,8,VR,100.0,0.0,2
+v48,v48,seed,near,Q1,frontier,4,8,Time,243.42499999999998,21.35462479183373,2
+v48,v48,seed,near,Q1,frontier,4,8,OFC,18.93939393939394,8.276363461615272,2
+v48,v48,seed,near,Q1,frontier,4,8,OFC_T,18.93939393939394,8.276363461615272,2
+v48,v48,seed,near,Q1,frontier,4,8,AUC,13.513866341991342,5.944029011357871,2
+v48,v48,seed,near,Q1,room,4,8,Acc,100.0,0.0,2
+v48,v48,seed,near,Q1,room,4,8,MAE,0.0,0.0,2
+v48,v48,seed,near,Q1,room,4,8,VR,100.0,0.0,2
+v48,v48,seed,near,Q1,room,4,8,Time,292.75,5.126524163602469,2
+v48,v48,seed,near,Q1,room,4,8,OFC,26.458333333333336,5.008673033404711,2
+v48,v48,seed,near,Q1,room,4,8,OFC_T,26.458333333333336,5.008673033404711,2
+v48,v48,seed,near,Q1,room,4,8,AUC,18.135830853174603,0.7864002484597817,2
+v48,v48,seed,near,Q1,hull,4,8,Acc,100.0,0.0,2
+v48,v48,seed,near,Q1,hull,4,8,MAE,0.0,0.0,2
+v48,v48,seed,near,Q1,hull,4,8,VR,100.0,0.0,2
+v48,v48,seed,near,Q1,hull,4,8,Time,216.85000000000002,70.81674413583274,2
+v48,v48,seed,near,Q1,hull,4,8,OFC,23.75,21.829243434357434,2
+v48,v48,seed,near,Q1,hull,4,8,OFC_T,23.75,21.829243434357434,2
+v48,v48,seed,near,Q1,hull,4,8,AUC,18.40000405844156,15.447258450795502,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,Acc,100.0,0.0,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,MAE,0.0,0.0,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,VR,100.0,0.0,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,Time,264.4375,77.19838283604132,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,OFC,44.09090909090909,13.17789910393111,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,OFC_T,44.09090909090909,13.17789910393111,2
+v48,v48,seed,near,Q1,room_hull_R2,4,8,AUC,33.67625631313131,12.89817740569452,2
+v48,v48,seed,near,Q2,sysnav,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,near,Q2,sysnav,4,8,SPT,34.447916666666664,24.074039621147,2
+v48,v48,seed,near,Q2,sysnav,4,8,AT,375.8875,119.80156640253078,2
+v48,v48,seed,near,Q2,sysnav,4,8,OFC,18.73767082590612,0.4668129183157933,2
+v48,v48,seed,near,Q2,sysnav,4,8,SPL,20.425324012458148,21.725442039749943,2
+v48,v48,seed,near,Q2,sysnav,4,8,OFC_T,18.21969696969697,1.0178052153442743,2
+v48,v48,seed,near,Q2,sysnav,4,8,AUC,15.164066558441558,1.374928576862045,2
+v48,v48,seed,near,Q2,sysnav,4,8,LocAcc,62.5,17.67766952966369,2
+v48,v48,seed,near,Q2,frontier,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,near,Q2,frontier,4,8,SPT,34.33333333333333,2.9227080289043963,2
+v48,v48,seed,near,Q2,frontier,4,8,AT,361.73333333333335,28.09570943914546,2
+v48,v48,seed,near,Q2,frontier,4,8,OFC,22.445500169764877,7.813496920590287,2
+v48,v48,seed,near,Q2,frontier,4,8,SPL,15.701226826690291,2.5123420610471996,2
+v48,v48,seed,near,Q2,frontier,4,8,OFC_T,28.161764705882355,15.078012245889619,2
+v48,v48,seed,near,Q2,frontier,4,8,AUC,22.43185924369748,9.496127160733124,2
+v48,v48,seed,near,Q2,frontier,4,8,LocAcc,75.0,0.0,2
+v48,v48,seed,near,Q2,room,4,8,SR,50.0,35.35533905932738,2
+v48,v48,seed,near,Q2,room,4,8,SPT,26.810416666666665,8.305558400686987,2
+v48,v48,seed,near,Q2,room,4,8,AT,218.01666666666668,170.43630449199753,2
+v48,v48,seed,near,Q2,room,4,8,OFC,19.481532764621,7.637425471425468,2
+v48,v48,seed,near,Q2,room,4,8,SPL,15.6170943308793,5.363786782231941,2
+v48,v48,seed,near,Q2,room,4,8,OFC_T,23.75,8.838834764831844,2
+v48,v48,seed,near,Q2,room,4,8,AUC,18.5623566017316,5.496710634162293,2
+v48,v48,seed,near,Q2,room,4,8,LocAcc,37.5,17.67766952966369,2
+v48,v48,seed,near,Q2,hull,4,8,SR,100.0,0.0,2
+v48,v48,seed,near,Q2,hull,4,8,SPT,44.79375,2.083018726245371,2
+v48,v48,seed,near,Q2,hull,4,8,AT,331.23749999999995,12.498112357472236,2
+v48,v48,seed,near,Q2,hull,4,8,OFC,19.407735442661913,5.442028024860504,2
+v48,v48,seed,near,Q2,hull,4,8,SPL,17.226867053689936,6.663023387826227,2
+v48,v48,seed,near,Q2,hull,4,8,OFC_T,22.045454545454547,6.428243465332252,2
+v48,v48,seed,near,Q2,hull,4,8,AUC,16.990608766233766,4.103595485162911,2
+v48,v48,seed,near,Q2,hull,4,8,LocAcc,75.0,0.0,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,SPT,41.62708333333333,5.565519623589116,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,AT,304.675,97.82822317715886,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,OFC,18.183579492403023,5.391974306047519,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,SPL,21.69767468811814,3.4133277583253783,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,OFC_T,21.009358288770052,3.3559212208719837,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,AUC,16.5988523363891,1.2749126711808454,2
+v48,v48,seed,near,Q2,room_hull_R2,4,8,LocAcc,50.0,35.35533905932738,2
+v48,v48,seed,near,Q3,sysnav,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,sysnav,4,8,SPT,65.17708333333333,11.929480654268044,2
+v48,v48,seed,near,Q3,sysnav,4,8,AT,152.19583333333333,8.667950626045089,2
+v48,v48,seed,near,Q3,sysnav,4,8,OFC,29.239948504654386,0.4481564071691337,2
+v48,v48,seed,near,Q3,sysnav,4,8,OFC_T,33.33184789067142,4.311754808037401,2
+v48,v48,seed,near,Q3,sysnav,4,8,AUC,29.18792460140622,2.883449685191374,2
+v48,v48,seed,near,Q3,sysnav,4,8,Entry,55.9575,9.111070875588668,2
+v48,v48,seed,near,Q3,sysnav,4,8,First,100.0,0.0,2
+v48,v48,seed,near,Q3,sysnav,4,8,Conditional,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,frontier,4,8,SR,75.0,0.0,2
+v48,v48,seed,near,Q3,frontier,4,8,SPT,57.0125,6.870720890529293,2
+v48,v48,seed,near,Q3,frontier,4,8,AT,143.9,54.965767124234276,2
+v48,v48,seed,near,Q3,frontier,4,8,OFC,24.126312141018023,1.990444667778532,2
+v48,v48,seed,near,Q3,frontier,4,8,OFC_T,31.9281045751634,0.17331048558493625,2
+v48,v48,seed,near,Q3,frontier,4,8,AUC,27.908020901416123,0.444257647747022,2
+v48,v48,seed,near,Q3,frontier,4,8,Entry,48.9675,6.021014241803453,2
+v48,v48,seed,near,Q3,frontier,4,8,First,75.0,0.0,2
+v48,v48,seed,near,Q3,frontier,4,8,Conditional,100.0,0.0,2
+v48,v48,seed,near,Q3,room,4,8,SR,75.0,0.0,2
+v48,v48,seed,near,Q3,room,4,8,SPT,59.6625,8.821157095302187,2
+v48,v48,seed,near,Q3,room,4,8,AT,122.70000000000002,70.56925676241747,2
+v48,v48,seed,near,Q3,room,4,8,OFC,22.39824717765894,2.9987965839090784,2
+v48,v48,seed,near,Q3,room,4,8,OFC_T,27.347370766488414,4.340639888968224,2
+v48,v48,seed,near,Q3,room,4,8,AUC,23.910884420182214,4.851376366663381,2
+v48,v48,seed,near,Q3,room,4,8,Entry,56.655,31.81273408558278,2
+v48,v48,seed,near,Q3,room,4,8,First,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,room,4,8,Conditional,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,hull,4,8,SR,37.5,17.67766952966369,2
+v48,v48,seed,near,Q3,hull,4,8,SPT,30.800000000000004,14.165705849770504,2
+v48,v48,seed,near,Q3,hull,4,8,AT,105.69999999999999,6.363961030678918,2
+v48,v48,seed,near,Q3,hull,4,8,OFC,21.087344028520498,10.96582708791972,2
+v48,v48,seed,near,Q3,hull,4,8,OFC_T,27.954545454545453,11.249426064331436,2
+v48,v48,seed,near,Q3,hull,4,8,AUC,24.05744696969697,9.533610032304063,2
+v48,v48,seed,near,Q3,hull,4,8,Entry,55.8575,9.910101538329458,2
+v48,v48,seed,near,Q3,hull,4,8,First,75.0,35.35533905932738,2
+v48,v48,seed,near,Q3,hull,4,8,Conditional,50.0,0.0,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,SPT,72.45208333333333,18.093094763610782,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,AT,105.62916666666666,24.18894447308981,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,OFC,21.222271736977618,0.8665524279246888,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,OFC_T,28.708407605466427,5.719246024302959,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,AUC,24.542929169142404,5.882885452176173,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,Entry,60.510000000000005,41.570807665957126,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,First,87.5,17.67766952966369,2
+v48,v48,seed,near,Q3,room_hull_R2,4,8,Conditional,100.0,0.0,2
+v48,v48,seed,near,Q2+Q3 micro,sysnav,8,16,SR,87.5,0.0,2
+v48,v48,seed,near,Q2+Q3 micro,sysnav,8,16,SPT,49.8125,6.072279483439481,2
+v48,v48,seed,near,Q2+Q3 micro,sysnav,8,16,AT,258.42857142857144,41.638487886442114,2
+v48,v48,seed,near,Q2+Q3 micro,frontier,8,16,SR,81.25,8.838834764831844,2
+v48,v48,seed,near,Q2+Q3 micro,frontier,8,16,SPT,45.672916666666666,4.896714459716844,2
+v48,v48,seed,near,Q2+Q3 micro,frontier,8,16,AT,262.69404761904764,0.5336972610384092,2
+v48,v48,seed,near,Q2+Q3 micro,room,8,16,SR,62.5,17.67766952966369,2
+v48,v48,seed,near,Q2+Q3 micro,room,8,16,SPT,43.23645833333333,0.2577993473075971,2
+v48,v48,seed,near,Q2+Q3 micro,room,8,16,AT,167.27083333333334,124.86916500103443,2
+v48,v48,seed,near,Q2+Q3 micro,hull,8,16,SR,68.75,8.838834764831844,2
+v48,v48,seed,near,Q2+Q3 micro,hull,8,16,SPT,37.796875,6.0413435617625675,2
+v48,v48,seed,near,Q2+Q3 micro,hull,8,16,AT,270.80499999999995,10.4015407512541,2
+v48,v48,seed,near,Q2+Q3 micro,room_hull_R2,8,16,SR,87.5,0.0,2
+v48,v48,seed,near,Q2+Q3 micro,room_hull_R2,8,16,SPT,57.03958333333334,11.82930719359995,2
+v48,v48,seed,near,Q2+Q3 micro,room_hull_R2,8,16,AT,208.87142857142857,81.11524932754254,2
+v48,v48,seed,strict,Q1,sysnav,4,8,Acc,100.0,0.0,2
+v48,v48,seed,strict,Q1,sysnav,4,8,MAE,0.0,0.0,2
+v48,v48,seed,strict,Q1,sysnav,4,8,VR,100.0,0.0,2
+v48,v48,seed,strict,Q1,sysnav,4,8,Time,266.975,23.33452377915609,2
+v48,v48,seed,strict,Q1,sysnav,4,8,OFC,13.333333333333334,11.785113019775793,2
+v48,v48,seed,strict,Q1,sysnav,4,8,OFC_T,13.333333333333334,11.785113019775793,2
+v48,v48,seed,strict,Q1,sysnav,4,8,AUC,8.549456845238096,8.77813091035766,2
+v48,v48,seed,strict,Q1,frontier,4,8,Acc,100.0,0.0,2
+v48,v48,seed,strict,Q1,frontier,4,8,MAE,0.0,0.0,2
+v48,v48,seed,strict,Q1,frontier,4,8,VR,100.0,0.0,2
+v48,v48,seed,strict,Q1,frontier,4,8,Time,243.42499999999998,21.35462479183373,2
+v48,v48,seed,strict,Q1,frontier,4,8,OFC,18.93939393939394,8.276363461615272,2
+v48,v48,seed,strict,Q1,frontier,4,8,OFC_T,18.93939393939394,8.276363461615272,2
+v48,v48,seed,strict,Q1,frontier,4,8,AUC,13.513866341991342,5.944029011357871,2
+v48,v48,seed,strict,Q1,room,4,8,Acc,100.0,0.0,2
+v48,v48,seed,strict,Q1,room,4,8,MAE,0.0,0.0,2
+v48,v48,seed,strict,Q1,room,4,8,VR,100.0,0.0,2
+v48,v48,seed,strict,Q1,room,4,8,Time,292.75,5.126524163602469,2
+v48,v48,seed,strict,Q1,room,4,8,OFC,26.458333333333336,5.008673033404711,2
+v48,v48,seed,strict,Q1,room,4,8,OFC_T,26.458333333333336,5.008673033404711,2
+v48,v48,seed,strict,Q1,room,4,8,AUC,18.135830853174603,0.7864002484597817,2
+v48,v48,seed,strict,Q1,hull,4,8,Acc,100.0,0.0,2
+v48,v48,seed,strict,Q1,hull,4,8,MAE,0.0,0.0,2
+v48,v48,seed,strict,Q1,hull,4,8,VR,100.0,0.0,2
+v48,v48,seed,strict,Q1,hull,4,8,Time,216.85000000000002,70.81674413583274,2
+v48,v48,seed,strict,Q1,hull,4,8,OFC,23.75,21.829243434357434,2
+v48,v48,seed,strict,Q1,hull,4,8,OFC_T,23.75,21.829243434357434,2
+v48,v48,seed,strict,Q1,hull,4,8,AUC,18.40000405844156,15.447258450795502,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,Acc,100.0,0.0,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,MAE,0.0,0.0,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,VR,100.0,0.0,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,Time,264.4375,77.19838283604132,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,OFC,44.09090909090909,13.17789910393111,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,OFC_T,44.09090909090909,13.17789910393111,2
+v48,v48,seed,strict,Q1,room_hull_R2,4,8,AUC,33.67625631313131,12.89817740569452,2
+v48,v48,seed,strict,Q2,sysnav,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,sysnav,4,8,SPT,34.447916666666664,24.074039621147,2
+v48,v48,seed,strict,Q2,sysnav,4,8,AT,375.8875,119.80156640253078,2
+v48,v48,seed,strict,Q2,sysnav,4,8,OFC,18.73767082590612,0.4668129183157933,2
+v48,v48,seed,strict,Q2,sysnav,4,8,SPL,,,0
+v48,v48,seed,strict,Q2,sysnav,4,8,OFC_T,18.21969696969697,1.0178052153442743,2
+v48,v48,seed,strict,Q2,sysnav,4,8,AUC,15.164066558441558,1.374928576862045,2
+v48,v48,seed,strict,Q2,sysnav,4,8,LocAcc,62.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,frontier,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,frontier,4,8,SPT,34.33333333333333,2.9227080289043963,2
+v48,v48,seed,strict,Q2,frontier,4,8,AT,361.73333333333335,28.09570943914546,2
+v48,v48,seed,strict,Q2,frontier,4,8,OFC,22.445500169764877,7.813496920590287,2
+v48,v48,seed,strict,Q2,frontier,4,8,SPL,,,0
+v48,v48,seed,strict,Q2,frontier,4,8,OFC_T,28.161764705882355,15.078012245889619,2
+v48,v48,seed,strict,Q2,frontier,4,8,AUC,22.43185924369748,9.496127160733124,2
+v48,v48,seed,strict,Q2,frontier,4,8,LocAcc,75.0,0.0,2
+v48,v48,seed,strict,Q2,room,4,8,SR,37.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,room,4,8,SPT,16.160416666666666,6.755816038586472,2
+v48,v48,seed,strict,Q2,room,4,8,AT,280.45,258.73037123615774,2
+v48,v48,seed,strict,Q2,room,4,8,OFC,19.481532764621,7.637425471425468,2
+v48,v48,seed,strict,Q2,room,4,8,SPL,,,0
+v48,v48,seed,strict,Q2,room,4,8,OFC_T,23.75,8.838834764831844,2
+v48,v48,seed,strict,Q2,room,4,8,AUC,18.5623566017316,5.496710634162293,2
+v48,v48,seed,strict,Q2,room,4,8,LocAcc,37.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,hull,4,8,SR,100.0,0.0,2
+v48,v48,seed,strict,Q2,hull,4,8,SPT,44.79375,2.083018726245371,2
+v48,v48,seed,strict,Q2,hull,4,8,AT,331.23749999999995,12.498112357472236,2
+v48,v48,seed,strict,Q2,hull,4,8,OFC,19.407735442661913,5.442028024860504,2
+v48,v48,seed,strict,Q2,hull,4,8,SPL,,,0
+v48,v48,seed,strict,Q2,hull,4,8,OFC_T,22.045454545454547,6.428243465332252,2
+v48,v48,seed,strict,Q2,hull,4,8,AUC,16.990608766233766,4.103595485162911,2
+v48,v48,seed,strict,Q2,hull,4,8,LocAcc,75.0,0.0,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,SR,87.5,17.67766952966369,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,SPT,41.62708333333333,5.565519623589116,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,AT,304.675,97.82822317715886,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,OFC,18.183579492403023,5.391974306047519,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,SPL,,,0
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,OFC_T,21.009358288770052,3.3559212208719837,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,AUC,16.5988523363891,1.2749126711808454,2
+v48,v48,seed,strict,Q2,room_hull_R2,4,8,LocAcc,50.0,35.35533905932738,2
+v48,v48,seed,strict,Q3,sysnav,4,8,SR,12.5,17.67766952966369,2
+v48,v48,seed,strict,Q3,sysnav,4,8,SPT,10.78125,15.246989969334932,2
+v48,v48,seed,strict,Q3,sysnav,4,8,AT,82.5,,1
+v48,v48,seed,strict,Q3,sysnav,4,8,OFC,29.239948504654386,0.4481564071691337,2
+v48,v48,seed,strict,Q3,sysnav,4,8,OFC_T,33.33184789067142,4.311754808037401,2
+v48,v48,seed,strict,Q3,sysnav,4,8,AUC,29.18792460140622,2.883449685191374,2
+v48,v48,seed,strict,Q3,sysnav,4,8,Entry,55.9575,9.111070875588668,2
+v48,v48,seed,strict,Q3,sysnav,4,8,First,62.5,17.67766952966369,2
+v48,v48,seed,strict,Q3,sysnav,4,8,Conditional,16.666666666666664,23.57022603955158,2
+v48,v48,seed,strict,Q3,frontier,4,8,SR,0.0,0.0,2
+v48,v48,seed,strict,Q3,frontier,4,8,SPT,0.0,0.0,2
+v48,v48,seed,strict,Q3,frontier,4,8,AT,,,0
+v48,v48,seed,strict,Q3,frontier,4,8,OFC,24.126312141018023,1.990444667778532,2
+v48,v48,seed,strict,Q3,frontier,4,8,OFC_T,31.9281045751634,0.17331048558493625,2
+v48,v48,seed,strict,Q3,frontier,4,8,AUC,27.908020901416123,0.444257647747022,2
+v48,v48,seed,strict,Q3,frontier,4,8,Entry,48.9675,6.021014241803453,2
+v48,v48,seed,strict,Q3,frontier,4,8,First,50.0,0.0,2
+v48,v48,seed,strict,Q3,frontier,4,8,Conditional,0.0,0.0,2
+v48,v48,seed,strict,Q3,room,4,8,SR,0.0,0.0,2
+v48,v48,seed,strict,Q3,room,4,8,SPT,0.0,0.0,2
+v48,v48,seed,strict,Q3,room,4,8,AT,,,0
+v48,v48,seed,strict,Q3,room,4,8,OFC,22.39824717765894,2.9987965839090784,2
+v48,v48,seed,strict,Q3,room,4,8,OFC_T,27.347370766488414,4.340639888968224,2
+v48,v48,seed,strict,Q3,room,4,8,AUC,23.910884420182214,4.851376366663381,2
+v48,v48,seed,strict,Q3,room,4,8,Entry,56.655,31.81273408558278,2
+v48,v48,seed,strict,Q3,room,4,8,First,50.0,35.35533905932738,2
+v48,v48,seed,strict,Q3,room,4,8,Conditional,0.0,0.0,2
+v48,v48,seed,strict,Q3,hull,4,8,SR,12.5,17.67766952966369,2
+v48,v48,seed,strict,Q3,hull,4,8,SPT,9.789583333333333,13.84456151998161,2
+v48,v48,seed,strict,Q3,hull,4,8,AT,130.1,,1
+v48,v48,seed,strict,Q3,hull,4,8,OFC,21.087344028520498,10.96582708791972,2
+v48,v48,seed,strict,Q3,hull,4,8,OFC_T,27.954545454545453,11.249426064331436,2
+v48,v48,seed,strict,Q3,hull,4,8,AUC,24.05744696969697,9.533610032304063,2
+v48,v48,seed,strict,Q3,hull,4,8,Entry,55.8575,9.910101538329458,2
+v48,v48,seed,strict,Q3,hull,4,8,First,37.5,53.033008588991066,2
+v48,v48,seed,strict,Q3,hull,4,8,Conditional,33.33333333333333,,1
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,SR,12.5,17.67766952966369,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,SPT,11.206249999999999,15.848030733343496,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,AT,62.1,,1
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,OFC,21.222271736977618,0.8665524279246888,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,OFC_T,28.708407605466427,5.719246024302959,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,AUC,24.542929169142404,5.882885452176173,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,Entry,60.510000000000005,41.570807665957126,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,First,50.0,70.71067811865476,2
+v48,v48,seed,strict,Q3,room_hull_R2,4,8,Conditional,25.0,,1
+v48,v48,seed,strict,Q2+Q3 micro,sysnav,8,16,SR,50.0,17.67766952966369,2
+v48,v48,seed,strict,Q2+Q3 micro,sysnav,8,16,SPT,22.614583333333336,19.66051479524097,2
+v48,v48,seed,strict,Q2+Q3 micro,sysnav,8,16,AT,355.02,149.31266791535134,2
+v48,v48,seed,strict,Q2+Q3 micro,frontier,8,16,SR,43.75,8.838834764831844,2
+v48,v48,seed,strict,Q2+Q3 micro,frontier,8,16,SPT,17.166666666666664,1.4613540144521981,2
+v48,v48,seed,strict,Q2+Q3 micro,frontier,8,16,AT,361.73333333333335,28.09570943914546,2
+v48,v48,seed,strict,Q2+Q3 micro,room,8,16,SR,18.75,8.838834764831844,2
+v48,v48,seed,strict,Q2+Q3 micro,room,8,16,SPT,8.080208333333333,3.377908019293236,2
+v48,v48,seed,strict,Q2+Q3 micro,room,8,16,AT,280.45,258.73037123615774,2
+v48,v48,seed,strict,Q2+Q3 micro,hull,8,16,SR,56.25,8.838834764831844,2
+v48,v48,seed,strict,Q2+Q3 micro,hull,8,16,SPT,27.291666666666664,5.88077139686812,2
+v48,v48,seed,strict,Q2+Q3 micro,hull,8,16,AT,310.24,17.19683691845679,2
+v48,v48,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,SR,50.0,0.0,2
+v48,v48,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,SPT,26.416666666666664,10.706775178466303,2
+v48,v48,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,AT,283.0,128.4813021415957,2
+v49,v49,seed,near,Q1,sysnav,4,8,Acc,100.0,0.0,2
+v49,v49,seed,near,Q1,sysnav,4,8,MAE,0.0,0.0,2
+v49,v49,seed,near,Q1,sysnav,4,8,VR,100.0,0.0,2
+v49,v49,seed,near,Q1,sysnav,4,8,Time,237.7125,6.523060056445917,2
+v49,v49,seed,near,Q1,sysnav,4,8,OFC,33.471996753246756,1.372697823326155,2
+v49,v49,seed,near,Q1,sysnav,4,8,OFC_T,32.335633116883116,2.9797586896592207,2
+v49,v49,seed,near,Q1,sysnav,4,8,AUC,26.097450429035252,1.2631195491159026,2
+v49,v49,seed,near,Q1,frontier,4,8,Acc,100.0,0.0,2
+v49,v49,seed,near,Q1,frontier,4,8,MAE,0.0,0.0,2
+v49,v49,seed,near,Q1,frontier,4,8,VR,100.0,0.0,2
+v49,v49,seed,near,Q1,frontier,4,8,Time,200.95,89.02474375138631,2
+v49,v49,seed,near,Q1,frontier,4,8,OFC,33.306277056277054,4.208968935634206,2
+v49,v49,seed,near,Q1,frontier,4,8,OFC_T,33.306277056277054,4.208968935634206,2
+v49,v49,seed,near,Q1,frontier,4,8,AUC,27.934043882704596,5.8861430706964155,2
+v49,v49,seed,near,Q1,room,4,8,Acc,100.0,0.0,2
+v49,v49,seed,near,Q1,room,4,8,MAE,0.0,0.0,2
+v49,v49,seed,near,Q1,room,4,8,VR,100.0,0.0,2
+v49,v49,seed,near,Q1,room,4,8,Time,266.4125,2.4218407255639334,2
+v49,v49,seed,near,Q1,room,4,8,OFC,30.519480519480524,7.997040977705005,2
+v49,v49,seed,near,Q1,room,4,8,OFC_T,30.519480519480524,7.997040977705005,2
+v49,v49,seed,near,Q1,room,4,8,AUC,25.760393636621316,7.371764250849587,2
+v49,v49,seed,near,Q1,hull,4,7,Acc,100.0,0.0,2
+v49,v49,seed,near,Q1,hull,4,7,MAE,0.0,0.0,2
+v49,v49,seed,near,Q1,hull,4,7,VR,100.0,0.0,2
+v49,v49,seed,near,Q1,hull,4,7,Time,166.20416666666665,9.799321475943561,2
+v49,v49,seed,near,Q1,hull,4,7,OFC,32.78769841269841,8.615631866730029,2
+v49,v49,seed,near,Q1,hull,4,7,OFC_T,32.78769841269841,8.615631866730029,2
+v49,v49,seed,near,Q1,hull,4,7,AUC,27.1845511878994,3.9211141793069078,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,Acc,100.0,0.0,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,MAE,0.0,0.0,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,VR,100.0,0.0,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,Time,196.425,45.21947865687971,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,OFC,29.87012987012987,11.899903081656724,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,OFC_T,29.274891774891774,12.741696868783565,2
+v49,v49,seed,near,Q1,room_hull_R2,4,8,AUC,20.394812280972996,8.518885709338097,2
+v49,v49,seed,near,Q2,sysnav,4,8,SR,87.5,17.67766952966369,2
+v49,v49,seed,near,Q2,sysnav,4,8,SPT,54.639583333333334,2.9079766376296745,2
+v49,v49,seed,near,Q2,sysnav,4,8,AT,219.57916666666665,56.916203329007175,2
+v49,v49,seed,near,Q2,sysnav,4,8,OFC,53.18627450980392,3.1195887405288825,2
+v49,v49,seed,near,Q2,sysnav,4,8,SPL,9.668183938004894,4.016998206586533,2
+v49,v49,seed,near,Q2,sysnav,4,8,OFC_T,46.568627450980394,2.079725827019255,2
+v49,v49,seed,near,Q2,sysnav,4,8,AUC,39.02737697351668,5.163465931327465,2
+v49,v49,seed,near,Q2,sysnav,4,8,LocAcc,75.0,0.0,2
+v49,v49,seed,near,Q2,frontier,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q2,frontier,4,8,SPT,55.868750000000006,0.8337967461491376,2
+v49,v49,seed,near,Q2,frontier,4,8,AT,264.7875,5.002780476894816,2
+v49,v49,seed,near,Q2,frontier,4,8,OFC,44.217914438502675,1.607060866333068,2
+v49,v49,seed,near,Q2,frontier,4,8,SPL,7.182437805143009,0.31609849213747565,2
+v49,v49,seed,near,Q2,frontier,4,8,OFC_T,44.217914438502675,1.607060866333068,2
+v49,v49,seed,near,Q2,frontier,4,8,AUC,40.785262021475255,0.2498788330378106,2
+v49,v49,seed,near,Q2,frontier,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,near,Q2,room,4,8,SR,75.0,0.0,2
+v49,v49,seed,near,Q2,room,4,8,SPT,49.62083333333333,0.12374368670764381,2
+v49,v49,seed,near,Q2,room,4,8,AT,203.03333333333336,0.9899494936611706,2
+v49,v49,seed,near,Q2,room,4,8,OFC,47.10338680926917,4.821182598999189,2
+v49,v49,seed,near,Q2,room,4,8,SPL,7.101054093630218,0.5804874944180236,2
+v49,v49,seed,near,Q2,room,4,8,OFC_T,36.19652406417113,4.821182598999189,2
+v49,v49,seed,near,Q2,room,4,8,AUC,35.209478450471096,5.014534454048143,2
+v49,v49,seed,near,Q2,room,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,near,Q2,hull,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q2,hull,4,8,SPT,58.11458333333334,1.52911841431591,2
+v49,v49,seed,near,Q2,hull,4,8,AT,251.3125,9.17471048589547,2
+v49,v49,seed,near,Q2,hull,4,8,OFC,53.615196078431374,2.5130020409815983,2
+v49,v49,seed,near,Q2,hull,4,8,SPL,10.53397850588862,2.496322818874223,2
+v49,v49,seed,near,Q2,hull,4,8,OFC_T,52.57352941176471,1.0398629135096276,2
+v49,v49,seed,near,Q2,hull,4,8,AUC,46.48398175558102,5.689047797582548,2
+v49,v49,seed,near,Q2,hull,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,SR,75.0,0.0,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,SPT,44.306250000000006,10.639010778602602,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,AT,245.55,85.11208622882077,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,OFC,54.65686274509804,1.0398629135096276,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,SPL,5.978398798150552,2.7757868042844684,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,OFC_T,45.09803921568628,0.0,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,AUC,41.98161791231644,1.433754507188255,2
+v49,v49,seed,near,Q2,room_hull_R2,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,near,Q3,sysnav,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q3,sysnav,4,8,SPT,76.51666666666667,1.2492219800962434,2
+v49,v49,seed,near,Q3,sysnav,4,8,AT,140.89999999999998,7.4953318805774,2
+v49,v49,seed,near,Q3,sysnav,4,8,OFC,35.89816433566433,0.6313453403451339,2
+v49,v49,seed,near,Q3,sysnav,4,8,OFC_T,39.93662587412588,0.6313453403451339,2
+v49,v49,seed,near,Q3,sysnav,4,8,AUC,33.71579621767121,0.10129353450801248,2
+v49,v49,seed,near,Q3,sysnav,4,8,Entry,,,0
+v49,v49,seed,near,Q3,sysnav,4,8,First,100.0,0.0,2
+v49,v49,seed,near,Q3,sysnav,4,8,Conditional,100.0,0.0,2
+v49,v49,seed,near,Q3,frontier,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q3,frontier,4,8,SPT,82.38125,0.922185093797461,2
+v49,v49,seed,near,Q3,frontier,4,8,AT,105.7125,5.533110562784737,2
+v49,v49,seed,near,Q3,frontier,4,8,OFC,33.273705461205466,1.2818223576704166,2
+v49,v49,seed,near,Q3,frontier,4,8,OFC_T,37.312166999667,1.2818223576704217,2
+v49,v49,seed,near,Q3,frontier,4,8,AUC,32.530119927815235,1.315703889219971,2
+v49,v49,seed,near,Q3,frontier,4,8,Entry,,,0
+v49,v49,seed,near,Q3,frontier,4,8,First,100.0,0.0,2
+v49,v49,seed,near,Q3,frontier,4,8,Conditional,100.0,0.0,2
+v49,v49,seed,near,Q3,room,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q3,room,4,8,SPT,83.00625000000001,2.047663387186051,2
+v49,v49,seed,near,Q3,room,4,8,AT,101.9625,12.285980323116263,2
+v49,v49,seed,near,Q3,room,4,8,OFC,32.96255827505827,1.6453242202933709,2
+v49,v49,seed,near,Q3,room,4,8,OFC_T,37.00101981351982,1.6453242202933709,2
+v49,v49,seed,near,Q3,room,4,8,AUC,33.29510840288184,1.700402742408674,2
+v49,v49,seed,near,Q3,room,4,8,Entry,,,0
+v49,v49,seed,near,Q3,room,4,8,First,100.0,0.0,2
+v49,v49,seed,near,Q3,room,4,8,Conditional,100.0,0.0,2
+v49,v49,seed,near,Q3,hull,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q3,hull,4,8,SPT,86.24583333333334,0.053033008588993076,2
+v49,v49,seed,near,Q3,hull,4,8,AT,82.525,0.3181980515339484,2
+v49,v49,seed,near,Q3,hull,4,8,OFC,30.3380994005994,0.803530433166529,2
+v49,v49,seed,near,Q3,hull,4,8,OFC_T,34.37656093906094,0.803530433166529,2
+v49,v49,seed,near,Q3,hull,4,8,AUC,30.841907020930456,0.6220984673811674,2
+v49,v49,seed,near,Q3,hull,4,8,Entry,,,0
+v49,v49,seed,near,Q3,hull,4,8,First,100.0,0.0,2
+v49,v49,seed,near,Q3,hull,4,8,Conditional,100.0,0.0,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,SR,100.0,0.0,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,SPT,86.28958333333334,1.5232258578060225,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,AT,82.26249999999999,9.139355146836126,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,OFC,32.81374875124875,0.24871180074202076,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,OFC_T,36.85221028971029,0.24871180074202076,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,AUC,33.81084600729132,0.1171620280415573,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,Entry,,,0
+v49,v49,seed,near,Q3,room_hull_R2,4,8,First,100.0,0.0,2
+v49,v49,seed,near,Q3,room_hull_R2,4,8,Conditional,100.0,0.0,2
+v49,v49,seed,near,Q2+Q3 micro,sysnav,8,16,SR,93.75,8.838834764831844,2
+v49,v49,seed,near,Q2+Q3 micro,sysnav,8,16,SPT,65.578125,2.078599308862964,2
+v49,v49,seed,near,Q2+Q3 micro,sysnav,8,16,AT,179.05625,26.383921773023054,2
+v49,v49,seed,near,Q2+Q3 micro,frontier,8,16,SR,100.0,0.0,2
+v49,v49,seed,near,Q2+Q3 micro,frontier,8,16,SPT,69.125,0.8779909199732918,2
+v49,v49,seed,near,Q2+Q3 micro,frontier,8,16,AT,185.25,5.267945519839771,2
+v49,v49,seed,near,Q2+Q3 micro,room,8,16,SR,87.5,0.0,2
+v49,v49,seed,near,Q2+Q3 micro,room,8,16,SPT,66.31354166666667,0.9619598502392084,2
+v49,v49,seed,near,Q2+Q3 micro,room,8,16,AT,145.2785714285714,6.596296115925932,2
+v49,v49,seed,near,Q2+Q3 micro,hull,8,16,SR,100.0,0.0,2
+v49,v49,seed,near,Q2+Q3 micro,hull,8,16,SPT,72.18020833333333,0.738042702863461,2
+v49,v49,seed,near,Q2+Q3 micro,hull,8,16,AT,166.91875,4.428256217180746,2
+v49,v49,seed,near,Q2+Q3 micro,room_hull_R2,8,16,SR,87.5,0.0,2
+v49,v49,seed,near,Q2+Q3 micro,room_hull_R2,8,16,SPT,65.29791666666668,6.08111831820431,2
+v49,v49,seed,near,Q2+Q3 micro,room_hull_R2,8,16,AT,152.24285714285713,41.699097039115266,2
+v49,v49,seed,strict,Q1,sysnav,4,8,Acc,100.0,0.0,2
+v49,v49,seed,strict,Q1,sysnav,4,8,MAE,0.0,0.0,2
+v49,v49,seed,strict,Q1,sysnav,4,8,VR,100.0,0.0,2
+v49,v49,seed,strict,Q1,sysnav,4,8,Time,237.7125,6.523060056445917,2
+v49,v49,seed,strict,Q1,sysnav,4,8,OFC,33.471996753246756,1.372697823326155,2
+v49,v49,seed,strict,Q1,sysnav,4,8,OFC_T,32.335633116883116,2.9797586896592207,2
+v49,v49,seed,strict,Q1,sysnav,4,8,AUC,26.097450429035252,1.2631195491159026,2
+v49,v49,seed,strict,Q1,frontier,4,8,Acc,100.0,0.0,2
+v49,v49,seed,strict,Q1,frontier,4,8,MAE,0.0,0.0,2
+v49,v49,seed,strict,Q1,frontier,4,8,VR,100.0,0.0,2
+v49,v49,seed,strict,Q1,frontier,4,8,Time,200.95,89.02474375138631,2
+v49,v49,seed,strict,Q1,frontier,4,8,OFC,33.306277056277054,4.208968935634206,2
+v49,v49,seed,strict,Q1,frontier,4,8,OFC_T,33.306277056277054,4.208968935634206,2
+v49,v49,seed,strict,Q1,frontier,4,8,AUC,27.934043882704596,5.8861430706964155,2
+v49,v49,seed,strict,Q1,room,4,8,Acc,100.0,0.0,2
+v49,v49,seed,strict,Q1,room,4,8,MAE,0.0,0.0,2
+v49,v49,seed,strict,Q1,room,4,8,VR,100.0,0.0,2
+v49,v49,seed,strict,Q1,room,4,8,Time,266.4125,2.4218407255639334,2
+v49,v49,seed,strict,Q1,room,4,8,OFC,30.519480519480524,7.997040977705005,2
+v49,v49,seed,strict,Q1,room,4,8,OFC_T,30.519480519480524,7.997040977705005,2
+v49,v49,seed,strict,Q1,room,4,8,AUC,25.760393636621316,7.371764250849587,2
+v49,v49,seed,strict,Q1,hull,4,7,Acc,100.0,0.0,2
+v49,v49,seed,strict,Q1,hull,4,7,MAE,0.0,0.0,2
+v49,v49,seed,strict,Q1,hull,4,7,VR,100.0,0.0,2
+v49,v49,seed,strict,Q1,hull,4,7,Time,166.20416666666665,9.799321475943561,2
+v49,v49,seed,strict,Q1,hull,4,7,OFC,32.78769841269841,8.615631866730029,2
+v49,v49,seed,strict,Q1,hull,4,7,OFC_T,32.78769841269841,8.615631866730029,2
+v49,v49,seed,strict,Q1,hull,4,7,AUC,27.1845511878994,3.9211141793069078,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,Acc,100.0,0.0,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,MAE,0.0,0.0,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,VR,100.0,0.0,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,Time,196.425,45.21947865687971,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,OFC,29.87012987012987,11.899903081656724,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,OFC_T,29.274891774891774,12.741696868783565,2
+v49,v49,seed,strict,Q1,room_hull_R2,4,8,AUC,20.394812280972996,8.518885709338097,2
+v49,v49,seed,strict,Q2,sysnav,4,8,SR,87.5,17.67766952966369,2
+v49,v49,seed,strict,Q2,sysnav,4,8,SPT,54.639583333333334,2.9079766376296745,2
+v49,v49,seed,strict,Q2,sysnav,4,8,AT,219.57916666666665,56.916203329007175,2
+v49,v49,seed,strict,Q2,sysnav,4,8,OFC,53.18627450980392,3.1195887405288825,2
+v49,v49,seed,strict,Q2,sysnav,4,8,SPL,21.057950680871667,9.187735178512533,2
+v49,v49,seed,strict,Q2,sysnav,4,8,OFC_T,46.568627450980394,2.079725827019255,2
+v49,v49,seed,strict,Q2,sysnav,4,8,AUC,39.02737697351668,5.163465931327465,2
+v49,v49,seed,strict,Q2,sysnav,4,8,LocAcc,75.0,0.0,2
+v49,v49,seed,strict,Q2,frontier,4,8,SR,100.0,0.0,2
+v49,v49,seed,strict,Q2,frontier,4,8,SPT,55.868750000000006,0.8337967461491376,2
+v49,v49,seed,strict,Q2,frontier,4,8,AT,264.7875,5.002780476894816,2
+v49,v49,seed,strict,Q2,frontier,4,8,OFC,44.217914438502675,1.607060866333068,2
+v49,v49,seed,strict,Q2,frontier,4,8,SPL,15.121657689361195,1.0673551150574516,2
+v49,v49,seed,strict,Q2,frontier,4,8,OFC_T,44.217914438502675,1.607060866333068,2
+v49,v49,seed,strict,Q2,frontier,4,8,AUC,40.785262021475255,0.2498788330378106,2
+v49,v49,seed,strict,Q2,frontier,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,strict,Q2,room,4,8,SR,62.5,17.67766952966369,2
+v49,v49,seed,strict,Q2,room,4,8,SPT,46.797916666666666,4.11595072215669,2
+v49,v49,seed,strict,Q2,room,4,8,AT,137.84166666666667,91.20498966004486,2
+v49,v49,seed,strict,Q2,room,4,8,OFC,47.10338680926917,4.821182598999189,2
+v49,v49,seed,strict,Q2,room,4,8,SPL,14.71337679630188,1.4698082431017474,2
+v49,v49,seed,strict,Q2,room,4,8,OFC_T,36.19652406417113,4.821182598999189,2
+v49,v49,seed,strict,Q2,room,4,8,AUC,35.209478450471096,5.014534454048143,2
+v49,v49,seed,strict,Q2,room,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,strict,Q2,hull,4,8,SR,100.0,0.0,2
+v49,v49,seed,strict,Q2,hull,4,8,SPT,58.11458333333334,1.52911841431591,2
+v49,v49,seed,strict,Q2,hull,4,8,AT,251.3125,9.17471048589547,2
+v49,v49,seed,strict,Q2,hull,4,8,OFC,53.615196078431374,2.5130020409815983,2
+v49,v49,seed,strict,Q2,hull,4,8,SPL,22.75354015522555,5.745524253347463,2
+v49,v49,seed,strict,Q2,hull,4,8,OFC_T,52.57352941176471,1.0398629135096276,2
+v49,v49,seed,strict,Q2,hull,4,8,AUC,46.48398175558102,5.689047797582548,2
+v49,v49,seed,strict,Q2,hull,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,SR,75.0,0.0,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,SPT,44.306250000000006,10.639010778602602,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,AT,245.55,85.11208622882077,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,OFC,54.65686274509804,1.0398629135096276,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,SPL,12.212779698208735,6.04455864387876,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,OFC_T,45.09803921568628,0.0,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,AUC,41.98161791231644,1.433754507188255,2
+v49,v49,seed,strict,Q2,room_hull_R2,4,8,LocAcc,62.5,17.67766952966369,2
+v49,v49,seed,strict,Q3,sysnav,4,8,SR,0.0,0.0,2
+v49,v49,seed,strict,Q3,sysnav,4,8,SPT,0.0,0.0,2
+v49,v49,seed,strict,Q3,sysnav,4,8,AT,,,0
+v49,v49,seed,strict,Q3,sysnav,4,8,OFC,35.89816433566433,0.6313453403451339,2
+v49,v49,seed,strict,Q3,sysnav,4,8,OFC_T,39.93662587412588,0.6313453403451339,2
+v49,v49,seed,strict,Q3,sysnav,4,8,AUC,33.71579621767121,0.10129353450801248,2
+v49,v49,seed,strict,Q3,sysnav,4,8,Entry,,,0
+v49,v49,seed,strict,Q3,sysnav,4,8,First,75.0,0.0,2
+v49,v49,seed,strict,Q3,sysnav,4,8,Conditional,0.0,0.0,2
+v49,v49,seed,strict,Q3,frontier,4,8,SR,0.0,0.0,2
+v49,v49,seed,strict,Q3,frontier,4,8,SPT,0.0,0.0,2
+v49,v49,seed,strict,Q3,frontier,4,8,AT,,,0
+v49,v49,seed,strict,Q3,frontier,4,8,OFC,33.273705461205466,1.2818223576704166,2
+v49,v49,seed,strict,Q3,frontier,4,8,OFC_T,37.312166999667,1.2818223576704217,2
+v49,v49,seed,strict,Q3,frontier,4,8,AUC,32.530119927815235,1.315703889219971,2
+v49,v49,seed,strict,Q3,frontier,4,8,Entry,,,0
+v49,v49,seed,strict,Q3,frontier,4,8,First,50.0,0.0,2
+v49,v49,seed,strict,Q3,frontier,4,8,Conditional,0.0,0.0,2
+v49,v49,seed,strict,Q3,room,4,8,SR,12.5,17.67766952966369,2
+v49,v49,seed,strict,Q3,room,4,8,SPT,10.847916666666666,15.341270873493137,2
+v49,v49,seed,strict,Q3,room,4,8,AT,79.3,,1
+v49,v49,seed,strict,Q3,room,4,8,OFC,32.96255827505827,1.6453242202933709,2
+v49,v49,seed,strict,Q3,room,4,8,OFC_T,37.00101981351982,1.6453242202933709,2
+v49,v49,seed,strict,Q3,room,4,8,AUC,33.29510840288184,1.700402742408674,2
+v49,v49,seed,strict,Q3,room,4,8,Entry,,,0
+v49,v49,seed,strict,Q3,room,4,8,First,75.0,35.35533905932738,2
+v49,v49,seed,strict,Q3,room,4,8,Conditional,25.0,35.35533905932738,2
+v49,v49,seed,strict,Q3,hull,4,8,SR,0.0,0.0,2
+v49,v49,seed,strict,Q3,hull,4,8,SPT,0.0,0.0,2
+v49,v49,seed,strict,Q3,hull,4,8,AT,,,0
+v49,v49,seed,strict,Q3,hull,4,8,OFC,30.3380994005994,0.803530433166529,2
+v49,v49,seed,strict,Q3,hull,4,8,OFC_T,34.37656093906094,0.803530433166529,2
+v49,v49,seed,strict,Q3,hull,4,8,AUC,30.841907020930456,0.6220984673811674,2
+v49,v49,seed,strict,Q3,hull,4,8,Entry,,,0
+v49,v49,seed,strict,Q3,hull,4,8,First,75.0,0.0,2
+v49,v49,seed,strict,Q3,hull,4,8,Conditional,0.0,0.0,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,SR,25.0,0.0,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,SPT,21.03125,2.383539108249654,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,AT,95.25,57.20493859799169,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,OFC,32.81374875124875,0.24871180074202076,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,OFC_T,36.85221028971029,0.24871180074202076,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,AUC,33.81084600729132,0.1171620280415573,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,Entry,,,0
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,First,75.0,0.0,2
+v49,v49,seed,strict,Q3,room_hull_R2,4,8,Conditional,33.33333333333333,0.0,2
+v49,v49,seed,strict,Q2+Q3 micro,sysnav,8,16,SR,43.75,8.838834764831844,2
+v49,v49,seed,strict,Q2+Q3 micro,sysnav,8,16,SPT,27.319791666666667,1.4539883188148373,2
+v49,v49,seed,strict,Q2+Q3 micro,sysnav,8,16,AT,219.57916666666665,56.916203329007175,2
+v49,v49,seed,strict,Q2+Q3 micro,frontier,8,16,SR,50.0,0.0,2
+v49,v49,seed,strict,Q2+Q3 micro,frontier,8,16,SPT,27.934375000000003,0.4168983730745688,2
+v49,v49,seed,strict,Q2+Q3 micro,frontier,8,16,AT,264.7875,5.002780476894816,2
+v49,v49,seed,strict,Q2+Q3 micro,room,8,16,SR,37.5,0.0,2
+v49,v49,seed,strict,Q2+Q3 micro,room,8,16,SPT,28.822916666666668,5.612660075668226,2
+v49,v49,seed,strict,Q2+Q3 micro,room,8,16,AT,138.83333333333334,89.80256121069155,2
+v49,v49,seed,strict,Q2+Q3 micro,hull,8,16,SR,50.0,0.0,2
+v49,v49,seed,strict,Q2+Q3 micro,hull,8,16,SPT,29.05729166666667,0.764559207157955,2
+v49,v49,seed,strict,Q2+Q3 micro,hull,8,16,AT,251.3125,9.17471048589547,2
+v49,v49,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,SR,50.0,0.0,2
+v49,v49,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,SPT,32.66875,6.5112749434261215,2
+v49,v49,seed,strict,Q2+Q3 micro,room_hull_R2,8,16,AT,207.97500000000002,78.13529932111352,2
+hb1,v38+v48,question,near,Q1,sysnav,8,25,Acc,72.91666666666667,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,MAE,0.37916666666666665,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,VR,100.0,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,Time,318.43645833333335,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,OFC,21.145833333333332,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,OFC_T,21.145833333333332,,8
+hb1,v38+v48,question,near,Q1,sysnav,8,25,AUC,9.460579117063492,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,Acc,83.75,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,MAE,0.1875,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,VR,100.0,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,Time,316.158125,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,OFC,29.105113636363637,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,OFC_T,29.105113636363637,,8
+hb1,v38+v48,question,near,Q1,frontier,8,25,AUC,14.058065363455988,,8
+hb1,v38+v48,question,near,Q1,room,8,25,Acc,90.20833333333333,,8
+hb1,v38+v48,question,near,Q1,room,8,25,MAE,0.12291666666666666,,8
+hb1,v38+v48,question,near,Q1,room,8,25,VR,100.0,,8
+hb1,v38+v48,question,near,Q1,room,8,25,Time,322.50104166666665,,8
+hb1,v38+v48,question,near,Q1,room,8,25,OFC,36.71875,,8
+hb1,v38+v48,question,near,Q1,room,8,25,OFC_T,36.71875,,8
+hb1,v38+v48,question,near,Q1,room,8,25,AUC,18.392399553571426,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,Acc,83.33333333333333,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,MAE,0.30833333333333335,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,VR,100.0,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,Time,294.74104166666666,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,OFC,24.479166666666668,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,OFC_T,24.479166666666668,,8
+hb1,v38+v48,question,near,Q1,hull,8,25,AUC,15.09860321969697,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,Acc,88.54166666666667,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,MAE,0.19791666666666663,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,VR,100.0,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,Time,302.06104166666665,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,OFC,44.33712121212121,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,OFC_T,44.02462121212121,,8
+hb1,v38+v48,question,near,Q1,room_hull_R2,8,25,AUC,29.540027958152958,,8
+hb1,v38+v48,question,near,Q2,sysnav,10,38,SR,89.0,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,SPT,41.49316666666667,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,AT,320.27078651685395,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,OFC,28.72840166369578,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,SPL,20.142326892683027,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,OFC_T,24.387878787878787,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,AUC,12.709289321789322,,10
+hb1,v38+v48,question,near,Q2,sysnav,10,38,LocAcc,73.0,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,SR,87.0,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,SPT,41.620666666666665,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,AT,312.9609195402299,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,OFC,30.828200067905946,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,SPL,18.144326848709717,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,OFC_T,28.36470588235294,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,AUC,16.374198459383752,,10
+hb1,v38+v48,question,near,Q2,frontier,10,38,LocAcc,74.0,,10
+hb1,v38+v48,question,near,Q2,room,10,38,SR,76.0,,10
+hb1,v38+v48,question,near,Q2,room,10,38,SPT,44.4345,,10
+hb1,v38+v48,question,near,Q2,room,10,38,AT,249.20131578947368,,9
+hb1,v38+v48,question,near,Q2,room,10,38,OFC,27.825946439181735,,10
+hb1,v38+v48,question,near,Q2,room,10,38,SPL,21.686478205708635,,10
+hb1,v38+v48,question,near,Q2,room,10,38,OFC_T,24.5,,10
+hb1,v38+v48,question,near,Q2,room,10,38,AUC,14.64103787878788,,10
+hb1,v38+v48,question,near,Q2,room,10,38,LocAcc,55.0,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,SR,80.0,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,SPT,41.5175,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,AT,288.61875,,9
+hb1,v38+v48,question,near,Q2,hull,10,38,OFC,25.646427510398098,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,SPL,17.037299254825548,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,OFC_T,23.35151515151515,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,AUC,12.882812554112553,,10
+hb1,v38+v48,question,near,Q2,hull,10,38,LocAcc,62.0,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,SR,89.0,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,SPT,47.69583333333333,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,AT,278.4550561797753,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,OFC,28.773431796961212,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,SPL,24.418567405228373,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,OFC_T,25.737076648841356,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,AUC,13.818552839317544,,10
+hb1,v38+v48,question,near,Q2,room_hull_R2,10,38,LocAcc,60.0,,10
+hb1,v38+v48,question,near,Q3,sysnav,9,33,SR,83.33333333333333,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,SPT,51.16462962962963,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,AT,231.61466666666666,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,OFC,39.041388047923995,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,OFC_T,48.804895358816935,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,AUC,33.33631774980194,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,Entry,170.52785714285713,,7
+hb1,v38+v48,question,near,Q3,sysnav,9,33,First,91.11111111111111,,9
+hb1,v38+v48,question,near,Q3,sysnav,9,33,Conditional,91.46341463414635,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,SR,68.88888888888889,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,SPT,40.697037037037035,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,AT,245.54193548387096,,8
+hb1,v38+v48,question,near,Q3,frontier,9,33,OFC,36.73074190394452,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,OFC_T,46.551379811183736,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,AUC,29.637189279230213,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,Entry,160.47414285714285,,7
+hb1,v38+v48,question,near,Q3,frontier,9,33,First,84.44444444444444,,9
+hb1,v38+v48,question,near,Q3,frontier,9,33,Conditional,81.57894736842105,,9
+hb1,v38+v48,question,near,Q3,room,9,33,SR,80.0,,9
+hb1,v38+v48,question,near,Q3,room,9,33,SPT,51.90888888888889,,9
+hb1,v38+v48,question,near,Q3,room,9,33,AT,210.68333333333334,,9
+hb1,v38+v48,question,near,Q3,room,9,33,OFC,36.98696347225759,,9
+hb1,v38+v48,question,near,Q3,room,9,33,OFC_T,47.81025120485905,,9
+hb1,v38+v48,question,near,Q3,room,9,33,AUC,32.03539348715917,,9
+hb1,v38+v48,question,near,Q3,room,9,33,Entry,151.98771428571428,,7
+hb1,v38+v48,question,near,Q3,room,9,33,First,90.0,,9
+hb1,v38+v48,question,near,Q3,room,9,33,Conditional,88.88888888888889,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,SR,52.22222222222222,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,SPT,29.85814814814815,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,AT,256.9489361702128,,7
+hb1,v38+v48,question,near,Q3,hull,9,33,OFC,35.29675607616784,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,OFC_T,44.53226711560045,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,AUC,26.20760114805462,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,Entry,211.01042857142858,,7
+hb1,v38+v48,question,near,Q3,hull,9,33,First,82.22222222222223,,9
+hb1,v38+v48,question,near,Q3,hull,9,33,Conditional,63.513513513513516,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,SR,81.11111111111111,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,SPT,60.04314814814815,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,AT,155.84520547945206,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,OFC,33.59286655178345,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,OFC_T,44.07256387403446,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,AUC,32.93504650315794,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,Entry,128.60314285714284,,7
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,First,85.55555555555556,,9
+hb1,v38+v48,question,near,Q3,room_hull_R2,9,33,Conditional,94.8051948051948,,9
+hb1,v38+v48,question,near,Q2+Q3 macro,sysnav,19,71,SR,86.3157894736842,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,sysnav,19,71,SPT,46.07438596491228,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,sysnav,19,71,AT,279.7268292682927,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,frontier,19,71,SR,78.42105263157895,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,frontier,19,71,SPT,41.183157894736844,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,frontier,19,71,AT,284.90738255033557,,18
+hb1,v38+v48,question,near,Q2+Q3 macro,room,19,71,SR,77.89473684210526,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,room,19,71,SPT,47.975,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,room,19,71,AT,230.46283783783784,,18
+hb1,v38+v48,question,near,Q2+Q3 macro,hull,19,71,SR,66.84210526315789,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,hull,19,71,SPT,35.99464912280702,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,hull,19,71,AT,276.8984251968504,,16
+hb1,v38+v48,question,near,Q2+Q3 macro,room_hull_R2,19,71,SR,85.26315789473684,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,room_hull_R2,19,71,SPT,53.54456140350877,,19
+hb1,v38+v48,question,near,Q2+Q3 macro,room_hull_R2,19,71,AT,223.20493827160493,,19
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,Acc,72.91666666666667,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,MAE,0.37916666666666665,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,VR,100.0,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,Time,318.43645833333335,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,OFC,21.145833333333332,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,OFC_T,21.145833333333332,,8
+hb1,v38+v48,question,strict,Q1,sysnav,8,25,AUC,9.460579117063492,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,Acc,83.75,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,MAE,0.1875,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,VR,100.0,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,Time,316.158125,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,OFC,29.105113636363637,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,OFC_T,29.105113636363637,,8
+hb1,v38+v48,question,strict,Q1,frontier,8,25,AUC,14.058065363455988,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,Acc,90.20833333333333,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,MAE,0.12291666666666666,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,VR,100.0,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,Time,322.50104166666665,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,OFC,36.71875,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,OFC_T,36.71875,,8
+hb1,v38+v48,question,strict,Q1,room,8,25,AUC,18.392399553571426,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,Acc,83.33333333333333,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,MAE,0.30833333333333335,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,VR,100.0,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,Time,294.74104166666666,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,OFC,24.479166666666668,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,OFC_T,24.479166666666668,,8
+hb1,v38+v48,question,strict,Q1,hull,8,25,AUC,15.09860321969697,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,Acc,88.54166666666667,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,MAE,0.19791666666666663,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,VR,100.0,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,Time,302.06104166666665,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,OFC,44.33712121212121,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,OFC_T,44.02462121212121,,8
+hb1,v38+v48,question,strict,Q1,room_hull_R2,8,25,AUC,29.540027958152958,,8
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,SR,89.0,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,SPT,41.49316666666667,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,AT,320.27078651685395,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,OFC,28.72840166369578,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,SPL,,,8
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,OFC_T,24.387878787878787,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,AUC,12.709289321789322,,10
+hb1,v38+v48,question,strict,Q2,sysnav,10,38,LocAcc,73.0,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,SR,87.0,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,SPT,41.620666666666665,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,AT,312.9609195402299,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,OFC,30.828200067905946,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,SPL,,,9
+hb1,v38+v48,question,strict,Q2,frontier,10,38,OFC_T,28.36470588235294,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,AUC,16.374198459383752,,10
+hb1,v38+v48,question,strict,Q2,frontier,10,38,LocAcc,74.0,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,SR,71.0,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,SPT,40.1745,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,AT,260.49718309859156,,8
+hb1,v38+v48,question,strict,Q2,room,10,38,OFC,27.825946439181735,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,SPL,,,8
+hb1,v38+v48,question,strict,Q2,room,10,38,OFC_T,24.5,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,AUC,14.64103787878788,,10
+hb1,v38+v48,question,strict,Q2,room,10,38,LocAcc,55.0,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,SR,80.0,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,SPT,41.5175,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,AT,288.61875,,9
+hb1,v38+v48,question,strict,Q2,hull,10,38,OFC,25.646427510398098,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,SPL,,,9
+hb1,v38+v48,question,strict,Q2,hull,10,38,OFC_T,23.35151515151515,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,AUC,12.882812554112553,,10
+hb1,v38+v48,question,strict,Q2,hull,10,38,LocAcc,62.0,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,SR,87.0,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,SPT,46.23916666666666,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,AT,281.10919540229884,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,OFC,28.773431796961212,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,SPL,,,8
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,OFC_T,25.737076648841356,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,AUC,13.818552839317544,,10
+hb1,v38+v48,question,strict,Q2,room_hull_R2,10,38,LocAcc,60.0,,10
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,SR,12.222222222222221,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,SPT,10.353148148148147,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,AT,91.75454545454545,,2
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,OFC,39.041388047923995,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,OFC_T,48.804895358816935,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,AUC,33.33631774980194,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,Entry,170.52785714285713,,7
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,First,43.333333333333336,,9
+hb1,v38+v48,question,strict,Q3,sysnav,9,33,Conditional,28.205128205128204,,6
+hb1,v38+v48,question,strict,Q3,frontier,9,33,SR,2.2222222222222223,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,SPT,1.9303703703703705,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,AT,78.8,,1
+hb1,v38+v48,question,strict,Q3,frontier,9,33,OFC,36.73074190394452,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,OFC_T,46.551379811183736,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,AUC,29.637189279230213,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,Entry,160.47414285714285,,7
+hb1,v38+v48,question,strict,Q3,frontier,9,33,First,42.22222222222222,,9
+hb1,v38+v48,question,strict,Q3,frontier,9,33,Conditional,5.2631578947368425,,5
+hb1,v38+v48,question,strict,Q3,room,9,33,SR,8.88888888888889,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,SPT,5.497777777777778,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,AT,228.9,,2
+hb1,v38+v48,question,strict,Q3,room,9,33,OFC,36.98696347225759,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,OFC_T,47.81025120485905,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,AUC,32.03539348715917,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,Entry,151.98771428571428,,7
+hb1,v38+v48,question,strict,Q3,room,9,33,First,40.0,,9
+hb1,v38+v48,question,strict,Q3,room,9,33,Conditional,22.22222222222222,,6
+hb1,v38+v48,question,strict,Q3,hull,9,33,SR,5.555555555555555,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,SPT,4.350925925925925,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,AT,130.1,,1
+hb1,v38+v48,question,strict,Q3,hull,9,33,OFC,35.29675607616784,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,OFC_T,44.53226711560045,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,AUC,26.20760114805462,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,Entry,211.01042857142858,,7
+hb1,v38+v48,question,strict,Q3,hull,9,33,First,34.44444444444444,,9
+hb1,v38+v48,question,strict,Q3,hull,9,33,Conditional,16.129032258064516,,6
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,SR,12.222222222222221,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,SPT,9.408333333333331,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,AT,138.13636363636363,,2
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,OFC,33.59286655178345,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,OFC_T,44.07256387403446,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,AUC,32.93504650315794,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,Entry,128.60314285714284,,7
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,First,42.22222222222222,,9
+hb1,v38+v48,question,strict,Q3,room_hull_R2,9,33,Conditional,28.94736842105263,,7
+hb1,v38+v48,question,strict,Q2+Q3 macro,sysnav,19,71,SR,52.63157894736842,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,sysnav,19,71,SPT,26.742631578947368,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,sysnav,19,71,AT,295.134,,12
+hb1,v38+v48,question,strict,Q2+Q3 macro,frontier,19,71,SR,46.8421052631579,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,frontier,19,71,SPT,22.82,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,frontier,19,71,AT,307.6988764044944,,11
+hb1,v38+v48,question,strict,Q2+Q3 macro,room,19,71,SR,41.578947368421055,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,room,19,71,SPT,23.748684210526314,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,room,19,71,AT,257.2974683544304,,10
+hb1,v38+v48,question,strict,Q2+Q3 macro,hull,19,71,SR,44.73684210526316,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,hull,19,71,SPT,23.912280701754387,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,hull,19,71,AT,279.29411764705884,,10
+hb1,v38+v48,question,strict,Q2+Q3 macro,room_hull_R2,19,71,SR,51.578947368421055,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,room_hull_R2,19,71,SPT,28.792982456140347,,19
+hb1,v38+v48,question,strict,Q2+Q3 macro,room_hull_R2,19,71,AT,265.0612244897959,,12
+hb2,v39+v49,question,near,Q1,sysnav,10,36,Acc,91.0,,10
+hb2,v39+v49,question,near,Q1,sysnav,10,36,MAE,0.13,,10
+hb2,v39+v49,question,near,Q1,sysnav,10,36,VR,100.0,,10
+hb2,v39+v49,question,near,Q1,sysnav,10,36,Time,253.494,,10
+hb2,v39+v49,question,near,Q1,sysnav,10,36,OFC,23.17821067821068,,9
+hb2,v39+v49,question,near,Q1,sysnav,10,36,OFC_T,23.17821067821068,,9
+hb2,v39+v49,question,near,Q1,sysnav,10,36,AUC,15.598125214732356,,9
+hb2,v39+v49,question,near,Q1,frontier,10,36,Acc,83.5,,10
+hb2,v39+v49,question,near,Q1,frontier,10,36,MAE,0.185,,10
+hb2,v39+v49,question,near,Q1,frontier,10,36,VR,100.0,,10
+hb2,v39+v49,question,near,Q1,frontier,10,36,Time,256.135,,10
+hb2,v39+v49,question,near,Q1,frontier,10,36,OFC,23.767436267436267,,9
+hb2,v39+v49,question,near,Q1,frontier,10,36,OFC_T,23.767436267436267,,9
+hb2,v39+v49,question,near,Q1,frontier,10,36,AUC,18.163119731899496,,9
+hb2,v39+v49,question,near,Q1,room,10,36,Acc,94.0,,10
+hb2,v39+v49,question,near,Q1,room,10,36,MAE,0.12,,10
+hb2,v39+v49,question,near,Q1,room,10,36,VR,100.0,,10
+hb2,v39+v49,question,near,Q1,room,10,36,Time,271.18899999999996,,10
+hb2,v39+v49,question,near,Q1,room,10,36,OFC,21.392496392496394,,9
+hb2,v39+v49,question,near,Q1,room,10,36,OFC_T,21.392496392496394,,9
+hb2,v39+v49,question,near,Q1,room,10,36,AUC,15.939527102086625,,9
+hb2,v39+v49,question,near,Q1,hull,10,36,Acc,94.0,,10
+hb2,v39+v49,question,near,Q1,hull,10,36,MAE,0.12,,10
+hb2,v39+v49,question,near,Q1,hull,10,36,VR,100.0,,10
+hb2,v39+v49,question,near,Q1,hull,10,36,Time,251.586,,10
+hb2,v39+v49,question,near,Q1,hull,10,36,OFC,23.56902356902357,,9
+hb2,v39+v49,question,near,Q1,hull,10,36,OFC_T,23.56902356902357,,9
+hb2,v39+v49,question,near,Q1,hull,10,36,AUC,16.260912841567603,,9
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,Acc,96.0,,10
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,MAE,0.04,,10
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,VR,100.0,,10
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,Time,246.744,,10
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,OFC,20.346320346320347,,9
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,OFC_T,20.08177008177008,,9
+hb2,v39+v49,question,near,Q1,room_hull_R2,10,36,AUC,13.274381456286218,,9
+hb2,v39+v49,question,near,Q2,sysnav,11,43,SR,70.0,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,SPT,42.98015151515152,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,AT,231.5987012987013,,10
+hb2,v39+v49,question,near,Q2,sysnav,11,43,OFC,29.706839506304746,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,SPL,8.246823461396241,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,OFC_T,27.976337388102092,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,AUC,21.86615771144228,,11
+hb2,v39+v49,question,near,Q2,sysnav,11,43,LocAcc,56.36363636363637,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,SR,78.18181818181819,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,SPT,45.606818181818184,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,AT,249.99418604651163,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,OFC,27.340934466602913,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,SPL,8.4240258395226,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,OFC_T,27.381272916032273,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,AUC,21.871558579142615,,11
+hb2,v39+v49,question,near,Q2,frontier,11,43,LocAcc,57.27272727272727,,11
+hb2,v39+v49,question,near,Q2,room,11,43,SR,76.36363636363636,,11
+hb2,v39+v49,question,near,Q2,room,11,43,SPT,47.07333333333333,,11
+hb2,v39+v49,question,near,Q2,room,11,43,AT,230.13809523809525,,10
+hb2,v39+v49,question,near,Q2,room,11,43,OFC,30.059815407408994,,11
+hb2,v39+v49,question,near,Q2,room,11,43,SPL,10.377060531264757,,11
+hb2,v39+v49,question,near,Q2,room,11,43,OFC_T,25.416784641383572,,11
+hb2,v39+v49,question,near,Q2,room,11,43,AUC,21.715523759196408,,11
+hb2,v39+v49,question,near,Q2,room,11,43,LocAcc,59.09090909090909,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,SR,81.81818181818181,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,SPT,47.07712121212121,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,AT,254.76777777777778,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,OFC,29.8441175580213,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,SPL,9.959874002140118,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,OFC_T,29.760337701514175,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,AUC,23.18885272852519,,11
+hb2,v39+v49,question,near,Q2,hull,11,43,LocAcc,57.27272727272727,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,SR,83.63636363636364,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,SPT,45.933787878787875,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,AT,270.475,,10
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,OFC,36.340575645388476,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,SPL,10.06309369883853,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,OFC_T,31.294391882627178,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,AUC,25.992999016304974,,11
+hb2,v39+v49,question,near,Q2,room_hull_R2,11,43,LocAcc,70.0,,11
+hb2,v39+v49,question,near,Q3,sysnav,10,38,SR,84.0,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,SPT,63.08866666666667,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,AT,149.36666666666667,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,OFC,31.332540718240516,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,OFC_T,38.40323165678135,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,AUC,34.24777139657259,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,Entry,123.596,,2
+hb2,v39+v49,question,near,Q3,sysnav,10,38,First,98.0,,10
+hb2,v39+v49,question,near,Q3,sysnav,10,38,Conditional,85.71428571428571,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,SR,88.0,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,SPT,70.25116666666666,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,AT,121.01477272727273,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,OFC,29.5446737114587,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,OFC_T,37.531838794516275,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,AUC,33.861651215519466,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,Entry,132.32999999999998,,2
+hb2,v39+v49,question,near,Q3,frontier,10,38,First,98.0,,10
+hb2,v39+v49,question,near,Q3,frontier,10,38,Conditional,89.79591836734694,,10
+hb2,v39+v49,question,near,Q3,room,10,38,SR,88.0,,10
+hb2,v39+v49,question,near,Q3,room,10,38,SPT,69.77183333333333,,10
+hb2,v39+v49,question,near,Q3,room,10,38,AT,124.28295454545454,,10
+hb2,v39+v49,question,near,Q3,room,10,38,OFC,28.372873120794015,,10
+hb2,v39+v49,question,near,Q3,room,10,38,OFC_T,35.99257225195359,,10
+hb2,v39+v49,question,near,Q3,room,10,38,AUC,33.0757604625431,,10
+hb2,v39+v49,question,near,Q3,room,10,38,Entry,68.266,,2
+hb2,v39+v49,question,near,Q3,room,10,38,First,100.0,,10
+hb2,v39+v49,question,near,Q3,room,10,38,Conditional,88.0,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,SR,88.0,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,SPT,71.64866666666667,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,AT,111.48636363636363,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,OFC,29.183153445044923,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,OFC_T,36.11227770989434,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,AUC,33.093782913106864,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,Entry,59.09700000000001,,2
+hb2,v39+v49,question,near,Q3,hull,10,38,First,100.0,,10
+hb2,v39+v49,question,near,Q3,hull,10,38,Conditional,88.0,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,SR,92.0,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,SPT,74.84016666666666,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,AT,111.91195652173913,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,OFC,29.33093036668087,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,OFC_T,37.15707514820091,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,AUC,34.23277549128549,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,Entry,79.011,,2
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,First,100.0,,10
+hb2,v39+v49,question,near,Q3,room_hull_R2,10,38,Conditional,92.0,,10
+hb2,v39+v49,question,near,Q2+Q3 macro,sysnav,21,81,SR,76.66666666666667,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,sysnav,21,81,SPT,52.555634920634915,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,sysnav,21,81,AT,188.6950310559006,,20
+hb2,v39+v49,question,near,Q2+Q3 macro,frontier,21,81,SR,82.85714285714286,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,frontier,21,81,SPT,57.342222222222226,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,frontier,21,81,AT,184.7632183908046,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room,21,81,SR,81.9047619047619,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room,21,81,SPT,57.88214285714286,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room,21,81,AT,175.9796511627907,,20
+hb2,v39+v49,question,near,Q2+Q3 macro,hull,21,81,SR,84.76190476190476,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,hull,21,81,SPT,58.777857142857144,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,hull,21,81,AT,183.9320224719101,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room_hull_R2,21,81,SR,87.61904761904762,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room_hull_R2,21,81,SPT,59.698730158730164,,21
+hb2,v39+v49,question,near,Q2+Q3 macro,room_hull_R2,21,81,AT,191.19347826086957,,20
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,Acc,91.0,,10
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,MAE,0.13,,10
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,VR,100.0,,10
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,Time,253.494,,10
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,OFC,23.17821067821068,,9
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,OFC_T,23.17821067821068,,9
+hb2,v39+v49,question,strict,Q1,sysnav,10,36,AUC,15.598125214732356,,9
+hb2,v39+v49,question,strict,Q1,frontier,10,36,Acc,83.5,,10
+hb2,v39+v49,question,strict,Q1,frontier,10,36,MAE,0.185,,10
+hb2,v39+v49,question,strict,Q1,frontier,10,36,VR,100.0,,10
+hb2,v39+v49,question,strict,Q1,frontier,10,36,Time,256.135,,10
+hb2,v39+v49,question,strict,Q1,frontier,10,36,OFC,23.767436267436267,,9
+hb2,v39+v49,question,strict,Q1,frontier,10,36,OFC_T,23.767436267436267,,9
+hb2,v39+v49,question,strict,Q1,frontier,10,36,AUC,18.163119731899496,,9
+hb2,v39+v49,question,strict,Q1,room,10,36,Acc,94.0,,10
+hb2,v39+v49,question,strict,Q1,room,10,36,MAE,0.12,,10
+hb2,v39+v49,question,strict,Q1,room,10,36,VR,100.0,,10
+hb2,v39+v49,question,strict,Q1,room,10,36,Time,271.18899999999996,,10
+hb2,v39+v49,question,strict,Q1,room,10,36,OFC,21.392496392496394,,9
+hb2,v39+v49,question,strict,Q1,room,10,36,OFC_T,21.392496392496394,,9
+hb2,v39+v49,question,strict,Q1,room,10,36,AUC,15.939527102086625,,9
+hb2,v39+v49,question,strict,Q1,hull,10,36,Acc,94.0,,10
+hb2,v39+v49,question,strict,Q1,hull,10,36,MAE,0.12,,10
+hb2,v39+v49,question,strict,Q1,hull,10,36,VR,100.0,,10
+hb2,v39+v49,question,strict,Q1,hull,10,36,Time,251.586,,10
+hb2,v39+v49,question,strict,Q1,hull,10,36,OFC,23.56902356902357,,9
+hb2,v39+v49,question,strict,Q1,hull,10,36,OFC_T,23.56902356902357,,9
+hb2,v39+v49,question,strict,Q1,hull,10,36,AUC,16.260912841567603,,9
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,Acc,96.0,,10
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,MAE,0.04,,10
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,VR,100.0,,10
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,Time,246.744,,10
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,OFC,20.346320346320347,,9
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,OFC_T,20.08177008177008,,9
+hb2,v39+v49,question,strict,Q1,room_hull_R2,10,36,AUC,13.274381456286218,,9
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,SR,68.18181818181819,,11
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,SPT,42.26075757575757,,11
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,AT,228.10533333333333,,10
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,OFC,29.706839506304746,,11
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,SPL,,,10
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,OFC_T,27.976337388102092,,11
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,AUC,21.86615771144228,,11
+hb2,v39+v49,question,strict,Q2,sysnav,11,43,LocAcc,56.36363636363637,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,SR,76.36363636363636,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,SPT,44.98742424242424,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,AT,246.52738095238095,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,OFC,27.340934466602913,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,SPL,,,10
+hb2,v39+v49,question,strict,Q2,frontier,11,43,OFC_T,27.381272916032273,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,AUC,21.871558579142615,,11
+hb2,v39+v49,question,strict,Q2,frontier,11,43,LocAcc,57.27272727272727,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,SR,71.81818181818181,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,SPT,46.04681818181818,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,AT,215.30506329113925,,10
+hb2,v39+v49,question,strict,Q2,room,11,43,OFC,30.059815407408994,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,SPL,,,10
+hb2,v39+v49,question,strict,Q2,room,11,43,OFC_T,25.416784641383572,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,AUC,21.715523759196408,,11
+hb2,v39+v49,question,strict,Q2,room,11,43,LocAcc,59.09090909090909,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,SR,78.18181818181819,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,SPT,45.87681818181818,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,AT,247.92209302325583,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,OFC,29.8441175580213,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,SPL,,,10
+hb2,v39+v49,question,strict,Q2,hull,11,43,OFC_T,29.760337701514175,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,AUC,23.18885272852519,,11
+hb2,v39+v49,question,strict,Q2,hull,11,43,LocAcc,57.27272727272727,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,SR,81.81818181818181,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,SPT,45.60166666666667,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,AT,265.5877777777778,,10
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,OFC,36.340575645388476,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,SPL,,,10
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,OFC_T,31.294391882627178,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,AUC,25.992999016304974,,11
+hb2,v39+v49,question,strict,Q2,room_hull_R2,11,43,LocAcc,70.0,,11
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,SR,12.0,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,SPT,6.834666666666666,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,AT,258.26666666666665,,4
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,OFC,31.332540718240516,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,OFC_T,38.40323165678135,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,AUC,34.24777139657259,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,Entry,123.596,,2
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,First,70.0,,10
+hb2,v39+v49,question,strict,Q3,sysnav,10,38,Conditional,17.142857142857142,,9
+hb2,v39+v49,question,strict,Q3,frontier,10,38,SR,12.0,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,SPT,7.636999999999999,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,AT,218.15,,3
+hb2,v39+v49,question,strict,Q3,frontier,10,38,OFC,29.5446737114587,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,OFC_T,37.531838794516275,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,AUC,33.861651215519466,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,Entry,132.32999999999998,,2
+hb2,v39+v49,question,strict,Q3,frontier,10,38,First,52.0,,10
+hb2,v39+v49,question,strict,Q3,frontier,10,38,Conditional,23.076923076923077,,6
+hb2,v39+v49,question,strict,Q3,room,10,38,SR,25.0,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,SPT,18.3545,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,AT,159.492,,6
+hb2,v39+v49,question,strict,Q3,room,10,38,OFC,28.372873120794015,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,OFC_T,35.99257225195359,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,AUC,33.0757604625431,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,Entry,68.266,,2
+hb2,v39+v49,question,strict,Q3,room,10,38,First,72.0,,10
+hb2,v39+v49,question,strict,Q3,room,10,38,Conditional,34.72222222222222,,9
+hb2,v39+v49,question,strict,Q3,hull,10,38,SR,10.0,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,SPT,6.6706666666666665,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,AT,199.76,,3
+hb2,v39+v49,question,strict,Q3,hull,10,38,OFC,29.183153445044923,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,OFC_T,36.11227770989434,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,AUC,33.093782913106864,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,Entry,59.09700000000001,,2
+hb2,v39+v49,question,strict,Q3,hull,10,38,First,66.0,,10
+hb2,v39+v49,question,strict,Q3,hull,10,38,Conditional,15.151515151515152,,9
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,SR,18.0,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,SPT,13.461500000000001,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,AT,151.28333333333333,,4
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,OFC,29.33093036668087,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,OFC_T,37.15707514820091,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,AUC,34.23277549128549,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,Entry,79.011,,2
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,First,60.0,,10
+hb2,v39+v49,question,strict,Q3,room_hull_R2,10,38,Conditional,30.0,,7
+hb2,v39+v49,question,strict,Q2+Q3 macro,sysnav,21,81,SR,41.42857142857143,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,sysnav,21,81,SPT,25.391190476190477,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,sysnav,21,81,AT,232.2655172413793,,14
+hb2,v39+v49,question,strict,Q2+Q3 macro,frontier,21,81,SR,45.714285714285715,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,frontier,21,81,SPT,27.201507936507937,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,frontier,21,81,AT,242.98020833333334,,14
+hb2,v39+v49,question,strict,Q2+Q3 macro,room,21,81,SR,49.523809523809526,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,room,21,81,SPT,32.86,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,room,21,81,AT,201.88846153846154,,16
+hb2,v39+v49,question,strict,Q2+Q3 macro,hull,21,81,SR,45.714285714285715,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,hull,21,81,SPT,27.207222222222224,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,hull,21,81,AT,242.90520833333332,,14
+hb2,v39+v49,question,strict,Q2+Q3 macro,room_hull_R2,21,81,SR,51.42857142857143,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,room_hull_R2,21,81,SPT,30.296825396825398,,21
+hb2,v39+v49,question,strict,Q2+Q3 macro,room_hull_R2,21,81,AT,246.53703703703704,,14
+base,v38+v39,question,near,Q1,sysnav,10,46,Acc,69.33333333333334,,10
+base,v38+v39,question,near,Q1,sysnav,10,46,MAE,0.4333333333333333,,10
+base,v38+v39,question,near,Q1,sysnav,10,46,VR,100.0,,10
+base,v38+v39,question,near,Q1,sysnav,10,46,Time,306.29816666666665,,10
+base,v38+v39,question,near,Q1,sysnav,10,46,OFC,20.31986531986532,,9
+base,v38+v39,question,near,Q1,sysnav,10,46,OFC_T,20.31986531986532,,9
+base,v38+v39,question,near,Q1,sysnav,10,46,AUC,8.700628707712042,,9
+base,v38+v39,question,near,Q1,frontier,10,46,Acc,70.5,,10
+base,v38+v39,question,near,Q1,frontier,10,46,MAE,0.335,,10
+base,v38+v39,question,near,Q1,frontier,10,46,VR,100.0,,10
+base,v38+v39,question,near,Q1,frontier,10,46,Time,330.8915,,10
+base,v38+v39,question,near,Q1,frontier,10,46,OFC,25.40824915824916,,9
+base,v38+v39,question,near,Q1,frontier,10,46,OFC_T,25.40824915824916,,9
+base,v38+v39,question,near,Q1,frontier,10,46,AUC,11.968423420715087,,9
+base,v38+v39,question,near,Q1,room,10,46,Acc,86.16666666666666,,10
+base,v38+v39,question,near,Q1,room,10,46,MAE,0.21833333333333332,,10
+base,v38+v39,question,near,Q1,room,10,46,VR,100.0,,10
+base,v38+v39,question,near,Q1,room,10,46,Time,306.2198333333333,,10
+base,v38+v39,question,near,Q1,room,10,46,OFC,28.96043771043771,,9
+base,v38+v39,question,near,Q1,room,10,46,OFC_T,28.96043771043771,,9
+base,v38+v39,question,near,Q1,room,10,46,AUC,12.987210397627063,,9
+base,v38+v39,question,near,Q1,hull,10,46,Acc,80.66666666666666,,10
+base,v38+v39,question,near,Q1,hull,10,46,MAE,0.36666666666666664,,10
+base,v38+v39,question,near,Q1,hull,10,46,VR,100.0,,10
+base,v38+v39,question,near,Q1,hull,10,46,Time,321.4338333333333,,10
+base,v38+v39,question,near,Q1,hull,10,46,OFC,19.284511784511785,,9
+base,v38+v39,question,near,Q1,hull,10,46,OFC_T,19.284511784511785,,9
+base,v38+v39,question,near,Q1,hull,10,46,AUC,10.019737253487254,,9
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,Acc,86.83333333333334,,10
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,MAE,0.1983333333333333,,10
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,VR,100.0,,10
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,Time,303.9678333333333,,10
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,OFC,27.895622895622896,,9
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,OFC_T,27.617845117845118,,9
+base,v38+v39,question,near,Q1,room_hull_R2,10,46,AUC,15.849106942440276,,9
+base,v38+v39,question,near,Q2,sysnav,13,65,SR,73.84615384615384,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,SPT,40.874102564102564,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,AT,267.8979166666667,,12
+base,v38+v39,question,near,Q2,sysnav,13,65,OFC,25.104882297189988,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,SPL,13.212638092333597,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,OFC_T,22.497323189630883,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,AUC,11.604219531994257,,13
+base,v38+v39,question,near,Q2,sysnav,13,65,LocAcc,61.53846153846154,,13
+base,v38+v39,question,near,Q2,frontier,13,65,SR,75.38461538461539,,13
+base,v38+v39,question,near,Q2,frontier,13,65,SPT,42.85179487179487,,13
+base,v38+v39,question,near,Q2,frontier,13,65,AT,258.934693877551,,13
+base,v38+v39,question,near,Q2,frontier,13,65,OFC,26.33681702912472,,13
+base,v38+v39,question,near,Q2,frontier,13,65,SPL,14.044068784193277,,13
+base,v38+v39,question,near,Q2,frontier,13,65,OFC_T,22.7171034094111,,13
+base,v38+v39,question,near,Q2,frontier,13,65,AUC,11.650818761824256,,13
+base,v38+v39,question,near,Q2,frontier,13,65,LocAcc,63.07692307692308,,13
+base,v38+v39,question,near,Q2,room,13,65,SR,84.61538461538461,,13
+base,v38+v39,question,near,Q2,room,13,65,SPT,50.494358974358974,,13
+base,v38+v39,question,near,Q2,room,13,65,AT,241.9490909090909,,13
+base,v38+v39,question,near,Q2,room,13,65,OFC,26.352135044442736,,13
+base,v38+v39,question,near,Q2,room,13,65,SPL,18.472296477150817,,13
+base,v38+v39,question,near,Q2,room,13,65,OFC_T,21.907579599887292,,13
+base,v38+v39,question,near,Q2,room,13,65,AUC,13.09183076386373,,13
+base,v38+v39,question,near,Q2,room,13,65,LocAcc,61.53846153846154,,13
+base,v38+v39,question,near,Q2,hull,13,65,SR,69.23076923076923,,13
+base,v38+v39,question,near,Q2,hull,13,65,SPT,40.106923076923074,,13
+base,v38+v39,question,near,Q2,hull,13,65,AT,252.40666666666667,,12
+base,v38+v39,question,near,Q2,hull,13,65,OFC,22.512141704449395,,13
+base,v38+v39,question,near,Q2,hull,13,65,SPL,12.99140187180635,,13
+base,v38+v39,question,near,Q2,hull,13,65,OFC_T,20.184840800225416,,13
+base,v38+v39,question,near,Q2,hull,13,65,AUC,10.000549497511035,,13
+base,v38+v39,question,near,Q2,hull,13,65,LocAcc,53.84615384615385,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,SR,89.23076923076923,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,SPT,49.11512820512821,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,AT,269.74310344827586,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,OFC,30.470683162990856,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,SPL,18.78272390726406,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,OFC_T,25.93688362919132,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,AUC,14.598972044439078,,13
+base,v38+v39,question,near,Q2,room_hull_R2,13,65,LocAcc,70.76923076923077,,13
+base,v38+v39,question,near,Q3,sysnav,11,55,SR,76.36363636363636,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,SPT,47.690303030303035,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,AT,225.2904761904762,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,OFC,36.74049529567693,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,OFC_T,48.20022543072515,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,AUC,35.53542640342123,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,Entry,189.85314285714284,,7
+base,v38+v39,question,near,Q3,sysnav,11,55,First,90.9090909090909,,11
+base,v38+v39,question,near,Q3,sysnav,11,55,Conditional,84.0,,11
+base,v38+v39,question,near,Q3,frontier,11,55,SR,72.72727272727273,,11
+base,v38+v39,question,near,Q3,frontier,11,55,SPT,46.47363636363636,,11
+base,v38+v39,question,near,Q3,frontier,11,55,AT,216.5925,,10
+base,v38+v39,question,near,Q3,frontier,11,55,OFC,36.038485803744884,,11
+base,v38+v39,question,near,Q3,frontier,11,55,OFC_T,47.02906544968135,,11
+base,v38+v39,question,near,Q3,frontier,11,55,AUC,33.054422941031014,,11
+base,v38+v39,question,near,Q3,frontier,11,55,Entry,184.292,,7
+base,v38+v39,question,near,Q3,frontier,11,55,First,94.54545454545455,,11
+base,v38+v39,question,near,Q3,frontier,11,55,Conditional,76.92307692307692,,11
+base,v38+v39,question,near,Q3,room,11,55,SR,81.81818181818181,,11
+base,v38+v39,question,near,Q3,room,11,55,SPT,54.02030303030303,,11
+base,v38+v39,question,near,Q3,room,11,55,AT,203.85111111111112,,11
+base,v38+v39,question,near,Q3,room,11,55,OFC,35.9243800588536,,11
+base,v38+v39,question,near,Q3,room,11,55,OFC_T,48.43858373120313,,11
+base,v38+v39,question,near,Q3,room,11,55,AUC,35.477470428873396,,11
+base,v38+v39,question,near,Q3,room,11,55,Entry,155.30514285714284,,7
+base,v38+v39,question,near,Q3,room,11,55,First,96.36363636363636,,11
+base,v38+v39,question,near,Q3,room,11,55,Conditional,84.90566037735849,,11
+base,v38+v39,question,near,Q3,hull,11,55,SR,72.72727272727273,,11
+base,v38+v39,question,near,Q3,hull,11,55,SPT,47.00242424242424,,11
+base,v38+v39,question,near,Q3,hull,11,55,AT,212.23,,10
+base,v38+v39,question,near,Q3,hull,11,55,OFC,36.709142310861836,,11
+base,v38+v39,question,near,Q3,hull,11,55,OFC_T,46.59897777862927,,11
+base,v38+v39,question,near,Q3,hull,11,55,AUC,31.564438500095502,,11
+base,v38+v39,question,near,Q3,hull,11,55,Entry,211.93599999999998,,7
+base,v38+v39,question,near,Q3,hull,11,55,First,94.54545454545455,,11
+base,v38+v39,question,near,Q3,hull,11,55,Conditional,76.92307692307692,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,SR,81.81818181818181,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,SPT,59.438484848484855,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,AT,164.11777777777777,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,OFC,34.50009278908676,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,OFC_T,45.99830497887385,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,AUC,36.84800661232195,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,Entry,133.88914285714287,,7
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,First,92.72727272727273,,11
+base,v38+v39,question,near,Q3,room_hull_R2,11,55,Conditional,88.23529411764706,,11
+base,v38+v39,question,near,Q2+Q3 macro,sysnav,24,120,SR,75.0,,24
+base,v38+v39,question,near,Q2+Q3 macro,sysnav,24,120,SPT,43.998194444444444,,24
+base,v38+v39,question,near,Q2+Q3 macro,sysnav,24,120,AT,248.01444444444445,,23
+base,v38+v39,question,near,Q2+Q3 macro,frontier,24,120,SR,74.16666666666667,,24
+base,v38+v39,question,near,Q2+Q3 macro,frontier,24,120,SPT,44.511805555555554,,24
+base,v38+v39,question,near,Q2+Q3 macro,frontier,24,120,AT,239.90449438202248,,23
+base,v38+v39,question,near,Q2+Q3 macro,room,24,120,SR,83.33333333333333,,24
+base,v38+v39,question,near,Q2+Q3 macro,room,24,120,SPT,52.11041666666667,,24
+base,v38+v39,question,near,Q2+Q3 macro,room,24,120,AT,224.805,,24
+base,v38+v39,question,near,Q2+Q3 macro,hull,24,120,SR,70.83333333333333,,24
+base,v38+v39,question,near,Q2+Q3 macro,hull,24,120,SPT,43.267361111111114,,24
+base,v38+v39,question,near,Q2+Q3 macro,hull,24,120,AT,233.5,,22
+base,v38+v39,question,near,Q2+Q3 macro,room_hull_R2,24,120,SR,85.83333333333333,,24
+base,v38+v39,question,near,Q2+Q3 macro,room_hull_R2,24,120,SPT,53.846666666666664,,24
+base,v38+v39,question,near,Q2+Q3 macro,room_hull_R2,24,120,AT,223.59611650485436,,24
+base,v38+v39,question,strict,Q1,sysnav,10,46,Acc,69.33333333333334,,10
+base,v38+v39,question,strict,Q1,sysnav,10,46,MAE,0.4333333333333333,,10
+base,v38+v39,question,strict,Q1,sysnav,10,46,VR,100.0,,10
+base,v38+v39,question,strict,Q1,sysnav,10,46,Time,306.29816666666665,,10
+base,v38+v39,question,strict,Q1,sysnav,10,46,OFC,20.31986531986532,,9
+base,v38+v39,question,strict,Q1,sysnav,10,46,OFC_T,20.31986531986532,,9
+base,v38+v39,question,strict,Q1,sysnav,10,46,AUC,8.700628707712042,,9
+base,v38+v39,question,strict,Q1,frontier,10,46,Acc,70.5,,10
+base,v38+v39,question,strict,Q1,frontier,10,46,MAE,0.335,,10
+base,v38+v39,question,strict,Q1,frontier,10,46,VR,100.0,,10
+base,v38+v39,question,strict,Q1,frontier,10,46,Time,330.8915,,10
+base,v38+v39,question,strict,Q1,frontier,10,46,OFC,25.40824915824916,,9
+base,v38+v39,question,strict,Q1,frontier,10,46,OFC_T,25.40824915824916,,9
+base,v38+v39,question,strict,Q1,frontier,10,46,AUC,11.968423420715087,,9
+base,v38+v39,question,strict,Q1,room,10,46,Acc,86.16666666666666,,10
+base,v38+v39,question,strict,Q1,room,10,46,MAE,0.21833333333333332,,10
+base,v38+v39,question,strict,Q1,room,10,46,VR,100.0,,10
+base,v38+v39,question,strict,Q1,room,10,46,Time,306.2198333333333,,10
+base,v38+v39,question,strict,Q1,room,10,46,OFC,28.96043771043771,,9
+base,v38+v39,question,strict,Q1,room,10,46,OFC_T,28.96043771043771,,9
+base,v38+v39,question,strict,Q1,room,10,46,AUC,12.987210397627063,,9
+base,v38+v39,question,strict,Q1,hull,10,46,Acc,80.66666666666666,,10
+base,v38+v39,question,strict,Q1,hull,10,46,MAE,0.36666666666666664,,10
+base,v38+v39,question,strict,Q1,hull,10,46,VR,100.0,,10
+base,v38+v39,question,strict,Q1,hull,10,46,Time,321.4338333333333,,10
+base,v38+v39,question,strict,Q1,hull,10,46,OFC,19.284511784511785,,9
+base,v38+v39,question,strict,Q1,hull,10,46,OFC_T,19.284511784511785,,9
+base,v38+v39,question,strict,Q1,hull,10,46,AUC,10.019737253487254,,9
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,Acc,86.83333333333334,,10
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,MAE,0.1983333333333333,,10
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,VR,100.0,,10
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,Time,303.9678333333333,,10
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,OFC,27.895622895622896,,9
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,OFC_T,27.617845117845118,,9
+base,v38+v39,question,strict,Q1,room_hull_R2,10,46,AUC,15.849106942440276,,9
+base,v38+v39,question,strict,Q2,sysnav,13,65,SR,72.3076923076923,,13
+base,v38+v39,question,strict,Q2,sysnav,13,65,SPT,40.26538461538462,,13
+base,v38+v39,question,strict,Q2,sysnav,13,65,AT,265.8829787234043,,12
+base,v38+v39,question,strict,Q2,sysnav,13,65,OFC,25.104882297189988,,13
+base,v38+v39,question,strict,Q2,sysnav,13,65,SPL,,,12
+base,v38+v39,question,strict,Q2,sysnav,13,65,OFC_T,22.497323189630883,,13
+base,v38+v39,question,strict,Q2,sysnav,13,65,AUC,11.604219531994257,,13
+base,v38+v39,question,strict,Q2,sysnav,13,65,LocAcc,61.53846153846154,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,SR,73.84615384615384,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,SPT,42.32769230769231,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,AT,256.0875,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,OFC,26.33681702912472,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,SPL,,,12
+base,v38+v39,question,strict,Q2,frontier,13,65,OFC_T,22.7171034094111,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,AUC,11.650818761824256,,13
+base,v38+v39,question,strict,Q2,frontier,13,65,LocAcc,63.07692307692308,,13
+base,v38+v39,question,strict,Q2,room,13,65,SR,84.61538461538461,,13
+base,v38+v39,question,strict,Q2,room,13,65,SPT,50.494358974358974,,13
+base,v38+v39,question,strict,Q2,room,13,65,AT,241.9490909090909,,13
+base,v38+v39,question,strict,Q2,room,13,65,OFC,26.352135044442736,,13
+base,v38+v39,question,strict,Q2,room,13,65,SPL,,,12
+base,v38+v39,question,strict,Q2,room,13,65,OFC_T,21.907579599887292,,13
+base,v38+v39,question,strict,Q2,room,13,65,AUC,13.09183076386373,,13
+base,v38+v39,question,strict,Q2,room,13,65,LocAcc,61.53846153846154,,13
+base,v38+v39,question,strict,Q2,hull,13,65,SR,66.15384615384616,,13
+base,v38+v39,question,strict,Q2,hull,13,65,SPT,39.09128205128205,,13
+base,v38+v39,question,strict,Q2,hull,13,65,AT,245.45116279069768,,12
+base,v38+v39,question,strict,Q2,hull,13,65,OFC,22.512141704449395,,13
+base,v38+v39,question,strict,Q2,hull,13,65,SPL,,,12
+base,v38+v39,question,strict,Q2,hull,13,65,OFC_T,20.184840800225416,,13
+base,v38+v39,question,strict,Q2,hull,13,65,AUC,10.000549497511035,,13
+base,v38+v39,question,strict,Q2,hull,13,65,LocAcc,53.84615384615385,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,SR,86.15384615384616,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,SPT,47.71358974358974,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,AT,267.70892857142854,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,OFC,30.470683162990856,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,SPL,,,12
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,OFC_T,25.93688362919132,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,AUC,14.598972044439078,,13
+base,v38+v39,question,strict,Q2,room_hull_R2,13,65,LocAcc,70.76923076923077,,13
+base,v38+v39,question,strict,Q3,sysnav,11,55,SR,16.363636363636363,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,SPT,10.763636363636364,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,AT,205.33333333333334,,5
+base,v38+v39,question,strict,Q3,sysnav,11,55,OFC,36.74049529567693,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,OFC_T,48.20022543072515,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,AUC,35.53542640342123,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,Entry,189.85314285714284,,7
+base,v38+v39,question,strict,Q3,sysnav,11,55,First,49.09090909090909,,11
+base,v38+v39,question,strict,Q3,sysnav,11,55,Conditional,33.333333333333336,,8
+base,v38+v39,question,strict,Q3,frontier,11,55,SR,12.727272727272727,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,SPT,8.522121212121212,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,AT,198.24285714285713,,4
+base,v38+v39,question,strict,Q3,frontier,11,55,OFC,36.038485803744884,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,OFC_T,47.02906544968135,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,AUC,33.054422941031014,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,Entry,184.292,,7
+base,v38+v39,question,strict,Q3,frontier,11,55,First,45.45454545454545,,11
+base,v38+v39,question,strict,Q3,frontier,11,55,Conditional,28.0,,6
+base,v38+v39,question,strict,Q3,room,11,55,SR,25.454545454545453,,11
+base,v38+v39,question,strict,Q3,room,11,55,SPT,17.239393939393942,,11
+base,v38+v39,question,strict,Q3,room,11,55,AT,193.64285714285714,,7
+base,v38+v39,question,strict,Q3,room,11,55,OFC,35.9243800588536,,11
+base,v38+v39,question,strict,Q3,room,11,55,OFC_T,48.43858373120313,,11
+base,v38+v39,question,strict,Q3,room,11,55,AUC,35.477470428873396,,11
+base,v38+v39,question,strict,Q3,room,11,55,Entry,155.30514285714284,,7
+base,v38+v39,question,strict,Q3,room,11,55,First,52.72727272727273,,11
+base,v38+v39,question,strict,Q3,room,11,55,Conditional,48.275862068965516,,8
+base,v38+v39,question,strict,Q3,hull,11,55,SR,9.090909090909092,,11
+base,v38+v39,question,strict,Q3,hull,11,55,SPT,6.0642424242424235,,11
+base,v38+v39,question,strict,Q3,hull,11,55,AT,199.76,,3
+base,v38+v39,question,strict,Q3,hull,11,55,OFC,36.709142310861836,,11
+base,v38+v39,question,strict,Q3,hull,11,55,OFC_T,46.59897777862927,,11
+base,v38+v39,question,strict,Q3,hull,11,55,AUC,31.564438500095502,,11
+base,v38+v39,question,strict,Q3,hull,11,55,Entry,211.93599999999998,,7
+base,v38+v39,question,strict,Q3,hull,11,55,First,47.27272727272727,,11
+base,v38+v39,question,strict,Q3,hull,11,55,Conditional,19.23076923076923,,8
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,SR,12.727272727272727,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,SPT,8.212727272727273,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,AT,212.82857142857142,,4
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,OFC,34.50009278908676,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,OFC_T,45.99830497887385,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,AUC,36.84800661232195,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,Entry,133.88914285714287,,7
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,First,43.63636363636363,,11
+base,v38+v39,question,strict,Q3,room_hull_R2,11,55,Conditional,29.166666666666668,,7
+base,v38+v39,question,strict,Q2+Q3 macro,sysnav,24,120,SR,46.666666666666664,,24
+base,v38+v39,question,strict,Q2+Q3 macro,sysnav,24,120,SPT,26.743750000000002,,24
+base,v38+v39,question,strict,Q2+Q3 macro,sysnav,24,120,AT,256.1517857142857,,17
+base,v38+v39,question,strict,Q2+Q3 macro,frontier,24,120,SR,45.833333333333336,,24
+base,v38+v39,question,strict,Q2+Q3 macro,frontier,24,120,SPT,26.833472222222223,,24
+base,v38+v39,question,strict,Q2+Q3 macro,frontier,24,120,AT,248.72545454545454,,17
+base,v38+v39,question,strict,Q2+Q3 macro,room,24,120,SR,57.5,,24
+base,v38+v39,question,strict,Q2+Q3 macro,room,24,120,SPT,35.2525,,24
+base,v38+v39,question,strict,Q2+Q3 macro,room,24,120,AT,232.1478260869565,,20
+base,v38+v39,question,strict,Q2+Q3 macro,hull,24,120,SR,40.0,,24
+base,v38+v39,question,strict,Q2+Q3 macro,hull,24,120,SPT,23.953888888888887,,24
+base,v38+v39,question,strict,Q2+Q3 macro,hull,24,120,AT,240.69166666666666,,15
+base,v38+v39,question,strict,Q2+Q3 macro,room_hull_R2,24,120,SR,52.5,,24
+base,v38+v39,question,strict,Q2+Q3 macro,room_hull_R2,24,120,SPT,29.60902777777778,,24
+base,v38+v39,question,strict,Q2+Q3 macro,room_hull_R2,24,120,AT,261.6111111111111,,17
+added,v48+v49,question,near,Q1,sysnav,8,15,Acc,100.0,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,MAE,0.0,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,VR,100.0,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,Time,252.43125,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,OFC,24.361471861471863,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,OFC_T,24.361471861471863,,8
+added,v48+v49,question,near,Q1,sysnav,8,15,AUC,17.22026268746135,,8
+added,v48+v49,question,near,Q1,frontier,8,15,Acc,100.0,,8
+added,v48+v49,question,near,Q1,frontier,8,15,MAE,0.0,,8
+added,v48+v49,question,near,Q1,frontier,8,15,VR,100.0,,8
+added,v48+v49,question,near,Q1,frontier,8,15,Time,222.71249999999998,,8
+added,v48+v49,question,near,Q1,frontier,8,15,OFC,27.259199134199136,,8
+added,v48+v49,question,near,Q1,frontier,8,15,OFC_T,27.259199134199136,,8
+added,v48+v49,question,near,Q1,frontier,8,15,AUC,21.027098713538447,,8
+added,v48+v49,question,near,Q1,room,8,15,Acc,100.0,,8
+added,v48+v49,question,near,Q1,room,8,15,MAE,0.0,,8
+added,v48+v49,question,near,Q1,room,8,15,VR,100.0,,8
+added,v48+v49,question,near,Q1,room,8,15,Time,278.7125,,8
+added,v48+v49,question,near,Q1,room,8,15,OFC,28.20481601731602,,8
+added,v48+v49,question,near,Q1,room,8,15,OFC_T,28.20481601731602,,8
+added,v48+v49,question,near,Q1,room,8,15,AUC,21.713755846088436,,8
+added,v48+v49,question,near,Q1,hull,8,15,Acc,100.0,,8
+added,v48+v49,question,near,Q1,hull,8,15,MAE,0.0,,8
+added,v48+v49,question,near,Q1,hull,8,15,VR,100.0,,8
+added,v48+v49,question,near,Q1,hull,8,15,Time,207.43125,,8
+added,v48+v49,question,near,Q1,hull,8,15,OFC,29.299242424242426,,8
+added,v48+v49,question,near,Q1,hull,8,15,OFC_T,29.299242424242426,,8
+added,v48+v49,question,near,Q1,hull,8,15,AUC,22.119925756287362,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,Acc,100.0,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,MAE,0.0,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,VR,100.0,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,Time,230.53125,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,OFC,35.84415584415584,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,OFC_T,35.5465367965368,,8
+added,v48+v49,question,near,Q1,room_hull_R2,8,15,AUC,26.643461786229643,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,SR,87.5,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,SPT,44.54375,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,AT,294.5571428571429,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,OFC,35.96197266785502,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,SPL,15.046753975231521,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,OFC_T,32.394162210338685,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,AUC,27.095721765979118,,8
+added,v48+v49,question,near,Q2,sysnav,8,16,LocAcc,68.75,,8
+added,v48+v49,question,near,Q2,frontier,8,16,SR,93.75,,8
+added,v48+v49,question,near,Q2,frontier,8,16,SPT,45.10104166666667,,8
+added,v48+v49,question,near,Q2,frontier,8,16,AT,311.35333333333335,,8
+added,v48+v49,question,near,Q2,frontier,8,16,OFC,33.33170730413377,,8
+added,v48+v49,question,near,Q2,frontier,8,16,SPL,11.441832315916649,,8
+added,v48+v49,question,near,Q2,frontier,8,16,OFC_T,36.18983957219251,,8
+added,v48+v49,question,near,Q2,frontier,8,16,AUC,31.608560632586368,,8
+added,v48+v49,question,near,Q2,frontier,8,16,LocAcc,68.75,,8
+added,v48+v49,question,near,Q2,room,8,16,SR,62.5,,8
+added,v48+v49,question,near,Q2,room,8,16,SPT,38.215625,,8
+added,v48+v49,question,near,Q2,room,8,16,AT,233.13,,6
+added,v48+v49,question,near,Q2,room,8,16,OFC,33.29245978694508,,8
+added,v48+v49,question,near,Q2,room,8,16,SPL,11.35907421225476,,8
+added,v48+v49,question,near,Q2,room,8,16,OFC_T,29.97326203208556,,8
+added,v48+v49,question,near,Q2,room,8,16,AUC,26.88591752610135,,8
+added,v48+v49,question,near,Q2,room,8,16,LocAcc,50.0,,8
+added,v48+v49,question,near,Q2,hull,8,16,SR,100.0,,8
+added,v48+v49,question,near,Q2,hull,8,16,SPT,51.454166666666666,,8
+added,v48+v49,question,near,Q2,hull,8,16,AT,291.275,,8
+added,v48+v49,question,near,Q2,hull,8,16,OFC,36.51146576054664,,8
+added,v48+v49,question,near,Q2,hull,8,16,SPL,13.880422779789278,,8
+added,v48+v49,question,near,Q2,hull,8,16,OFC_T,37.30949197860963,,8
+added,v48+v49,question,near,Q2,hull,8,16,AUC,31.737295260907395,,8
+added,v48+v49,question,near,Q2,hull,8,16,LocAcc,68.75,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,SR,81.25,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,SPT,42.96666666666667,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,AT,282.7076923076923,,7
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,OFC,36.42022111875053,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,SPL,13.838036743134348,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,OFC_T,33.053698752228165,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,AUC,29.290235124352773,,8
+added,v48+v49,question,near,Q2,room_hull_R2,8,16,LocAcc,56.25,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,SR,93.75,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,SPT,70.846875,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,AT,146.58,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,OFC,32.56905642015936,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,OFC_T,36.634236882398646,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,AUC,31.451860409538718,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,Entry,55.957499999999996,,2
+added,v48+v49,question,near,Q3,sysnav,8,16,First,100.0,,8
+added,v48+v49,question,near,Q3,sysnav,8,16,Conditional,93.75,,8
+added,v48+v49,question,near,Q3,frontier,8,16,SR,87.5,,8
+added,v48+v49,question,near,Q3,frontier,8,16,SPT,69.69687499999999,,8
+added,v48+v49,question,near,Q3,frontier,8,16,AT,122.07857142857142,,8
+added,v48+v49,question,near,Q3,frontier,8,16,OFC,28.700008801111743,,8
+added,v48+v49,question,near,Q3,frontier,8,16,OFC_T,34.6201357874152,,8
+added,v48+v49,question,near,Q3,frontier,8,16,AUC,30.21907041461568,,8
+added,v48+v49,question,near,Q3,frontier,8,16,Entry,48.9675,,2
+added,v48+v49,question,near,Q3,frontier,8,16,First,87.5,,8
+added,v48+v49,question,near,Q3,frontier,8,16,Conditional,100.0,,8
+added,v48+v49,question,near,Q3,room,8,16,SR,87.5,,8
+added,v48+v49,question,near,Q3,room,8,16,SPT,71.334375,,8
+added,v48+v49,question,near,Q3,room,8,16,AT,110.85,,8
+added,v48+v49,question,near,Q3,room,8,16,OFC,27.680402726358608,,8
+added,v48+v49,question,near,Q3,room,8,16,OFC_T,32.174195290004114,,8
+added,v48+v49,question,near,Q3,room,8,16,AUC,28.60299641153203,,8
+added,v48+v49,question,near,Q3,room,8,16,Entry,56.655,,2
+added,v48+v49,question,near,Q3,room,8,16,First,93.75,,8
+added,v48+v49,question,near,Q3,room,8,16,Conditional,93.33333333333333,,8
+added,v48+v49,question,near,Q3,hull,8,16,SR,68.75,,8
+added,v48+v49,question,near,Q3,hull,8,16,SPT,58.52291666666667,,8
+added,v48+v49,question,near,Q3,hull,8,16,AT,89.25454545454545,,7
+added,v48+v49,question,near,Q3,hull,8,16,OFC,25.71272171455995,,8
+added,v48+v49,question,near,Q3,hull,8,16,OFC_T,31.165553196803195,,8
+added,v48+v49,question,near,Q3,hull,8,16,AUC,27.449676995313716,,8
+added,v48+v49,question,near,Q3,hull,8,16,Entry,55.8575,,2
+added,v48+v49,question,near,Q3,hull,8,16,First,87.5,,8
+added,v48+v49,question,near,Q3,hull,8,16,Conditional,78.57142857142857,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,SR,93.75,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,SPT,79.37083333333334,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,AT,92.02666666666667,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,OFC,27.018010244113185,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,OFC_T,32.78030894758836,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,AUC,29.17688758821686,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,Entry,60.510000000000005,,2
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,First,93.75,,8
+added,v48+v49,question,near,Q3,room_hull_R2,8,16,Conditional,100.0,,8
+added,v48+v49,question,near,Q2+Q3 macro,sysnav,16,32,SR,90.625,,16
+added,v48+v49,question,near,Q2+Q3 macro,sysnav,16,32,SPT,57.6953125,,16
+added,v48+v49,question,near,Q2+Q3 macro,sysnav,16,32,AT,218.01724137931035,,16
+added,v48+v49,question,near,Q2+Q3 macro,frontier,16,32,SR,90.625,,16
+added,v48+v49,question,near,Q2+Q3 macro,frontier,16,32,SPT,57.39895833333333,,16
+added,v48+v49,question,near,Q2+Q3 macro,frontier,16,32,AT,219.97931034482758,,16
+added,v48+v49,question,near,Q2+Q3 macro,room,16,32,SR,75.0,,16
+added,v48+v49,question,near,Q2+Q3 macro,room,16,32,SPT,54.775,,16
+added,v48+v49,question,near,Q2+Q3 macro,room,16,32,AT,161.8,,14
+added,v48+v49,question,near,Q2+Q3 macro,hull,16,32,SR,84.375,,16
+added,v48+v49,question,near,Q2+Q3 macro,hull,16,32,SPT,54.98854166666666,,16
+added,v48+v49,question,near,Q2+Q3 macro,hull,16,32,AT,208.97037037037038,,15
+added,v48+v49,question,near,Q2+Q3 macro,room_hull_R2,16,32,SR,87.5,,16
+added,v48+v49,question,near,Q2+Q3 macro,room_hull_R2,16,32,SPT,61.16875,,16
+added,v48+v49,question,near,Q2+Q3 macro,room_hull_R2,16,32,AT,180.55714285714285,,15
+added,v48+v49,question,strict,Q1,sysnav,8,15,Acc,100.0,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,MAE,0.0,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,VR,100.0,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,Time,252.43125,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,OFC,24.361471861471863,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,OFC_T,24.361471861471863,,8
+added,v48+v49,question,strict,Q1,sysnav,8,15,AUC,17.22026268746135,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,Acc,100.0,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,MAE,0.0,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,VR,100.0,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,Time,222.71249999999998,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,OFC,27.259199134199136,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,OFC_T,27.259199134199136,,8
+added,v48+v49,question,strict,Q1,frontier,8,15,AUC,21.027098713538447,,8
+added,v48+v49,question,strict,Q1,room,8,15,Acc,100.0,,8
+added,v48+v49,question,strict,Q1,room,8,15,MAE,0.0,,8
+added,v48+v49,question,strict,Q1,room,8,15,VR,100.0,,8
+added,v48+v49,question,strict,Q1,room,8,15,Time,278.7125,,8
+added,v48+v49,question,strict,Q1,room,8,15,OFC,28.20481601731602,,8
+added,v48+v49,question,strict,Q1,room,8,15,OFC_T,28.20481601731602,,8
+added,v48+v49,question,strict,Q1,room,8,15,AUC,21.713755846088436,,8
+added,v48+v49,question,strict,Q1,hull,8,15,Acc,100.0,,8
+added,v48+v49,question,strict,Q1,hull,8,15,MAE,0.0,,8
+added,v48+v49,question,strict,Q1,hull,8,15,VR,100.0,,8
+added,v48+v49,question,strict,Q1,hull,8,15,Time,207.43125,,8
+added,v48+v49,question,strict,Q1,hull,8,15,OFC,29.299242424242426,,8
+added,v48+v49,question,strict,Q1,hull,8,15,OFC_T,29.299242424242426,,8
+added,v48+v49,question,strict,Q1,hull,8,15,AUC,22.119925756287362,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,Acc,100.0,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,MAE,0.0,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,VR,100.0,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,Time,230.53125,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,OFC,35.84415584415584,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,OFC_T,35.5465367965368,,8
+added,v48+v49,question,strict,Q1,room_hull_R2,8,15,AUC,26.643461786229643,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,SR,87.5,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,SPT,44.54375,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,AT,294.5571428571429,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,OFC,35.96197266785502,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,SPL,,,6
+added,v48+v49,question,strict,Q2,sysnav,8,16,OFC_T,32.394162210338685,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,AUC,27.095721765979118,,8
+added,v48+v49,question,strict,Q2,sysnav,8,16,LocAcc,68.75,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,SR,93.75,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,SPT,45.10104166666667,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,AT,311.35333333333335,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,OFC,33.33170730413377,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,SPL,,,7
+added,v48+v49,question,strict,Q2,frontier,8,16,OFC_T,36.18983957219251,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,AUC,31.608560632586368,,8
+added,v48+v49,question,strict,Q2,frontier,8,16,LocAcc,68.75,,8
+added,v48+v49,question,strict,Q2,room,8,16,SR,50.0,,8
+added,v48+v49,question,strict,Q2,room,8,16,SPT,31.479166666666668,,8
+added,v48+v49,question,strict,Q2,room,8,16,AT,222.25,,5
+added,v48+v49,question,strict,Q2,room,8,16,OFC,33.29245978694508,,8
+added,v48+v49,question,strict,Q2,room,8,16,SPL,,,6
+added,v48+v49,question,strict,Q2,room,8,16,OFC_T,29.97326203208556,,8
+added,v48+v49,question,strict,Q2,room,8,16,AUC,26.88591752610135,,8
+added,v48+v49,question,strict,Q2,room,8,16,LocAcc,50.0,,8
+added,v48+v49,question,strict,Q2,hull,8,16,SR,100.0,,8
+added,v48+v49,question,strict,Q2,hull,8,16,SPT,51.454166666666666,,8
+added,v48+v49,question,strict,Q2,hull,8,16,AT,291.275,,8
+added,v48+v49,question,strict,Q2,hull,8,16,OFC,36.51146576054664,,8
+added,v48+v49,question,strict,Q2,hull,8,16,SPL,,,7
+added,v48+v49,question,strict,Q2,hull,8,16,OFC_T,37.30949197860963,,8
+added,v48+v49,question,strict,Q2,hull,8,16,AUC,31.737295260907395,,8
+added,v48+v49,question,strict,Q2,hull,8,16,LocAcc,68.75,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,SR,81.25,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,SPT,42.96666666666667,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,AT,282.7076923076923,,7
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,OFC,36.42022111875053,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,SPL,,,6
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,OFC_T,33.053698752228165,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,AUC,29.290235124352773,,8
+added,v48+v49,question,strict,Q2,room_hull_R2,8,16,LocAcc,56.25,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,SR,6.25,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,SPT,5.390625,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,AT,82.5,,1
+added,v48+v49,question,strict,Q3,sysnav,8,16,OFC,32.56905642015936,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,OFC_T,36.634236882398646,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,AUC,31.451860409538718,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,Entry,55.957499999999996,,2
+added,v48+v49,question,strict,Q3,sysnav,8,16,First,68.75,,8
+added,v48+v49,question,strict,Q3,sysnav,8,16,Conditional,9.090909090909092,,7
+added,v48+v49,question,strict,Q3,frontier,8,16,SR,0.0,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,SPT,0.0,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,AT,,,0
+added,v48+v49,question,strict,Q3,frontier,8,16,OFC,28.700008801111743,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,OFC_T,34.6201357874152,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,AUC,30.21907041461568,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,Entry,48.9675,,2
+added,v48+v49,question,strict,Q3,frontier,8,16,First,50.0,,8
+added,v48+v49,question,strict,Q3,frontier,8,16,Conditional,0.0,,5
+added,v48+v49,question,strict,Q3,room,8,16,SR,6.25,,8
+added,v48+v49,question,strict,Q3,room,8,16,SPT,5.423958333333333,,8
+added,v48+v49,question,strict,Q3,room,8,16,AT,79.3,,1
+added,v48+v49,question,strict,Q3,room,8,16,OFC,27.680402726358608,,8
+added,v48+v49,question,strict,Q3,room,8,16,OFC_T,32.174195290004114,,8
+added,v48+v49,question,strict,Q3,room,8,16,AUC,28.60299641153203,,8
+added,v48+v49,question,strict,Q3,room,8,16,Entry,56.655,,2
+added,v48+v49,question,strict,Q3,room,8,16,First,62.5,,8
+added,v48+v49,question,strict,Q3,room,8,16,Conditional,10.0,,7
+added,v48+v49,question,strict,Q3,hull,8,16,SR,6.25,,8
+added,v48+v49,question,strict,Q3,hull,8,16,SPT,4.894791666666666,,8
+added,v48+v49,question,strict,Q3,hull,8,16,AT,130.1,,1
+added,v48+v49,question,strict,Q3,hull,8,16,OFC,25.71272171455995,,8
+added,v48+v49,question,strict,Q3,hull,8,16,OFC_T,31.165553196803195,,8
+added,v48+v49,question,strict,Q3,hull,8,16,AUC,27.449676995313716,,8
+added,v48+v49,question,strict,Q3,hull,8,16,Entry,55.8575,,2
+added,v48+v49,question,strict,Q3,hull,8,16,First,56.25,,8
+added,v48+v49,question,strict,Q3,hull,8,16,Conditional,11.11111111111111,,7
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,SR,18.75,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,SPT,16.11875,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,AT,84.2,,2
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,OFC,27.018010244113185,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,OFC_T,32.78030894758836,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,AUC,29.17688758821686,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,Entry,60.510000000000005,,2
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,First,62.5,,8
+added,v48+v49,question,strict,Q3,room_hull_R2,8,16,Conditional,30.0,,7
+added,v48+v49,question,strict,Q2+Q3 macro,sysnav,16,32,SR,46.875,,16
+added,v48+v49,question,strict,Q2+Q3 macro,sysnav,16,32,SPT,24.9671875,,16
+added,v48+v49,question,strict,Q2+Q3 macro,sysnav,16,32,AT,280.42,,9
+added,v48+v49,question,strict,Q2+Q3 macro,frontier,16,32,SR,46.875,,16
+added,v48+v49,question,strict,Q2+Q3 macro,frontier,16,32,SPT,22.550520833333334,,16
+added,v48+v49,question,strict,Q2+Q3 macro,frontier,16,32,AT,311.35333333333335,,8
+added,v48+v49,question,strict,Q2+Q3 macro,room,16,32,SR,28.125,,16
+added,v48+v49,question,strict,Q2+Q3 macro,room,16,32,SPT,18.4515625,,16
+added,v48+v49,question,strict,Q2+Q3 macro,room,16,32,AT,206.36666666666667,,6
+added,v48+v49,question,strict,Q2+Q3 macro,hull,16,32,SR,53.125,,16
+added,v48+v49,question,strict,Q2+Q3 macro,hull,16,32,SPT,28.174479166666668,,16
+added,v48+v49,question,strict,Q2+Q3 macro,hull,16,32,AT,281.79411764705884,,9
+added,v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,16,32,SR,50.0,,16
+added,v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,16,32,SPT,29.542708333333334,,16
+added,v48+v49,question,strict,Q2+Q3 macro,room_hull_R2,16,32,AT,245.4875,,9
