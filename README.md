@@ -22,6 +22,6 @@ The [project page](https://kante2.github.io/ROSE_Nav/#results) reports the earli
 
 Publish the reviewed static files to [rose-nav-data/main](https://github.com/kante2/rose-nav-data). This project serves the same release at [the project data URL](https://kante2.github.io/ROSE_Nav/rose-nav-data/) through a Git submodule.
 
-[Update ROSE-Nav Data](https://github.com/kante2/ROSE_Nav/actions/workflows/update-data.yml) checks for new releases every 15 minutes and on pushes to this project's `main`. Choose **Run workflow** on `main` to refresh immediately. The workflow validates the public CSV files against the interactive report, updates the submodule and extended evaluation counts together, and requests a Pages rebuild. The 30-query study stays fixed.
+[Update ROSE-Nav Data](https://github.com/kante2/ROSE_Nav/actions/workflows/update-data.yml) checks for new releases every 15 minutes and on pushes to this project's `main`. Choose **Run workflow** on `main` to refresh immediately. The workflow validates the public CSV files against the interactive report, updates the submodule and extended evaluation counts together, and requests a Pages build if needed. The 30-query study stays fixed.
 
 For a local checkout, run `git pull --ff-only` followed by `git submodule update --init --checkout`. Run `python3 .github/update_data.py` to check the totals for the pinned release.

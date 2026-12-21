@@ -58,23 +58,18 @@ jobs:
           git push origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      # Recover on the next check if an earlier push succeeded but its build failed.
-      - name: Check the most recent Pages build
-        if: github.event_name == 'schedule' && steps.update.outputs.changed != 'true'
-        id: pages
+      # A bot push can lack a Pages build. Give the branch build time to appear
+      # before requesting one, and repair a missed or failed build on the next check.
+      - name: Ensure GitHub Pages has a build for main
         env:
           GH_TOKEN: ${{ github.token }}
+          CHANGED: ${{ steps.update.outputs.changed }}
         run: |
+          if [[ "$CHANGED" == true ]]; then sleep 8; fi
           head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
           build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '[.commit, .status] | @tsv')
           read -r commit status <<< "$build"
+          echo "Pages $commit ($status), main $head"
           if [[ "$commit" != "$head" || "$status" == errored ]]; then
-            echo "retry=true" >> "$GITHUB_OUTPUT"
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
           fi
-
-      # A push made with GITHUB_TOKEN does not trigger a branch-based Pages build.
-      - name: Rebuild GitHub Pages
-        if: steps.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' || steps.pages.outputs.retry == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
