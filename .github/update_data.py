@@ -1,4 +1,4 @@
-"""Refresh the extended evaluation totals using the checked-out public release."""
+"""Update the live dataset summary independently of the paper’s Table 1."""
 
 import csv
 import json
@@ -52,9 +52,10 @@ if __name__ == "__main__":
     scope = f"{policies} policies on {queries:,} queries across {homes} simulated homes"
     print(f"{scope}, {trials:,} scored trials, {matched:,} matched trials")
     replace(ROOT / "index.html",
-            f"In an extended evaluation, we tested {scope}. Explore {trials:,} scored trials, "
-            "compare policies on matched runs, or replay a trajectory for a specific query and seed.")
+            f"The current release covers {scope}. Of {trials:,} scored trials, {matched:,} "
+            f"share a query and seed across all {policies} policies. Compare the results "
+            "or replay the same instruction with different policies.")
     replace(ROOT / "README.md",
             "\n\nThe [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) "
-            f"covers an extended evaluation of {scope}. It includes {trials:,} scored trials, "
+            f"covers {scope}. It includes {trials:,} scored trials, "
             f"of which {matched:,} share the same query and seed across all {policies} policies.\n\n")
