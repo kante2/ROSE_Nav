@@ -1,0 +1,80 @@
+name: Update ROSE-Nav Data
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-rose-nav-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'kante2/ROSE_Nav' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check for a new public dataset
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/main" --jq '.tree[] | select(.path == "rose-nav-data" and .mode == "160000") | .sha')
+          test -n "$current"
+          latest=$(git ls-remote --exit-code https://github.com/kante2/rose-nav-data.git refs/heads/main | cut -f1)
+          echo "Pinned $current, published $latest"
+          if [[ "$current" != "$latest" || "$GITHUB_EVENT_NAME" != schedule ]]; then
+            echo "sync=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.check.outputs.sync == 'true'
+        with:
+          ref: main
+
+      - name: Validate and pin the dataset with matching homepage totals
+        id: update
+        if: steps.check.outputs.sync == 'true'
+        run: |
+          git submodule update --init --remote --checkout -- rose-nav-data
+          test -s rose-nav-data/index.html
+          test -s rose-nav-data/evaluation.html
+          python3 .github/update_data.py
+          git add -- rose-nav-data README.md index.html
+          if git diff --cached --quiet; then
+            echo "The dataset and totals are current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync ROSE-Nav Data to $(git -C rose-nav-data rev-parse --short HEAD)"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Recover on the next check if an earlier push succeeded but its build failed.
+      - name: Check the most recent Pages build
+        if: github.event_name == 'schedule' && steps.update.outputs.changed != 'true'
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '[.commit, .status] | @tsv')
+          read -r commit status <<< "$build"
+          if [[ "$commit" != "$head" || "$status" == errored ]]; then
+            echo "retry=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # A push made with GITHUB_TOKEN does not trigger a branch-based Pages build.
+      - name: Rebuild GitHub Pages
+        if: steps.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch' || steps.pages.outputs.retry == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status

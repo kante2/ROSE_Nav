@@ -1,0 +1,4 @@
+[submodule "rose-nav-data"]
+	path = rose-nav-data
+	url = https://github.com/kante2/rose-nav-data.git
+	branch = main
