@@ -25,7 +25,7 @@ The [ROSE-Nav R2 study](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitiv
 
 <!-- dataset:start -->
 
-The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers 5 policies on 60 queries across 2 simulated homes. It includes 1,344 scored trials, of which 1,325 share the same query and seed across all 5 policies.
+The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers 5 policies on 60 queries across 2 simulated homes. It includes 1,351 scored trials, of which 1,330 share the same query and seed across all 5 policies.
 
 <!-- dataset:end -->
 
