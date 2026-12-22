@@ -252,3 +252,6 @@ tbody strong { font-weight: 750; }
   .comparison, .home, figure { break-inside: avoid; }
   .tasks, header, footer, .project-links { display: none; }
 }
+@media (max-width: 600px) {
+  nav .study-nav { display: none; }
+}

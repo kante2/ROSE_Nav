@@ -6,7 +6,7 @@
   <title>ROSE-Nav | Room-Aware Object-Centric Semantic Exploration</title>
   <meta name="description" content="ROSE-Nav uses room context and additional views of objects to guide indoor navigation. Read the interim paper, compare five policies in two homes and replay routes.">
   <link rel="canonical" href="https://kante2.github.io/ROSE_Nav/">
-  <link rel="stylesheet" href="style.css?v=interim-1">
+  <link rel="stylesheet" href="style.css?v=sensitivity-1">
 </head>
 <body>
   <header>
@@ -15,6 +15,7 @@
       <a href="#abstract">Abstract</a>
       <a href="#method">Method</a>
       <a href="#results">Results</a>
+      <a class="study-nav" href="./rose-nav-data/sensitivity.html">Sensitivity</a>
       <a href="./rose-nav-data/">Data</a>
     </nav>
   </header>
@@ -257,6 +258,15 @@
         <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The public report reproduces the table with its Near success criterion and height-aware coverage.</p>
         <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav R2.</p>
       </details>
+    </section>
+    <section class="block intro" id="sensitivity" aria-labelledby="sensitivity-title">
+      <h2 id="sensitivity-title">Parameter sensitivity</h2>
+      <p>We varied object weight, room weight, viewing history angle and grid resolution one at a time in ROSE-Nav R2. This separate study covers 12 queries, two seeds and nine settings across both homes. Each setting has eight trials per task, so one result changes a task score by 12.5 percentage points.</p>
+      <p class="data-links">
+        <a class="result-link" href="./rose-nav-data/sensitivity.html">Compare the 216 trials</a>
+        <a class="result-link" href="./rose-nav-data/sensitivity.html?factor=grid">Grid resolution</a>
+        <a class="result-link" href="./rose-nav-data/data/sensitivity_summary.csv" download>Summary CSV</a>
+      </p>
     </section>
     <section class="block intro" id="data" aria-labelledby="data-title">
       <h2 id="data-title">ROSE-Nav Data</h2>

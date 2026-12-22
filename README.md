@@ -17,6 +17,10 @@ ROSE-Nav combines exploration of unknown space with additional views of objects 
 
 Section 5.2 describes five seeds per query (1,500 trials). The reported Table 1 values match the [public data at revision 26e1f4c](https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f) with 1,075 matched trials. The original queries used seeds 0–4 and the added queries used seeds 3 and 4. Use question weighting, Near success and height-aware coverage to reproduce the table.
 
+## Parameter sensitivity
+
+The [ROSE-Nav R2 study](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html) varies object weight, room weight, viewing history angle and grid resolution one at a time. It includes 216 separate trials across nine settings, 12 queries and seeds 3 and 4. The [grid comparison](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html?factor=grid) reuses the original 24 baseline trials. These results are separate from Table 1 and the five-policy benchmark.
+
 ## Evaluation data
 
 <!-- dataset:start -->
