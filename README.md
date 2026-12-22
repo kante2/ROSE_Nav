@@ -21,7 +21,7 @@ Section 5.2 describes five seeds per query (1,500 trials). The reported Table 1 
 
 <!-- dataset:start -->
 
-The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers 5 policies on 60 queries across 2 simulated homes. It includes 1,090 scored trials, of which 1,075 share the same query and seed across all 5 policies.
+The [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) covers 5 policies on 60 queries across 2 simulated homes. It includes 1,174 scored trials, of which 1,155 share the same query and seed across all 5 policies.
 
 <!-- dataset:end -->
 
