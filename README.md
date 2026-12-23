@@ -19,7 +19,7 @@ Section 5.2 describes five seeds per query (1,500 trials). The reported Table 1 
 
 ## Parameter sensitivity
 
-The [ROSE-Nav R2 study](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html) varies object weight, room weight, viewing history angle and grid resolution one at a time. It includes 216 separate trials across nine settings, 12 queries and seeds 3 and 4. The [grid comparison](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html?factor=grid) reuses the original 24 baseline trials. These results are separate from Table 1 and the five-policy benchmark.
+The [ROSE-Nav R2 study](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html) varies object weight, room weight, viewing history angle and grid resolution one at a time. It includes 240 separate trials across ten settings, 12 queries and seeds 3 and 4. The [object weight comparison](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html?factor=lambda) covers λ = 3, 5, 7 and 10. The [grid comparison](https://kante2.github.io/ROSE_Nav/rose-nav-data/sensitivity.html?factor=grid) reuses the original 24 baseline trials. These results are separate from Table 1 and the five-policy benchmark.
 
 ## Evaluation data
 
