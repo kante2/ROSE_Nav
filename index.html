@@ -247,7 +247,7 @@
         <summary>How to read the metrics</summary>
         <dl class="panel-guide">
           <div><dt>Counting</dt><dd>Accuracy (Acc.) requires an exact count. MAE<sub>v</sub> measures mean absolute error among valid answers. Mean response time includes the full timeout for missing or invalid answers.</dd></div>
-          <div><dt>Navigation</dt><dd>SR measures success in finding an object or completing both steps in order. The public report’s Near criterion includes successes within 2 m. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
+          <div><dt>Navigation</dt><dd>SR measures the share of successful trials within 600 s. Q2 scores the submitted object position. Q3 requires completing both stages in order. Both tasks use a 2 m tolerance. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
           <div><dt>Object footprint coverage (OFC)</dt><dd>OFC measures how much of the target’s outline the route gave the robot a chance to see. A sample must be 0.5–3 m away, within 60° of its outward normal and unobstructed along a ray from the 0.85 m camera to the object’s center height. This geometric test cannot confirm detection in an image.</dd></div>
           <div><dt>Area under the coverage curve (AUC)</dt><dd>AUC averages cumulative coverage over time, rewarding earlier views. The window is 420 s for Q1 and Q2 exploration and 600 s for both Q3 steps. For interchangeable targets, both metrics use the instance with the highest AUC for each goal.</dd></div>
         </dl>
@@ -255,7 +255,7 @@
       <details class="notes">
         <summary>Which trials and policies are included?</summary>
         <p>Section 5.2 of the interim paper describes five seeds per query, or 1,500 trials. Table 1 matches the <a href="https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f">public release</a> with 1,075 matched trials. That release uses seeds 0–4 for the original queries and seeds 3 and 4 for the added queries, which were selected in ROSE-Nav pilot runs.</p>
-        <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question&amp;mode=near#all">five-seed results</a> use the same Near success criterion and height-aware coverage.</p>
+        <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">five-seed results</a> use the same success criteria and height-aware coverage.</p>
         <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav R2.</p>
       </details>
     </section>
@@ -273,8 +273,8 @@
       <p><!-- dataset:start -->The current release covers 5 policies on 60 queries across 2 simulated homes. All 1,500 scored trials have matching queries and seeds across all 5 policies. Compare the results or replay the same instruction with different policies.<!-- dataset:end --></p>
       <p class="data-links">
         <a class="result-link" href="./rose-nav-data/">Explore the dataset</a>
-        <a class="result-link" href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question&amp;mode=near#all">Combined, HB1 and HB2 tables</a>
-        <a class="result-link" href="./rose-nav-data/evaluation.html?weight=question&amp;mode=near#hb1">Full results</a>
+        <a class="result-link" href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">Combined, HB1 and HB2 tables</a>
+        <a class="result-link" href="./rose-nav-data/evaluation.html?weight=question#hb1">Full results</a>
         <a class="result-link" href="./rose-nav-data/#data">Download CSV files</a>
         <a class="result-link" href="./rose-nav-data/#replay">Replay trajectories</a>
       </p>
