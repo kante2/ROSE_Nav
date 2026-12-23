@@ -51,11 +51,13 @@ if __name__ == "__main__":
     queries, trials, matched, policies, homes = totals()
     scope = f"{policies} policies on {queries:,} queries across {homes} simulated homes"
     print(f"{scope}, {trials:,} scored trials, {matched:,} matched trials")
+    if trials == matched:
+        coverage = f"All {trials:,} scored trials have matching queries and seeds across all {policies} policies."
+    else:
+        coverage = f"Of {trials:,} scored trials, {matched:,} share a query and seed across all {policies} policies."
     replace(ROOT / "index.html",
-            f"The current release covers {scope}. Of {trials:,} scored trials, {matched:,} "
-            f"share a query and seed across all {policies} policies. Compare the results "
+            f"The current release covers {scope}. {coverage} Compare the results "
             "or replay the same instruction with different policies.")
     replace(ROOT / "README.md",
             "\n\nThe [interactive dataset](https://kante2.github.io/ROSE_Nav/rose-nav-data/) "
-            f"covers {scope}. It includes {trials:,} scored trials, "
-            f"of which {matched:,} share the same query and seed across all {policies} policies.\n\n")
+            f"covers {scope}. {coverage}\n\n")

@@ -255,7 +255,7 @@
       <details class="notes">
         <summary>Which trials and policies are included?</summary>
         <p>Section 5.2 of the interim paper describes five seeds per query, or 1,500 trials. Table 1 matches the <a href="https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f">public release</a> with 1,075 matched trials. That release uses seeds 0–4 for the original queries and seeds 3 and 4 for the added queries, which were selected in ROSE-Nav pilot runs.</p>
-        <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The public report reproduces the table with its Near success criterion and height-aware coverage.</p>
+        <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question&amp;mode=near#all">five-seed results</a> use the same Near success criterion and height-aware coverage.</p>
         <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav R2.</p>
       </details>
     </section>
@@ -270,7 +270,7 @@
     </section>
     <section class="block intro" id="data" aria-labelledby="data-title">
       <h2 id="data-title">ROSE-Nav Data</h2>
-      <p><!-- dataset:start -->The current release covers 5 policies on 60 queries across 2 simulated homes. Of 1,351 scored trials, 1,330 share a query and seed across all 5 policies. Compare the results or replay the same instruction with different policies.<!-- dataset:end --></p>
+      <p><!-- dataset:start -->The current release covers 5 policies on 60 queries across 2 simulated homes. All 1,500 scored trials have matching queries and seeds across all 5 policies. Compare the results or replay the same instruction with different policies.<!-- dataset:end --></p>
       <p class="data-links">
         <a class="result-link" href="./rose-nav-data/">Explore the dataset</a>
         <a class="result-link" href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question&amp;mode=near#all">Combined, HB1 and HB2 tables</a>
