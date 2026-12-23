@@ -83,7 +83,7 @@
         <h2 id="results-title">Results by home</h2>
         <a href="assets/ROSE-Nav.pdf?v=interim-1#page=7" class="result-link">Table 1 in the paper <span aria-hidden="true">↗</span></a>
       </div>
-      <p>Table 1 covers 60 queries in two Unity homes, with 10 queries per task in each home. Select a ROSE-Nav score below to compare five policies across 1,075 matched trials.</p>
+      <p>Table 1 covers 60 queries in two Unity homes, with 10 queries per task in each home. Q1 reports Accuracy (Acc.). Q2 and Q3 report Success Rate (SR). Select a ROSE-Nav score below to compare five policies across 1,075 matched trials.</p>
       <div class="tasks" aria-label="ROSE-Nav results by task">
         <a id="select-q1" href="#q1" class="task" aria-controls="q1">
           <span class="task-label"><span class="q">Q1</span> Counting accuracy</span>
@@ -106,7 +106,7 @@
             <div class="tablewrap">
               <table aria-label="Counting in Home Building 1">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Exact-count accuracy, percent">Acc.</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Accuracy (Acc.)">Acc. (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Mean absolute error on valid answers, objects">MAE<sub>v</sub></abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Mean response time, seconds">Time</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -127,7 +127,7 @@
             <div class="tablewrap">
               <table aria-label="Counting in Home Building 2">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Exact-count accuracy, percent">Acc.</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Accuracy (Acc.)">Acc. (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Mean absolute error on valid answers, objects">MAE<sub>v</sub></abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Mean response time, seconds">Time</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -154,7 +154,7 @@
             <div class="tablewrap">
               <table aria-label="Object finding in Home Building 1">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Success rate, percent">SR</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Success Rate (SR)">SR (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Success penalized by time, percent">SPT</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Average time for successful trials, seconds">AT</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -175,7 +175,7 @@
             <div class="tablewrap">
               <table aria-label="Object finding in Home Building 2">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Success rate, percent">SR</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Success Rate (SR)">SR (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Success penalized by time, percent">SPT</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Average time for successful trials, seconds">AT</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -202,7 +202,7 @@
             <div class="tablewrap">
               <table aria-label="Instruction following in Home Building 1">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Success rate, percent">SR</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Success Rate (SR)">SR (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Success penalized by time, percent">SPT</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Average time for successful trials, seconds">AT</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -223,7 +223,7 @@
             <div class="tablewrap">
               <table aria-label="Instruction following in Home Building 2">
                 <thead><tr><th scope="col">Policy</th>
-                  <th scope="col"><abbr title="Success rate, percent">SR</abbr> <span>↑</span></th>
+                  <th scope="col"><abbr title="Success Rate (SR)">SR (%)</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Success penalized by time, percent">SPT</abbr> <span>↑</span></th>
                   <th scope="col"><abbr title="Average time for successful trials, seconds">AT</abbr> <span>↓</span></th>
                   <th scope="col"><abbr title="Final object footprint coverage, percent">OFC</abbr> <span>↑</span></th>
@@ -247,7 +247,7 @@
         <summary>How to read the metrics</summary>
         <dl class="panel-guide">
           <div><dt>Counting</dt><dd>Accuracy (Acc.) requires an exact count. MAE<sub>v</sub> measures mean absolute error among valid answers. Mean response time includes the full timeout for missing or invalid answers.</dd></div>
-          <div><dt>Navigation</dt><dd>SR measures the share of successful trials within 600 s. Q2 scores the submitted object position. Q3 requires completing both stages in order. Both tasks use a 2 m tolerance. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
+          <div><dt>Navigation</dt><dd>Success Rate (SR) measures the share of trials completed successfully within 600 s. Q2 scores the submitted object position. Q3 requires completing both stages in order. Both tasks use a 2 m tolerance. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
           <div><dt>Object footprint coverage (OFC)</dt><dd>OFC measures how much of the target’s outline the route gave the robot a chance to see. A sample must be 0.5–3 m away, within 60° of its outward normal and unobstructed along a ray from the 0.85 m camera to the object’s center height. This geometric test cannot confirm detection in an image.</dd></div>
           <div><dt>Area under the coverage curve (AUC)</dt><dd>AUC averages cumulative coverage over time, rewarding earlier views. The window is 420 s for Q1 and Q2 exploration and 600 s for both Q3 steps. For interchangeable targets, both metrics use the instance with the highest AUC for each goal.</dd></div>
         </dl>
