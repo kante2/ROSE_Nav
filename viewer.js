@@ -1,4 +1,4 @@
-const viewer = document.querySelector('dialog');
+const viewer = document.getElementById('image-title').closest('dialog');
 const image = viewer.querySelector('img');
 document.querySelectorAll('.zoom').forEach(link => {
   link.addEventListener('click', event => {
@@ -10,9 +10,26 @@ document.querySelectorAll('.zoom').forEach(link => {
     viewer.showModal();
   });
 });
-viewer.querySelector('button').addEventListener('click', () => viewer.close());
-viewer.addEventListener('click', event => {
-  if (event.target === viewer) viewer.close();
+const illustration = document.getElementById('video-illustration');
+document.querySelectorAll('.video-poster').forEach(button => {
+  button.addEventListener('click', () => {
+    const task = document.querySelector('.video-tasks input:checked').value;
+    const card = button.closest('article');
+    const platform = card.querySelector('h3 span').textContent;
+    illustration.classList.toggle('video-real', card.classList.contains('video-real'));
+    document.getElementById('illustration-title').textContent =
+      task.toUpperCase() + ' · ' + platform + ' · Illustration';
+    illustration.querySelector('.caption').textContent =
+      document.querySelector('[data-query="' + task + '"]').textContent;
+    illustration.showModal();
+  });
+});
+
+[viewer, illustration].forEach(dialog => {
+  dialog.querySelector('button').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
 });
 
 // Keep all three comparisons readable without JavaScript and in print.

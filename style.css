@@ -255,3 +255,110 @@ tbody strong { font-weight: 750; }
 @media (max-width: 600px) {
   nav .study-nav { display: none; }
 }
+
+/* Experiment videos */
+.video-heading, .video-pair h3, .video-query {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.video-heading { flex-wrap: wrap; gap: 1.15rem 2rem; }
+.video-heading h2 { margin: 0; line-height: 1.05; }
+.video-tasks { display: flex; align-self: end; border-bottom: 1px solid var(--line); }
+.video-tasks label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .85rem 1.1rem;
+  color: #484953;
+  font-size: .97rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.video-tasks input { position: absolute; inset: 0; margin: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.video-tasks b { color: var(--rose); font-size: .85rem; }
+.video-tasks label:hover { background: #f4edef; }
+.video-tasks label:has(:checked) {
+  background: #f7ebef;
+  color: var(--rose);
+  font-weight: 600;
+  box-shadow: inset 0 -3px var(--rose);
+}
+.video-tasks label:has(:focus-visible) { outline: 2px solid var(--rose); outline-offset: 2px; }
+.video-query { justify-content: start; align-items: baseline; margin: clamp(1.6rem, 3vw, 2.5rem) 0 1.55rem; }
+.video-query span { font-size: .8rem; font-weight: 700; letter-spacing: .07em; color: var(--rose); text-transform: uppercase; white-space: nowrap; }
+.video-query q { font: normal clamp(1.35rem, 2vw, 1.85rem)/1.28 Georgia, serif; letter-spacing: -.016em; }
+.video-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.3rem, 2.1vw, 2.1rem); }
+.video-pair h3 { font-size: 1.15rem; font-weight: 600; letter-spacing: -.018em; margin: 0 0 .7rem; }
+.video-pair h3 span { font-size: .9rem; font-weight: 500; color: #5a5c65; letter-spacing: normal; }
+
+/* Each row of the illustration sheet is a task. Unity is left, Go2 is right. */
+#videos:has([value="q2"]:checked) { --poster-row: 50%; }
+#videos:has([value="q3"]:checked) { --poster-row: 100%; }
+#videos:has([value="q1"]:checked) q:not([data-query="q1"]),
+#videos:has([value="q2"]:checked) q:not([data-query="q2"]),
+#videos:has([value="q3"]:checked) q:not([data-query="q3"]) { display: none; }
+.video-real { --poster-column: 100%; }
+.video-poster, .illustration-frame {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 10px;
+  padding: 0;
+  background: #151b21;
+  color: white;
+  text-align: left;
+}
+.video-poster { cursor: zoom-in; }
+.video-art {
+  position: absolute;
+  inset: 0;
+  background: url("assets/experiment-previews.webp") var(--poster-column, 0%) var(--poster-row, 0%) / 200% 300% no-repeat;
+  transform: scale(1.015);
+}
+.video-release {
+  display: grid;
+  position: absolute;
+  inset: auto 0 0;
+  gap: .25rem;
+  padding: 15% 4.5% 4%;
+  font-size: clamp(.9rem, 1.25vw, 1.05rem);
+  line-height: 1.25;
+  background: linear-gradient(transparent, rgba(8, 13, 19, .77) 62%, rgba(8, 13, 19, .95));
+}
+.video-release b { font-size: clamp(1.2rem, 2vw, 1.65rem); letter-spacing: -.02em; }
+.video-poster::after {
+  content: "";
+  position: absolute;
+  right: 4.5%;
+  bottom: 8%;
+  width: 1.15rem;
+  height: 1.15rem;
+  background: linear-gradient(white, white) top left, linear-gradient(white, white) top right,
+              linear-gradient(white, white) bottom left, linear-gradient(white, white) bottom right;
+  background-repeat: no-repeat;
+  background-size: 38% 38%;
+  mask: linear-gradient(white, white) border-box exclude, linear-gradient(white, white) content-box;
+  padding: 2px;
+}
+.video-poster:hover::after { transform: scale(1.15); }
+#videos .caption { margin: .8rem 0 0; }
+#video-illustration { width: min(94vw, 118vh, 1050px); }
+@media (max-width: 1110px) {
+  .video-tasks { width: 100%; }
+  .video-tasks label { flex: auto; }
+}
+@media (max-width: 720px) {
+  .video-pair { grid-template-columns: 1fr; }
+  .video-pair .video-real { grid-row: 1; }
+  .video-tasks { display: grid; grid-template-columns: .8fr 1fr 1.24fr; }
+  .video-tasks label { flex-direction: column; justify-content: start; gap: .2rem; text-align: center; padding: .6rem .12rem .7rem; font-size: .88rem; text-wrap: balance; }
+  .video-query { display: grid; gap: .3rem; margin: 1.3rem 0 1.35rem; }
+  .video-pair h3 { font-size: 1.06rem; margin-bottom: .55rem; }
+  .video-release { padding-top: 17%; }
+}

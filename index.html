@@ -6,7 +6,7 @@
   <title>ROSE-Nav | Room-Aware Object-Centric Semantic Exploration</title>
   <meta name="description" content="ROSE-Nav uses room context and additional views of objects to guide indoor navigation. Read the interim paper, compare five policies in two homes and replay routes.">
   <link rel="canonical" href="https://kante2.github.io/ROSE_Nav/">
-  <link rel="stylesheet" href="style.css?v=sensitivity-1">
+  <link rel="stylesheet" href="style.css?v=videos-1">
 </head>
 <body>
   <header>
@@ -33,6 +33,7 @@
           <a class="paper" href="assets/ROSE-Nav.pdf?v=interim-1"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h8l4 4v12H4zM11 2v5h5M7 11h6M7 14h4"/></svg>Interim paper (PDF)</a>
           <a class="dataset-link" href="./rose-nav-data/"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><ellipse cx="10" cy="5" rx="7" ry="3"/><path d="M3 5v10c0 4 14 4 14 0V5M3 10c0 4 14 4 14 0"/></svg>Explore dataset</a>
           <a class="result-link" href="#results">View results</a>
+          <a class="result-link" href="#videos">Experiment videos</a>
         </div>
       </div>
       <section class="experiment" aria-labelledby="traj">
@@ -279,12 +280,56 @@
         <a class="result-link" href="./rose-nav-data/#replay">Replay trajectories</a>
       </p>
     </section>
+    <section class="block" id="videos" aria-labelledby="videos-title">
+      <div class="video-heading">
+        <h2 id="videos-title">Experiment videos</h2>
+        <div class="video-tasks" role="radiogroup" aria-label="Video task">
+          <label><input type="radio" name="video-task" value="q1" checked><b>Q1</b> Counting</label>
+          <label><input type="radio" name="video-task" value="q2"><b>Q2</b> Object finding</label>
+          <label><input type="radio" name="video-task" value="q3"><b>Q3</b> Instruction following</label>
+        </div>
+      </div>
+      <div class="video-query" aria-live="polite" aria-atomic="true">
+        <span>Example query</span>
+        <q data-query="q1">How many red pillows are on the sofa?</q>
+        <q data-query="q2">Find the clock on the TV cabinet.</q>
+        <q data-query="q3">First go to the coffee table in the living room, then go to a bed in either bedroom.</q>
+      </div>
+      <div class="video-pair">
+        <article>
+          <h3>Simulation <span>Unity</span></h3>
+          <button type="button" class="video-poster" aria-haspopup="dialog" aria-label="Enlarge the Unity illustration" aria-describedby="sim-release">
+            <span class="video-art" aria-hidden="true"></span>
+            <span class="video-release" id="sim-release">
+              <b>Coming Soon</b>
+              <span>Expected by <time datetime="2027-01-05">January 5, 2027</time></span>
+            </span>
+          </button>
+        </article>
+        <article class="video-real">
+          <h3>Real world <span>Unitree Go2</span></h3>
+          <button type="button" class="video-poster" aria-haspopup="dialog" aria-label="Enlarge the Go2 illustration" aria-describedby="real-release">
+            <span class="video-art" aria-hidden="true"></span>
+            <span class="video-release" id="real-release">
+              <b>Coming Soon</b>
+              <span>Expected by <time datetime="2027-01-31">January 31, 2027</time></span>
+            </span>
+          </button>
+        </article>
+      </div>
+      <p class="caption">These illustrations depict example tasks. Select either image to enlarge it.</p>
+      <dialog id="video-illustration" aria-labelledby="illustration-title">
+        <div class="bar"><strong id="illustration-title"></strong><button type="button" autofocus>Close</button></div>
+        <div class="illustration-frame"><span class="video-art" aria-hidden="true"></span></div>
+        <p class="caption"></p>
+      </dialog>
+    </section>
   </main>
   <footer><strong>ROSE-Nav</strong><span>Inha University</span><a href="#top">Back to top</a></footer>
   <dialog aria-labelledby="image-title">
     <div class="bar"><strong id="image-title"></strong><button autofocus type="button">Close</button></div>
     <img alt="">
   </dialog>
-  <script src="viewer.js?v=interim-1"></script>
+  <script src="viewer.js?v=videos-1"></script>
 </body>
 </html>
