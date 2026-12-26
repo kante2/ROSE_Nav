@@ -257,12 +257,12 @@
         <summary>Which trials and policies are included?</summary>
         <p>Section 5.2 of the interim paper describes five seeds per query, or 1,500 trials. Table 1 matches the <a href="https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f">public release</a> with 1,075 matched trials. That release uses seeds 0–4 for the original queries and seeds 3 and 4 for the added queries, which were selected in ROSE-Nav pilot runs.</p>
         <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">five-seed results</a> use the same success criteria and height-aware coverage.</p>
-        <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav R2.</p>
+        <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav.</p>
       </details>
     </section>
     <section class="block intro" id="sensitivity" aria-labelledby="sensitivity-title">
       <h2 id="sensitivity-title">Parameter sensitivity</h2>
-      <p>We varied object weight, room weight, viewing history angle and grid resolution one at a time in ROSE-Nav R2. This separate study covers 12 queries, two seeds and ten settings across both homes. The object weights are λ = 3, 5, 7 and 10. Each setting has eight trials per task, so one result changes a task score by 12.5 percentage points.</p>
+      <p>We varied object weight, room weight, viewing history angle and grid resolution one at a time in ROSE-Nav. This separate study covers 12 queries, two seeds and ten settings across both homes. The object weights are λ = 3, 5, 7 and 10. Each setting has eight trials per task, so one result changes a task score by 12.5 percentage points.</p>
       <p class="data-links">
         <a class="result-link" href="./rose-nav-data/sensitivity.html">Compare the 240 trials</a>
         <a class="result-link" href="./rose-nav-data/sensitivity.html?factor=grid">Grid resolution</a>
@@ -277,6 +277,7 @@
         <a class="result-link" href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">Combined, HB1 and HB2 tables</a>
         <a class="result-link" href="./rose-nav-data/evaluation.html?weight=question#hb1">Full results</a>
         <a class="result-link" href="./rose-nav-data/#data">Download CSV files</a>
+        <a class="result-link" href="./rose-nav-data/?stat=coverage#coverage-guide">How OFC and AUC work</a>
         <a class="result-link" href="./rose-nav-data/#replay">Replay trajectories</a>
       </p>
     </section>
