@@ -1,21 +1,23 @@
 # ROSE-Nav
 
-[Project website](https://kante2.github.io/ROSE_Nav/) · [Interim paper (PDF)](https://kante2.github.io/ROSE_Nav/assets/ROSE-Nav.pdf?v=interim-1) · [Explore ROSE-Nav Data](https://kante2.github.io/ROSE_Nav/rose-nav-data/) · [Dataset files](https://github.com/kante2/rose-nav-data)
+[Project website](https://kante2.github.io/ROSE_Nav/) · [Paper (PDF)](https://kante2.github.io/ROSE_Nav/assets/ROSE-Nav.pdf?v=20261224-eq24) · [Explore ROSE-Nav Data](https://kante2.github.io/ROSE_Nav/rose-nav-data/) · [Dataset files](https://github.com/kante2/rose-nav-data)
 
 A robot asked to find the bedside table closest to a window needs to see both objects and establish their spatial relationship. A viewpoint that reveals a large unexplored area can still leave one of them occluded.
 
 ROSE-Nav combines exploration of unknown space with additional views of objects mentioned in the instruction. A room–viewpoint–object scene graph stores visual evidence, and each object’s observation history identifies sides that warrant another look. The planner uses room relevance to weight visible frontiers and object footprints, samples complementary viewpoints, and orders them into a route.
 
-## Interim results
+## Results
 
-[Table 1](https://kante2.github.io/ROSE_Nav/#results) compares SysNav, Frontier, + Room, + Object and ROSE-Nav in two Unity homes. Each home has 10 queries per task. The table below gives ROSE-Nav’s mean and sample standard deviation across queries.
+[Table 1](https://kante2.github.io/ROSE_Nav/#results) compares SysNav, Frontier, + Room, + Object and ROSE-Nav in two Unity homes. Each policy ran the same 60 queries with five seeds per query, for 1,500 trials in total. The table gives ROSE-Nav’s mean and sample standard deviation across the ten queries for each task and home, after averaging over seeds.
 
 | Home | Q1 · Counting accuracy | Q2 · Object-finding success | Q3 · Instruction-following success |
 | --- | ---: | ---: | ---: |
-| Home Building 1 | 90.8 ± 21.7% | 89.0 ± 19.1% | 78.0 ± 28.6% |
-| Home Building 2 | 96.0 ± 8.4% | 82.0 ± 33.3% | 92.0 ± 14.0% |
+| Home Building 1 | 88.0 ± 25.3% | 86.0 ± 16.5% | 80.0 ± 24.9% |
+| Home Building 2 | 96.0 ± 8.4% | 82.0 ± 27.4% | 92.0 ± 14.0% |
 
-Section 5.2 describes five seeds per query (1,500 trials). The reported Table 1 values match the [public data at revision 26e1f4c](https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f) with 1,075 matched trials. The original queries used seeds 0–4 and the added queries used seeds 3 and 4. Use question weighting, Near success and height-aware coverage to reproduce the table.
+ROSE-Nav scored higher than SysNav in five of six task–home comparisons. All six paired 95% bootstrap confidence intervals for the differences included zero ([Table 3](https://kante2.github.io/ROSE_Nav/assets/ROSE-Nav.pdf?v=20261224-eq24#page=9)).
+
+To reproduce [Table 1](https://kante2.github.io/ROSE_Nav/assets/ROSE-Nav.pdf?v=20261224-eq24#page=7), use the [data for this paper](https://github.com/kante2/rose-nav-data/tree/c6139b6522c9d63a3227b1589c5bff5b9e23546e) with equal query weights, Near success and height-aware coverage. Appendix B describes the pilot screening and query selection.
 
 ## Parameter sensitivity
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ROSE-Nav | Room-Aware Object-Centric Semantic Exploration</title>
-  <meta name="description" content="ROSE-Nav uses room context and additional views of objects to guide indoor navigation. Read the interim paper, compare five policies in two homes and replay routes.">
+  <meta name="description" content="ROSE-Nav uses room context and additional views of objects to guide indoor navigation. Read the paper, compare five policies across 1,500 trials in two simulated homes and replay routes.">
   <link rel="canonical" href="https://kante2.github.io/ROSE_Nav/">
   <link rel="icon" type="image/svg+xml" href="./rose-nav-data/logo.svg?v=3">
   <link rel="stylesheet" href="style.css?v=rose-1">
@@ -31,7 +31,7 @@
         <p class="aff"><span><sup>1</sup> Department of Smart Mobility Engineering</span> <span><sup>2</sup> Department of Electrical and Electronic Engineering</span></p>
         <p class="aff">Inha University, Republic of Korea</p>
         <div class="project-links">
-          <a class="paper" href="assets/ROSE-Nav.pdf?v=interim-1"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h8l4 4v12H4zM11 2v5h5M7 11h6M7 14h4"/></svg>Interim paper (PDF)</a>
+          <a class="paper" href="assets/ROSE-Nav.pdf?v=20261224-eq24"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2h8l4 4v12H4zM11 2v5h5M7 11h6M7 14h4"/></svg>Paper (PDF)</a>
           <a class="dataset-link" href="./rose-nav-data/"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><ellipse cx="10" cy="5" rx="7" ry="3"/><path d="M3 5v10c0 4 14 4 14 0V5M3 10c0 4 14 4 14 0"/></svg>Explore dataset</a>
           <a class="result-link" href="#results">View results</a>
           <a class="result-link" href="#videos">Experiment videos</a>
@@ -52,8 +52,8 @@
     </section>
     <section class="block intro" id="abstract">
       <h2>Abstract</h2>
-      <p>To find the bedside table closest to a window, a robot must locate both objects and establish their spatial relationship. A new view of the hallway may reveal a large area of the home while leaving the window hidden. The robot must decide when to explore new space and when to revisit a familiar object from a different angle.</p>
-      <p>ROSE-Nav links rooms, viewpoints and objects in a scene graph. It combines room relevance with a history of viewing directions to find viewpoints that reveal more of a target or a reference object. It plans a route that balances these views with exploration of unknown space. We compare five exploration policies in two simulated homes on counting, object finding and instruction following.</p>
+      <p>To find the bedside table closest to a window, a robot needs a view that shows how the two objects relate. ROSE-Nav links rooms, viewpoints and objects in a scene graph. It uses room context and the directions from which it has seen each object to decide when to explore new space and when to look again from another angle.</p>
+      <p>Across two simulated homes, ROSE-Nav achieved 92% counting accuracy, 84% success in object finding and 86% success in two-step instruction following. Its mean score exceeded SysNav’s in five of six comparisons. All six paired 95% confidence intervals for the differences included zero.</p>
     </section>
     <section class="block" id="method">
       <h2>Method</h2>
@@ -66,38 +66,38 @@
       <h3>Which side of the object needs another look?</h3>
       <p>The robot remembers where it stood when it detected the sofa. It uses those positions to estimate which sides it has seen. A target is a point to inspect on the sofa’s footprint. A candidate is a place the robot could stand to inspect it.</p>
       <figure class="viewpoint-figure">
-        <a class="figure zoom" href="assets/figure-2.png?v=interim-1" data-title="Figure 2 · Choosing an object viewpoint"><img loading="lazy" src="assets/figure-2.png?v=interim-1" width="2690" height="822" alt="Four panels show how an earlier view filters sofa edges, how new robot positions are proposed and adjusted, and which samples face the robot."></a>
+        <a class="figure zoom" href="assets/figure-2.png?v=20261224" data-title="Figure 2 · Choosing an object viewpoint"><img loading="lazy" src="assets/figure-2.png?v=20261224" width="2690" height="822" alt="Four panels show how an earlier view filters sofa edges, how new robot positions are proposed and adjusted, and which samples face the robot."></a>
         <figcaption class="caption"><strong>Figure 2.</strong> Gray points mark a previously observed side. Orange points are eligible for another look. Purple points meet the visibility tests from the selected position.</figcaption>
       </figure>
       <dl class="panel-guide">
       <div><dt><span>(a)</span> Which sides still need a look?</dt><dd>Each edge has an outward normal. If the normal is within 45° of a previous detection direction from the object toward the robot, the planner treats the edge as previously viewed. The remaining edges are eligible for another look.</dd></div>
-      <div><dt><span>(b)</span> Where could the robot stand?</dt><dd>Along each remaining edge, the planner places seeds every 0.8 m. From each seed it steps 1.5 m straight outward to propose a robot position. The more closely spaced dots along the edge (about 0.3 m apart) are the targets the robot could inspect.</dd></div>
-      <div><dt><span>(c)</span> Can the robot get there?</dt><dd>If a proposed position falls on a blocked cell, the planner tries the nearest traversable cell in a 5 × 5 neighborhood. It discards proposals with no suitable cell, removes duplicates, and checks reachability with A*.</dd></div>
+      <div><dt><span>(b)</span> Where could the robot stand?</dt><dd>Along each remaining edge, the planner places seeds every 0.4 m. From each seed it steps 1.5 m straight outward to propose a robot position. The more closely spaced dots along the edge (about 0.3 m apart) are the targets the robot could inspect.</dd></div>
+      <div><dt><span>(c)</span> Can the robot get there?</dt><dd>If a proposed position falls on a blocked cell, the planner tries the nearest traversable cell in a 5 × 5 neighborhood. It discards proposals with no suitable cell, removes duplicates, filters positions using the robot’s visit history and checks reachability with A*.</dd></div>
       <div><dt><span>(d)</span> What could it see from there?</dt><dd>From the adjusted position, an edge sample counts if it is 0.5–3 m away, the map shows a clear line of sight, and the line from the sample to the robot is within 60° of the edge’s outward direction. The planner combines these visible samples with visible frontiers when scoring the position.</dd></div>
       </dl>
       <h3>How room context changes the route</h3>
       <p>A robot in a hallway may see into a bedroom. ROSE-Nav weights each visible target by the room it belongs to. The robot estimates room types from panoramic views. It combines these estimates with typical locations of the target and any reference objects it has found in the room. With α<sub>room</sub> = 0.7, each room keeps a weight between 0.3 and 1.</p>
       <p>A frontier is a boundary between known free space and unexplored space. With an object weight of λ = 5, a frontier point contributes 1, a target sample contributes 5 and a reference-only sample contributes 2.5 before room weighting. This score depends on how densely the map and object outlines are sampled.</p>
-      <p>The planner favors nearby viewpoints that add coverage. It samples four sets of viewpoints, orders each with a traveling salesperson solver using A* path lengths, and takes the shortest valid route. New observations trigger replanning.</p>
+      <p>The planner considers these object viewpoints alongside frontier anchors and randomly sampled positions. It favors nearby viewpoints that add coverage. It samples four sets of viewpoints, orders each with a traveling salesperson solver using A* path lengths, and takes the shortest valid route. New observations trigger replanning.</p>
     </section>
     <section class="block" id="results" aria-labelledby="results-title">
       <div class="section-title">
         <h2 id="results-title">Results by home</h2>
-        <a href="assets/ROSE-Nav.pdf?v=interim-1#page=7" class="result-link">Table 1 in the paper <span aria-hidden="true">↗</span></a>
+        <a href="assets/ROSE-Nav.pdf?v=20261224-eq24#page=7" class="result-link">Table 1 in the paper <span aria-hidden="true">↗</span></a>
       </div>
-      <p>Table 1 covers 60 queries in two Unity homes, with 10 queries per task in each home. Q1 reports Accuracy (Acc.). Q2 and Q3 report Success Rate (SR). Select a ROSE-Nav score below to compare five policies across 1,075 matched trials.</p>
+      <p>Each of the five policies ran the same 60 queries with five seeds per query, for 1,500 trials in all. Select a task to compare the policies in each home. Q1 measures counting accuracy. Q2 and Q3 measure success rate.</p>
       <div class="tasks" aria-label="ROSE-Nav results by task">
         <a id="select-q1" href="#q1" class="task" aria-controls="q1">
           <span class="task-label"><span class="q">Q1</span> Counting accuracy</span>
-          <span class="rates"><span><small>HB1</small>90.8<em>%</em></span><span><small>HB2</small>96.0<em>%</em></span></span>
+          <span class="rates"><span><small>HB1</small>88.0<em>%</em></span><span><small>HB2</small>96.0<em>%</em></span></span>
         </a>
         <a id="select-q2" href="#q2" class="task" aria-controls="q2">
           <span class="task-label"><span class="q">Q2</span> Object-finding success</span>
-          <span class="rates"><span><small>HB1</small>89.0<em>%</em></span><span><small>HB2</small>82.0<em>%</em></span></span>
+          <span class="rates"><span><small>HB1</small>86.0<em>%</em></span><span><small>HB2</small>82.0<em>%</em></span></span>
         </a>
         <a id="select-q3" href="#q3" class="task" aria-controls="q3">
           <span class="task-label"><span class="q">Q3</span> Instruction-following success</span>
-          <span class="rates"><span><small>HB1</small>78.0<em>%</em></span><span><small>HB2</small>92.0<em>%</em></span></span>
+          <span class="rates"><span><small>HB1</small>80.0<em>%</em></span><span><small>HB2</small>92.0<em>%</em></span></span>
         </a>
       </div>
       <section class="comparison" id="q1" aria-labelledby="select-q1">
@@ -115,11 +115,11 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td>73.3<span class="sd"> ±31.9</span></td><td>0.35</td><td>339.2</td><td>24.42</td><td>7.94</td></tr>
-                  <tr><th scope="row">Frontier</th><td>87.0<span class="sd"> ±23.1</span></td><td>0.15</td><td>306.4</td><td>40.16</td><td>19.21</td></tr>
-                  <tr><th scope="row">+ Room</th><td><strong>92.2</strong><span class="sd"> ±13.0</span></td><td><strong>0.10</strong></td><td>332.1</td><td>42.94</td><td>22.59</td></tr>
-                  <tr><th scope="row">+ Object</th><td>86.7<span class="sd"> ±22.4</span></td><td>0.25</td><td>291.9</td><td>33.73</td><td>18.20</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td>90.8<span class="sd"> ±21.7</span></td><td>0.16</td><td><strong>291.7</strong></td><td><strong>52.83</strong></td><td><strong>35.91</strong></td></tr>
+                  <tr><th scope="row">SysNav</th><td>76.0<span class="sd"> ±29.5</span></td><td>0.30</td><td>313.1</td><td>29.98</td><td>13.93</td></tr>
+                  <tr><th scope="row">Frontier</th><td>84.0<span class="sd"> ±22.7</span></td><td>0.18</td><td>315.1</td><td>37.86</td><td>18.13</td></tr>
+                  <tr><th scope="row">+ Room</th><td>86.0<span class="sd"> ±19.0</span></td><td><strong>0.16</strong></td><td>335.0</td><td>43.47</td><td>20.58</td></tr>
+                  <tr><th scope="row">+ Object</th><td>86.0<span class="sd"> ±21.2</span></td><td>0.24</td><td>304.3</td><td>37.77</td><td>20.75</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td><strong>88.0</strong><span class="sd"> ±25.3</span></td><td>0.22</td><td><strong>304.2</strong></td><td><strong>47.99</strong></td><td><strong>31.52</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -136,17 +136,17 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td>91.0<span class="sd"> ±19.1</span></td><td>0.13</td><td>253.4</td><td><strong>45.65</strong></td><td>33.17</td></tr>
-                  <tr><th scope="row">Frontier</th><td>83.5<span class="sd"> ±24.7</span></td><td>0.18</td><td>255.7</td><td>43.56</td><td><strong>34.13</strong></td></tr>
-                  <tr><th scope="row">+ Room</th><td>94.0<span class="sd"> ±19.0</span></td><td>0.12</td><td>271.9</td><td>43.04</td><td>31.13</td></tr>
-                  <tr><th scope="row">+ Object</th><td>94.0<span class="sd"> ±9.7</span></td><td>0.12</td><td>251.5</td><td>42.73</td><td>30.43</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td><strong>96.0</strong><span class="sd"> ±8.4</span></td><td><strong>0.04</strong></td><td><strong>246.7</strong></td><td>41.98</td><td>28.36</td></tr>
+                  <tr><th scope="row">SysNav</th><td>92.0<span class="sd"> ±16.9</span></td><td>0.12</td><td>246.0</td><td><strong>46.91</strong></td><td>34.03</td></tr>
+                  <tr><th scope="row">Frontier</th><td>84.0<span class="sd"> ±24.6</span></td><td>0.18</td><td>260.9</td><td>44.68</td><td><strong>34.62</strong></td></tr>
+                  <tr><th scope="row">+ Room</th><td>94.0<span class="sd"> ±19.0</span></td><td>0.12</td><td>243.5</td><td>42.18</td><td>30.04</td></tr>
+                  <tr><th scope="row">+ Object</th><td>94.0<span class="sd"> ±9.7</span></td><td>0.12</td><td>244.8</td><td>41.29</td><td>29.93</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td><strong>96.0</strong><span class="sd"> ±8.4</span></td><td><strong>0.04</strong></td><td><strong>234.6</strong></td><td>42.76</td><td>30.48</td></tr>
                 </tbody>
               </table>
             </div>
           </section>
         </div>
-        <p class="finding">ROSE-Nav had the shortest mean response time in both homes. Room weighting alone gave the highest accuracy in HB1 (92.2%). ROSE-Nav led in HB2 (96.0%).</p>
+        <p class="finding">ROSE-Nav had the highest counting accuracy in both homes, with 44 of 50 correct counts in HB1 and 48 of 50 in HB2. It also had the shortest mean response time in each home.</p>
       </section>
       <section class="comparison" id="q2" aria-labelledby="select-q2">
         <h3>Q2 · Object finding</h3>
@@ -163,11 +163,11 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td><strong>89.0</strong><span class="sd"> ±19.1</span></td><td>41.5</td><td>320.3</td><td>28.59</td><td>15.28</td></tr>
-                  <tr><th scope="row">Frontier</th><td>87.0<span class="sd"> ±23.1</span></td><td>41.6</td><td>313.0</td><td>30.96</td><td>18.39</td></tr>
-                  <tr><th scope="row">+ Room</th><td>76.0<span class="sd"> ±34.7</span></td><td>44.4</td><td><strong>249.2</strong></td><td>33.68</td><td>17.93</td></tr>
-                  <tr><th scope="row">+ Object</th><td>80.0<span class="sd"> ±34.0</span></td><td>41.5</td><td>288.6</td><td><strong>34.55</strong></td><td>17.15</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td><strong>89.0</strong><span class="sd"> ±19.1</span></td><td><strong>47.7</strong></td><td>278.5</td><td>34.06</td><td><strong>19.03</strong></td></tr>
+                  <tr><th scope="row">SysNav</th><td><strong>92.0</strong><span class="sd"> ±10.3</span></td><td>43.5</td><td>316.5</td><td>31.84</td><td>17.91</td></tr>
+                  <tr><th scope="row">Frontier</th><td>88.0<span class="sd"> ±21.5</span></td><td>40.6</td><td>323.4</td><td>30.11</td><td>16.93</td></tr>
+                  <tr><th scope="row">+ Room</th><td>76.0<span class="sd"> ±26.3</span></td><td>42.1</td><td>267.9</td><td>29.32</td><td>16.37</td></tr>
+                  <tr><th scope="row">+ Object</th><td>78.0<span class="sd"> ±33.3</span></td><td>41.5</td><td>280.8</td><td>32.16</td><td>17.76</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td>86.0<span class="sd"> ±16.5</span></td><td><strong>50.0</strong></td><td><strong>251.1</strong></td><td><strong>32.34</strong></td><td><strong>18.05</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -184,17 +184,17 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td>67.0<span class="sd"> ±34.7</span></td><td>37.6</td><td>263.5</td><td>34.14</td><td>25.34</td></tr>
-                  <tr><th scope="row">Frontier</th><td>76.0<span class="sd"> ±26.3</span></td><td>40.5</td><td>280.3</td><td>32.87</td><td>25.31</td></tr>
-                  <tr><th scope="row">+ Room</th><td>74.0<span class="sd"> ±34.1</span></td><td><strong>42.2</strong></td><td><strong>257.7</strong></td><td>33.52</td><td>25.64</td></tr>
-                  <tr><th scope="row">+ Object</th><td>80.0<span class="sd"> ±28.3</span></td><td>42.0</td><td>284.9</td><td>36.78</td><td>26.82</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td><strong>82.0</strong><span class="sd"> ±33.3</span></td><td>40.8</td><td>301.4</td><td><strong>38.60</strong></td><td><strong>30.17</strong></td></tr>
+                  <tr><th scope="row">SysNav</th><td>66.0<span class="sd"> ±35.3</span></td><td>38.9</td><td><strong>246.2</strong></td><td>32.93</td><td>24.96</td></tr>
+                  <tr><th scope="row">Frontier</th><td>72.0<span class="sd"> ±23.5</span></td><td>38.5</td><td>279.0</td><td>33.65</td><td>25.77</td></tr>
+                  <tr><th scope="row">+ Room</th><td>76.0<span class="sd"> ±29.5</span></td><td>40.7</td><td>278.4</td><td>36.42</td><td>27.68</td></tr>
+                  <tr><th scope="row">+ Object</th><td>78.0<span class="sd"> ±27.4</span></td><td><strong>41.7</strong></td><td>279.2</td><td>34.98</td><td>25.29</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td><strong>82.0</strong><span class="sd"> ±27.4</span></td><td>38.6</td><td>317.4</td><td><strong>39.07</strong></td><td><strong>30.36</strong></td></tr>
                 </tbody>
               </table>
             </div>
           </section>
         </div>
-        <p class="finding">ROSE-Nav and SysNav tied at 89.0% in HB1. In HB2, ROSE-Nav reached 82.0% and SysNav reached 67.0%, a difference of 15 percentage points.</p>
+        <p class="finding">In HB1, SysNav reached the target more often than ROSE-Nav (92% vs. 86%). In HB2, ROSE-Nav reached it more often (82% vs. 66%).</p>
       </section>
       <section class="comparison" id="q3" aria-labelledby="select-q3">
         <h3>Q3 · Instruction following</h3>
@@ -211,11 +211,11 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td><strong>80.0</strong><span class="sd"> ±24.5</span></td><td>50.2</td><td>223.4</td><td>54.70</td><td>38.78</td></tr>
-                  <tr><th scope="row">Frontier</th><td>67.0<span class="sd"> ±31.6</span></td><td>40.7</td><td>235.2</td><td>50.20</td><td>33.19</td></tr>
-                  <tr><th scope="row">+ Room</th><td>77.0<span class="sd"> ±24.5</span></td><td>50.1</td><td>209.8</td><td><strong>55.73</strong></td><td>38.87</td></tr>
-                  <tr><th scope="row">+ Object</th><td>57.0<span class="sd"> ±38.0</span></td><td>33.4</td><td>248.9</td><td>46.78</td><td>28.64</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td>78.0<span class="sd"> ±28.6</span></td><td><strong>57.5</strong></td><td><strong>157.8</strong></td><td>53.94</td><td><strong>41.18</strong></td></tr>
+                  <tr><th scope="row">SysNav</th><td>76.0<span class="sd"> ±18.4</span></td><td>45.7</td><td>239.0</td><td>53.23</td><td>37.73</td></tr>
+                  <tr><th scope="row">Frontier</th><td>70.0<span class="sd"> ±28.7</span></td><td>42.3</td><td>237.3</td><td>50.84</td><td>33.30</td></tr>
+                  <tr><th scope="row">+ Room</th><td><strong>82.0</strong><span class="sd"> ±17.5</span></td><td>52.2</td><td>217.8</td><td><strong>57.35</strong></td><td>39.61</td></tr>
+                  <tr><th scope="row">+ Object</th><td>66.0<span class="sd"> ±32.7</span></td><td>38.7</td><td>248.1</td><td>48.68</td><td>29.69</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td>80.0<span class="sd"> ±24.9</span></td><td><strong>57.2</strong></td><td><strong>171.2</strong></td><td>54.72</td><td><strong>41.27</strong></td></tr>
                 </tbody>
               </table>
             </div>
@@ -232,40 +232,41 @@
                   <th scope="col"><abbr title="Time-averaged object footprint coverage, percent">AUC</abbr> <span>↑</span></th>
                 </tr></thead>
                 <tbody>
-                  <tr><th scope="row">SysNav</th><td>84.0<span class="sd"> ±28.0</span></td><td>63.1</td><td>149.4</td><td><strong>47.71</strong></td><td>42.52</td></tr>
-                  <tr><th scope="row">Frontier</th><td>88.0<span class="sd"> ±21.5</span></td><td>70.3</td><td>121.0</td><td>47.31</td><td>42.61</td></tr>
-                  <tr><th scope="row">+ Room</th><td>88.0<span class="sd"> ±25.3</span></td><td>69.8</td><td>124.3</td><td>45.70</td><td>41.87</td></tr>
-                  <tr><th scope="row">+ Object</th><td>88.0<span class="sd"> ±19.3</span></td><td>71.6</td><td><strong>111.5</strong></td><td>46.19</td><td>42.08</td></tr>
-                  <tr><th scope="row">ROSE-Nav</th><td><strong>92.0</strong><span class="sd"> ±14.0</span></td><td><strong>74.8</strong></td><td>111.9</td><td>46.59</td><td><strong>42.80</strong></td></tr>
+                  <tr><th scope="row">SysNav</th><td>84.0<span class="sd"> ±28.0</span></td><td>64.4</td><td>140.3</td><td><strong>48.38</strong></td><td><strong>43.52</strong></td></tr>
+                  <tr><th scope="row">Frontier</th><td>88.0<span class="sd"> ±21.5</span></td><td>70.0</td><td>122.4</td><td>47.37</td><td>42.73</td></tr>
+                  <tr><th scope="row">+ Room</th><td>88.0<span class="sd"> ±25.3</span></td><td>70.0</td><td>122.8</td><td>46.28</td><td>42.45</td></tr>
+                  <tr><th scope="row">+ Object</th><td>86.0<span class="sd"> ±19.0</span></td><td>68.4</td><td>123.0</td><td>46.10</td><td>41.72</td></tr>
+                  <tr><th scope="row">ROSE-Nav</th><td><strong>92.0</strong><span class="sd"> ±14.0</span></td><td><strong>73.6</strong></td><td><strong>120.0</strong></td><td>46.88</td><td>42.77</td></tr>
                 </tbody>
               </table>
             </div>
           </section>
         </div>
-        <p class="finding">ROSE-Nav had the highest time-penalized success in both homes. SysNav completed more instructions in HB1 (80.0% vs. 78.0%). ROSE-Nav led in HB2 (92.0%).</p>
+        <p class="finding">ROSE-Nav had the highest time-penalized success score in both homes. For success rate alone, + Room led in HB1 (82%) and ROSE-Nav led in HB2 (92%).</p>
       </section>
-      <p class="caption legend"><strong>Bold</strong> marks the best means within each home, including ties. ± shows the sample standard deviation across queries. Rates and coverage are percentages, times are in seconds and count errors are in objects.</p>
+      <p class="caption legend"><strong>Bold</strong> marks the best means within each home, including ties. The ± values show the sample standard deviation across ten queries after averaging five seeds per query. Rates and coverage are percentages, times are in seconds and count errors are in objects.</p>
       <details class="notes">
         <summary>How to read the metrics</summary>
         <dl class="panel-guide">
-          <div><dt>Counting</dt><dd>Accuracy (Acc.) requires an exact count. MAE<sub>v</sub> measures mean absolute error among valid answers. Mean response time includes the full timeout for missing or invalid answers.</dd></div>
-          <div><dt>Navigation</dt><dd>Success Rate (SR) measures the share of trials completed successfully within 600 s. Q2 scores the submitted object position. Q3 requires completing both stages in order. Both tasks use a 2 m tolerance. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
+          <div><dt>Counting</dt><dd>Accuracy (Acc.) requires an exact count. MAE<sub>v</sub> measures mean absolute error among valid answers. Missing or invalid answers count as errors and contribute 600 s to mean response time.</dd></div>
+          <div><dt>Navigation</dt><dd>Q2 gives the robot 600 s to come within 2 m of the target. In Q3, the robot must reach both goals in order, each within 2 m, in 600 s total. Success rate (SR) is the percentage of successful trials. SPT weights each success by the fraction of time left and gives failures zero. AT averages completion time over successful trials.</dd></div>
           <div><dt>Object footprint coverage (OFC)</dt><dd>OFC measures how much of the target’s outline the route gave the robot a chance to see. A sample must be 0.5–3 m away, within 60° of its outward normal and unobstructed along a ray from the 0.85 m camera to the object’s center height. This geometric test cannot confirm detection in an image.</dd></div>
-          <div><dt>Area under the coverage curve (AUC)</dt><dd>AUC averages cumulative coverage over time, rewarding earlier views. The window is 420 s for Q1 and Q2 exploration and 600 s for both Q3 steps. For interchangeable targets, both metrics use the instance with the highest AUC for each goal.</dd></div>
+          <div><dt>Area under the coverage curve (AUC)</dt><dd>AUC averages cumulative coverage over time, rewarding earlier views. We use 420 s for Q1 and Q2 exploration and 600 s for both Q3 steps combined. If a run ends early, coverage stays fixed for the rest of the window. For interchangeable targets, both metrics use the instance with the highest AUC for each goal.</dd></div>
         </dl>
       </details>
       <details class="notes">
         <summary>Which trials and policies are included?</summary>
-        <p>Section 5.2 of the interim paper describes five seeds per query, or 1,500 trials. Table 1 matches the <a href="https://github.com/kante2/rose-nav-data/tree/26e1f4cc080b1b39ba095c3cc35d3a5e5c17531f">public release</a> with 1,075 matched trials. That release uses seeds 0–4 for the original queries and seeds 3 and 4 for the added queries, which were selected in ROSE-Nav pilot runs.</p>
-        <p>The comparison weights queries equally and uses only query–seed pairs with scores for all five policies. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">five-seed results</a> use the same success criteria and height-aware coverage.</p>
+        <p>Each home has ten queries per task. All policies share the same five seeds (0–4), starting poses and time budgets for each query. We average each query across seeds, then give all queries equal weight. The <a href="./rose-nav-data/evaluation.html?layout=homes&amp;weight=question#all">results by home</a> use the same 1,500 trials as <a href="https://github.com/kante2/rose-nav-data/tree/c6139b6522c9d63a3227b1589c5bff5b9e23546e">the dataset for Table 1</a>.</p>
+        <p>We screened 27 queries in ROSE-Nav pilot runs, which may favor our method. The results exclude those runs. <a href="assets/ROSE-Nav.pdf?v=20261224-eq24#page=8">Appendix B</a> explains query selection, and <a href="assets/ROSE-Nav.pdf?v=20261224-eq24#page=9">Table 3</a> reports paired bootstrap confidence intervals for the differences between ROSE-Nav and SysNav.</p>
         <p>SysNav scores boundaries between free space and occupied or unknown cells. Frontier uses only free–unknown boundaries. + Room adds room weighting to Frontier. + Object adds footprint coverage and object viewpoints to Frontier. ROSE-Nav combines both additions. In the interactive data, the last three policies appear as Room, Hull and ROSE-Nav.</p>
       </details>
     </section>
     <section class="block intro" id="sensitivity" aria-labelledby="sensitivity-title">
       <h2 id="sensitivity-title">Parameter sensitivity</h2>
-      <p>We varied object weight, room weight, viewing history angle and grid resolution one at a time in ROSE-Nav. This separate study covers 12 queries, two seeds and ten settings across both homes. The object weights are λ = 3, 5, 7 and 10. Each setting has eight trials per task, so one result changes a task score by 12.5 percentage points.</p>
+      <p>In 240 separate trials, we varied object weight (λ = 3, 5, 7 or 10), room weight, observation history angle and grid resolution one at a time. We tested ten settings on 12 queries with two seeds each. Increasing the angle from 45° to 60° raised Q2 successes from 7/8 to 8/8 and reduced Q3 successes from 7/8 to 5/8. With eight trials per task and setting, one success changes the rate by 12.5 percentage points.</p>
       <p class="data-links">
         <a class="result-link" href="./rose-nav-data/sensitivity.html">Compare the 240 trials</a>
+        <a class="result-link" href="assets/ROSE-Nav.pdf?v=20261224-eq24#page=9">Table 2 in the paper</a>
         <a class="result-link" href="./rose-nav-data/sensitivity.html?factor=grid">Grid resolution</a>
         <a class="result-link" href="./rose-nav-data/data/sensitivity_summary.csv" download>Summary CSV</a>
       </p>
